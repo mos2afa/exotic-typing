@@ -37,25 +37,27 @@ namespace Typing_Test
             return ColorTranslator.ToHtml(objectColor);
         }
 
-        public AppSettings()
+        public static AppSettings DefaultValues()
         {
             // Default values.
-            
-            FormBackColor     = color(Color.FromArgb(1, 3, 25));
-            FontColor         = color(Color.FromArgb(60, 77, 120));
-            CurrentWordColor  = color(Color.DodgerBlue);
-            CorrectWordColor  = color(Color.Green);
-            WrongWordColor    = color(Color.Red);
-            SelectColor       = color(Color.DodgerBlue);
-            TypeBarColor      = color(Color.White);
-            CountersColor     = color(Color.DodgerBlue);
+            return new AppSettings 
+            {
+                FormBackColor = color(Color.FromArgb(1, 3, 25)),
+                FontColor = color(Color.FromArgb(60, 77, 120)),
+                CurrentWordColor = color(Color.DodgerBlue),
+                CorrectWordColor = color(Color.Green),
+                WrongWordColor = color(Color.Red),
+                SelectColor = color(Color.DodgerBlue),
+                TypeBarColor = color(Color.White),
+                CountersColor = color(Color.DodgerBlue),
 
-            SelectedLanguage = "English";
+                SelectedLanguage = "English",
 
-            WindowState = FormWindowState.Maximized;
-            FormBorderStyle = FormBorderStyle.Fixed3D;
+                WindowState = FormWindowState.Maximized,
+                FormBorderStyle = FormBorderStyle.Fixed3D,
 
-            KeyboardVisible = true;
+                KeyboardVisible = true,
+            };
         }
 
 

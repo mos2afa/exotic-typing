@@ -110,9 +110,10 @@ namespace Typing_Test
         {
             if(MessageBox.Show("Are you sure you want to reset settings to default?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
-                settings = new AppSettings();
+                settings = AppSettings.DefaultValues();
                 AppSettings.SaveToFile(settings);
                 LoadSettings(settings);
+                SetFirstWordColor();
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }

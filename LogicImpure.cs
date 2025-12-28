@@ -231,24 +231,18 @@ namespace Typing_Test
             ShowResultScreen();
 
             Test.Language = cbLanguage.SelectedItem.ToString();
+            Test.WPM = Math.Round(CalcWPMForCurrentTest(),2);
+            Test.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
+            Test.DurationSeconds = Math.Round(Test.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
 
             rtbTestType.Text = $"{Test.Mode}\n{Test.Language}";
-
-            Test.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
             rtbAccuracy.Text = Test.Accuracy.ToString("F0") + "%";
-
-            Test.WPM = CalcWPMForCurrentTest();
-
             rtbFinalWPM.Text = Convert.ToInt16(Test.WPM).ToString();
-
-            Test.DurationSeconds = Math.Round(Test.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
             rtbDuration.Text = Test.DurationSeconds.ToString("F0") +"s";
+            rtbWordsCounter.Text = $"{Test .CorrectWords}/{Test.WrongWords}";
+            rtbCharacters.Text = $"{Test.CorrectStrokes}/{Test.WrongStrokes}";
 
             Diff_WPM = Test.WPM - Test.GetMaxWPM(Test.Language,Test.Mode);
-
-            rtbWordsCounter.Text = $"{Test .CorrectWords}/{Test.WrongWords}";
-
-            rtbCharacters.Text = $"{Test.CorrectStrokes}/{Test.WrongStrokes}";
 
             if (Diff_WPM >0)
                 pbBest.Show();

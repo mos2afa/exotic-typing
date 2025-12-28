@@ -1,4 +1,6 @@
 ﻿
+using System.Windows.Forms;
+
 namespace Typing_Test
 {
     partial class Form1
@@ -453,6 +455,7 @@ namespace Typing_Test
             this.cbLanguage.Name = "cbLanguage";
             this.cbLanguage.TabStop = false;
             this.cbLanguage.SelectedIndexChanged += new System.EventHandler(this.cbLanguage_SelectedIndexChanged);
+            this.cbLanguage.DropDownStyle = ComboBoxStyle.DropDownList;
             // 
             // lbChangeSelectColor
             // 

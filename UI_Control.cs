@@ -50,12 +50,12 @@ namespace Typing_Test
         }
 
 
-        private void LoadWindowStateSettings()
+        private void LoadWindowStateSettings(AppSettings settings)
         {
             this.WindowState = settings.WindowState;
         }
 
-        private void LoadFormBorderStyleSettings()
+        private void LoadFormBorderStyleSettings(AppSettings settings)
         {
             if (settings.FormBorderStyle == FormBorderStyle.Fixed3D)
             {
@@ -72,8 +72,6 @@ namespace Typing_Test
 
         private void LoadSettings(AppSettings settings)
         {
-            settings = AppSettings.LoadFromFile();
-
             LoadColorsSettings(settings);
 
             CurrentBtn.BackColor = color(settings.SelectColor);
@@ -84,9 +82,9 @@ namespace Typing_Test
                 btnWords.BackColor = color(settings.SelectColor);
             
 
-            LoadWindowStateSettings();
+            LoadWindowStateSettings(settings);
 
-            LoadFormBorderStyleSettings();
+            LoadFormBorderStyleSettings(settings);
 
             cbLanguage.SelectedItem = settings.SelectedLanguage;
         }
@@ -121,6 +119,7 @@ namespace Typing_Test
                 else
                 {
                     ShowTypingTestScreen();
+                    tbType.Focus();
                 }
 
                 HideTestsScreen();

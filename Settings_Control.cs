@@ -16,8 +16,6 @@ namespace Typing_Test
 
         private void LoadFirstTime()
         {
-            settings = new AppSettings();
-
             CurrentBtn = btn15;
 
             if (!File.Exists(Global.LocalAppDataDbPath))
@@ -29,18 +27,18 @@ namespace Typing_Test
 
             if (!File.Exists(Global.JsonSettingsPath))
             {
-                settings = new AppSettings();
+                settings = AppSettings.DefaultValues();
                 using (File.Create(Global.JsonSettingsPath)) { };
                 AppSettings.SaveToFile(settings);
             }
+
+            settings = AppSettings.LoadFromFile();
 
             LoadSettings(settings);
 
             tbType.Select();
 
             ShowTypingTestScreen();
-
-            SetFirstWordColor();
 
             ChangeSomeColorsAccordingToFormBackColor();
 
@@ -120,6 +118,8 @@ namespace Typing_Test
 
                 LoadSettings(settings);
 
+                SetFirstWordColor();
+
                 return true;
             }
             catch (Exception)
@@ -132,7 +132,7 @@ namespace Typing_Test
         {
             UpdateSettingsObject(settings);
 
-            string jsonString = Serialize(settings);
+            string jsonString = AppSettings.Serialize(settings);
 
             Clipboard.SetText(jsonString);
         }
@@ -143,7 +143,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 this.BackColor = cdChangeColor.Color;
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
             }
         }
@@ -154,7 +153,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 rtbWords.ForeColor = cdChangeColor.Color;
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
                 SetFirstWordColor();
             }
@@ -166,7 +164,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 settings.CurrentWordColor = color(cdChangeColor.Color);
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
                 SetFirstWordColor();
             }
@@ -178,7 +175,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 settings.CorrectWordColor = color(cdChangeColor.Color);
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
             }
         }
@@ -189,7 +185,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 settings.WrongWordColor = color(cdChangeColor.Color);
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
             }
         }
@@ -200,7 +195,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 tbType.ForeColor = cdChangeColor.Color;
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
             }
         }
@@ -211,7 +205,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 ChangeCountersForeColor(cdChangeColor.Color);
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
             }
         }
@@ -222,7 +215,6 @@ namespace Typing_Test
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
                 settings.SelectColor = color(cdChangeColor.Color);
-                UpdateSettingsObject(settings);
                 AppSettings.SaveToFile(settings);
 
                 CurrentBtn.BackColor = color(settings.SelectColor);
