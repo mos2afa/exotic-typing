@@ -39,7 +39,6 @@ namespace Typing_Test
 
         public static AppSettings DefaultValues()
         {
-            // Default values.
             return new AppSettings 
             {
                 FormBackColor = color(Color.FromArgb(1, 3, 25)),
@@ -68,7 +67,7 @@ namespace Typing_Test
 
         private static string JsonString()
         {
-            return File.ReadAllText("Settings.json");
+            return File.ReadAllText(Global.JsonSettingsPath);
         }
 
         public static void SaveToFile(AppSettings settings)

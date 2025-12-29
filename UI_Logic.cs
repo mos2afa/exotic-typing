@@ -26,7 +26,6 @@ namespace Typing_Test
             return tbType.Text == CurrentWord;
         }
 
-
         private void RestartWords()
         {
             rtbWords.SelectAll();
