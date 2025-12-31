@@ -38,6 +38,8 @@ namespace Typing_Test
 
             tbType.Select();
 
+            RestartWords();
+
             ShowTypingTestScreen();
 
             ChangeSomeColorsAccordingToFormBackColor();

@@ -61,7 +61,7 @@ namespace Typing_Test
 
         private void Restart()
         {
-            if (pnlSettings.Visible) return;
+            if (tabControl.SelectedTab == tabSettings) return;
 
             RestartWords();
             ResetTest();

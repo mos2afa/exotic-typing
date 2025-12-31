@@ -170,5 +170,29 @@ namespace Typing_Test
             pnlKeyboard.Visible = rtbWords.Visible;
         }
 
+        private void lbFontColor_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbCurrentWordColor_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbCorrectWordColor_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbWrongWordColor_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbTypeBarForeColor_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

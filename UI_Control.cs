@@ -33,7 +33,7 @@ namespace Typing_Test
 
             toolTip.ForeColor = TargetColor;
 
-            pnlResults.Controls.OfType<RichTextBox>().ToList().ForEach(lbl => lbl.ForeColor = TargetColor);
+            tabResult.Controls.OfType<RichTextBox>().ToList().ForEach(lbl => lbl.ForeColor = TargetColor);
 
             pbBest.BackColor = TargetColor;
         }
@@ -46,7 +46,7 @@ namespace Typing_Test
 
             toolTip.BackColor = TargetColor;
 
-            pnlResults.Controls.OfType<RichTextBox>().ToList().ForEach(lbl => lbl.BackColor = TargetColor);
+            tabResult.Controls.OfType<RichTextBox>().ToList().ForEach(lbl => lbl.BackColor = TargetColor);
         }
 
 
@@ -106,7 +106,7 @@ namespace Typing_Test
         {
             Restart();
 
-            if (!pnlSettings.Visible) // to open
+            if (true) // to open
             {
                 ShowSettingsScreen();
             }
@@ -157,6 +157,11 @@ namespace Typing_Test
             }
 
             dgvResults.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
+            tabControl.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
+
+            pnlKeyboard.Location = new Point(Width / 4 + 50, rtbWords.Height+10);
+            tbType.Location = new Point(pnlKeyboard.Location.X, tbType.Location.Y);
+
         }
 
         private void Form1_Resize(object sender, EventArgs e)
@@ -171,11 +176,13 @@ namespace Typing_Test
                 rtbWords.ZoomFactor = 1.45f;
             }
 
-            pnlKeyboard.Location = new Point(Width/4+50, rtbWords.Height + 70);
-            tbType.Location = new Point( pnlKeyboard.Location.X,tbType.Location.Y);
             btnRestart.Location = new Point(tbType.Location.X+tbType.Width+5 , btnRestart.Location.Y);
 
             dgvResults.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
+            tabControl.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
+
+            pnlKeyboard.Location = new Point(Width/4+50, rtbWords.Height + 10);
+            tbType.Location = new Point( pnlKeyboard.Location.X,tbType.Location.Y);
         }
 
         private void PerformShowResultsButton()
@@ -420,29 +427,29 @@ namespace Typing_Test
 
         private void ShowResultScreen()
         {
-            pnlResults.Show();
-            rtbWords.Hide();
-            pnlSettings.Hide();
-            btnRestart.Show();
-            tbType.Show();
+            //pnlResults.Show();
+            //rtbWords.Hide();
+            //pnlSettings.Hide();
+            //btnRestart.Show();
+            //tbType.Show();
         }
 
         private void ShowTypingTestScreen()
         {
-            rtbWords.Show();
-            pnlResults.Hide();
-            pnlSettings.Hide();
-            btnRestart.Show();
-            tbType.Show();
+            //rtbWords.Show();
+            //pnlResults.Hide();
+            //pnlSettings.Hide();
+            //btnRestart.Show();
+            //tbType.Show();
         }
 
         private void ShowSettingsScreen()
         {
-            pnlSettings.Show();
-            pnlResults.Hide();
-            rtbWords.Hide();
-            btnRestart.Hide();
-            tbType.Hide();
+            //pnlSettings.Show();
+            //pnlResults.Hide();
+            //rtbWords.Hide();
+            //btnRestart.Hide();
+            //tbType.Hide();
         }
 
     }
