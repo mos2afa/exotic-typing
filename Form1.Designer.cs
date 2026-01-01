@@ -1,6 +1,8 @@
-﻿
-using DocumentFormat.OpenXml.Wordprocessing;
+﻿using DocumentFormat.OpenXml.Wordprocessing;
+using System;
+using System.ComponentModel;
 using System.Windows.Forms;
+using System.Drawing;
 
 namespace Typing_Test
 {
@@ -30,6 +32,31 @@ namespace Typing_Test
         /// Required method for Designer support - do not modify
         /// the contents of this method with the code editor.
         /// </summary>
+        /// 
+
+        public class BorderlessTabControl : TabControl
+        {
+            protected override void WndProc(ref Message m)
+            {
+                const int TCM_ADJUSTRECT = 0x1328;
+
+                if (m.Msg == TCM_ADJUSTRECT && !IsInDesignMode())
+                {
+                    m.Result = (IntPtr)1;  // Hides tab headers at runtime
+                    return;
+                }
+
+                base.WndProc(ref m);
+            }
+
+            private bool IsInDesignMode()
+            {
+                return
+                    LicenseManager.UsageMode == LicenseUsageMode.Designtime
+                    || (Site != null && Site.DesignMode);
+            }
+        }
+
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
@@ -124,7 +151,7 @@ namespace Typing_Test
             this.lbA = new System.Windows.Forms.Label();
             this.lbSpace = new System.Windows.Forms.Label();
             this.rtbWords = new System.Windows.Forms.RichTextBox();
-            this.tabs = new System.Windows.Forms.TabControl();
+            this.tabs = new Typing_Test.Form1.BorderlessTabControl();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
             this.tabResult.SuspendLayout();
@@ -539,7 +566,7 @@ namespace Typing_Test
             this.dgvResults.AllowUserToAddRows = false;
             this.dgvResults.AllowUserToOrderColumns = true;
             resources.ApplyResources(this.dgvResults, "dgvResults");
-            this.dgvResults.BackgroundColor = System.Drawing.Color.Black;
+            this.dgvResults.BackgroundColor = System.Drawing.Color.DimGray;
             this.dgvResults.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvResults.GridColor = System.Drawing.Color.Blue;
             this.dgvResults.Name = "dgvResults";
@@ -1015,6 +1042,7 @@ namespace Typing_Test
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form1_FormClosing);
             this.Load += new System.EventHandler(this.Form1_Load);
+            this.Shown += new System.EventHandler(this.Form1_Shown);
             this.BackColorChanged += new System.EventHandler(this.Form1_BackColorChanged);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.Form1_KeyDown_1);
             this.Resize += new System.EventHandler(this.Form1_Resize);
@@ -1128,7 +1156,7 @@ namespace Typing_Test
         public Label lbX;
         public Label lbZ;
         public RichTextBox rtbWords;
-        private TabControl tabs;
+        private BorderlessTabControl tabs;
     }
 }
 

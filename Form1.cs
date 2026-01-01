@@ -1,4 +1,5 @@
-﻿using System;
+﻿using DocumentFormat.OpenXml.Office.SpreadSheetML.Y2023.MsForms;
+using System;
 using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
@@ -177,6 +178,13 @@ namespace Typing_Test
                 btnRestart.Hide();
                 tbType.Hide();
             }
+        }
+
+        private void Form1_Shown(object sender, EventArgs e)
+        {
+            this.Show();
+            this.BringToFront();
+            this.Activate();
         }
     }
 }
