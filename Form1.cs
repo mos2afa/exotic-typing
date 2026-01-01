@@ -160,39 +160,23 @@ namespace Typing_Test
 
         private void lbHideResults_Click(object sender, EventArgs e)
         {
-            HideTestsScreen();
+            tabs.SelectTab(tabSettings);
 
             dgvResults.DataSource = null;
         }
 
-        private void rtbWords_VisibleChanged(object sender, EventArgs e)
+        private void tabs_SelectedIndexChanged(object sender, EventArgs e)
         {
-            pnlKeyboard.Visible = rtbWords.Visible;
-        }
-
-        private void lbFontColor_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lbCurrentWordColor_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lbCorrectWordColor_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lbWrongWordColor_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lbTypeBarForeColor_Click(object sender, EventArgs e)
-        {
-
+            if(tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
+            {
+                btnRestart.Show();
+                tbType.Show();
+            }
+            else
+            {
+                btnRestart.Hide();
+                tbType.Hide();
+            }
         }
     }
 }

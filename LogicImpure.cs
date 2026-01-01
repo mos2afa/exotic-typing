@@ -46,7 +46,7 @@ namespace Typing_Test
 
             SetFirstWordColor();
 
-            HideTestsScreen();
+            //HideTestsScreen();
 
             rtbWords.Select(0, 1);
             rtbWords.ScrollToCaret();
@@ -61,7 +61,7 @@ namespace Typing_Test
 
         private void Restart()
         {
-            if (tabControl.SelectedTab == tabSettings) return;
+            if (tabs.SelectedTab == tabSettings) return;
 
             RestartWords();
             ResetTest();
@@ -228,7 +228,7 @@ namespace Typing_Test
 
         private void ShowResults()
         {
-            ShowResultScreen();
+            tabs.SelectTab(tabResult);
 
             Test.Language = cbLanguage.SelectedItem.ToString();
             Test.WPM = Math.Round(CalcWPMForCurrentTest(),2);
@@ -252,6 +252,8 @@ namespace Typing_Test
             Test.TestDate = DateTime.Now;
 
             Test.AddResult();
+
+            tbType.Focus();
         }
 
         private void CanType()
@@ -277,7 +279,7 @@ namespace Typing_Test
             CurrentBtn = btn;
             CurrentBtn.BackColor = color(settings.SelectColor);
 
-            ShowTypingTestScreen();
+            tabs.SelectTab(tabTyping);
 
             CanType();
 
@@ -302,7 +304,7 @@ namespace Typing_Test
             CurrentBtn = btn;
             CurrentBtn.BackColor = color(settings.SelectColor);
 
-            ShowTypingTestScreen();
+            tabs.SelectTab(tabTyping);
 
             CanType();
 

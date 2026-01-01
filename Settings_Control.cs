@@ -40,7 +40,7 @@ namespace Typing_Test
 
             RestartWords();
 
-            ShowTypingTestScreen();
+            tabs.SelectTab(tabTyping);
 
             ChangeSomeColorsAccordingToFormBackColor();
 
@@ -102,7 +102,7 @@ namespace Typing_Test
         private void PerformBtnRestartClick()
         {
             IsTestCompleted = false;
-            ShowTypingTestScreen();
+            tabs.SelectTab(tabTyping);
 
             Restart();
         }

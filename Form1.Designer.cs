@@ -1,4 +1,5 @@
 ﻿
+using DocumentFormat.OpenXml.Wordprocessing;
 using System.Windows.Forms;
 
 namespace Typing_Test
@@ -51,7 +52,6 @@ namespace Typing_Test
             this.tbWordsCounter = new System.Windows.Forms.TextBox();
             this.lbExportResultsToExcel = new System.Windows.Forms.Label();
             this.lbClearResults = new System.Windows.Forms.Label();
-            this.lbHideResults = new System.Windows.Forms.Label();
             this.tUpdateUI = new System.Windows.Forms.Timer(this.components);
             this.sfdExportResultsToExcel = new System.Windows.Forms.SaveFileDialog();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
@@ -89,23 +89,18 @@ namespace Typing_Test
             this.lbChangeSelectColor = new System.Windows.Forms.Label();
             this.tabTyping = new System.Windows.Forms.TabPage();
             this.pnlKeyboard = new System.Windows.Forms.Panel();
-            this.lbCloseBracket = new System.Windows.Forms.Label();
-            this.lbOpenBracket = new System.Windows.Forms.Label();
-            this.lbQuote = new System.Windows.Forms.Label();
-            this.lbSemiColon = new System.Windows.Forms.Label();
             this.lbSlash = new System.Windows.Forms.Label();
             this.lbPeriod = new System.Windows.Forms.Label();
             this.lbComma = new System.Windows.Forms.Label();
-            this.lbL = new System.Windows.Forms.Label();
-            this.lbK = new System.Windows.Forms.Label();
-            this.lbJ = new System.Windows.Forms.Label();
-            this.lbH = new System.Windows.Forms.Label();
-            this.lbG = new System.Windows.Forms.Label();
-            this.lbF = new System.Windows.Forms.Label();
-            this.lbD = new System.Windows.Forms.Label();
-            this.lbS = new System.Windows.Forms.Label();
-            this.lbA = new System.Windows.Forms.Label();
-            this.lbSpace = new System.Windows.Forms.Label();
+            this.lbM = new System.Windows.Forms.Label();
+            this.lbN = new System.Windows.Forms.Label();
+            this.lbB = new System.Windows.Forms.Label();
+            this.lbV = new System.Windows.Forms.Label();
+            this.lbC = new System.Windows.Forms.Label();
+            this.lbX = new System.Windows.Forms.Label();
+            this.lbZ = new System.Windows.Forms.Label();
+            this.lbCloseBracket = new System.Windows.Forms.Label();
+            this.lbOpenBracket = new System.Windows.Forms.Label();
             this.lbP = new System.Windows.Forms.Label();
             this.lbO = new System.Windows.Forms.Label();
             this.lbI = new System.Windows.Forms.Label();
@@ -116,15 +111,20 @@ namespace Typing_Test
             this.lbE = new System.Windows.Forms.Label();
             this.lbW = new System.Windows.Forms.Label();
             this.lbQ = new System.Windows.Forms.Label();
-            this.lbM = new System.Windows.Forms.Label();
-            this.lbN = new System.Windows.Forms.Label();
-            this.lbB = new System.Windows.Forms.Label();
-            this.lbV = new System.Windows.Forms.Label();
-            this.lbC = new System.Windows.Forms.Label();
-            this.lbX = new System.Windows.Forms.Label();
-            this.lbZ = new System.Windows.Forms.Label();
+            this.lbQuote = new System.Windows.Forms.Label();
+            this.lbSemiColon = new System.Windows.Forms.Label();
+            this.lbL = new System.Windows.Forms.Label();
+            this.lbK = new System.Windows.Forms.Label();
+            this.lbJ = new System.Windows.Forms.Label();
+            this.lbH = new System.Windows.Forms.Label();
+            this.lbG = new System.Windows.Forms.Label();
+            this.lbF = new System.Windows.Forms.Label();
+            this.lbD = new System.Windows.Forms.Label();
+            this.lbS = new System.Windows.Forms.Label();
+            this.lbA = new System.Windows.Forms.Label();
+            this.lbSpace = new System.Windows.Forms.Label();
             this.rtbWords = new System.Windows.Forms.RichTextBox();
-            this.tabControl = new System.Windows.Forms.TabControl();
+            this.tabs = new System.Windows.Forms.TabControl();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
             this.tabResult.SuspendLayout();
@@ -134,7 +134,7 @@ namespace Typing_Test
             this.tabSettings.SuspendLayout();
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
-            this.tabControl.SuspendLayout();
+            this.tabs.SuspendLayout();
             this.SuspendLayout();
             // 
             // tbType
@@ -319,14 +319,6 @@ namespace Typing_Test
             this.lbClearResults.Name = "lbClearResults";
             this.lbClearResults.Click += new System.EventHandler(this.lbClearResults_Click_1);
             // 
-            // lbHideResults
-            // 
-            resources.ApplyResources(this.lbHideResults, "lbHideResults");
-            this.lbHideResults.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbHideResults.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbHideResults.Name = "lbHideResults";
-            this.lbHideResults.Click += new System.EventHandler(this.lbHideResults_Click);
-            // 
             // tUpdateUI
             // 
             this.tUpdateUI.Interval = 1000;
@@ -388,6 +380,8 @@ namespace Typing_Test
             resources.ApplyResources(this.pbBest, "pbBest");
             this.pbBest.Name = "pbBest";
             this.pbBest.TabStop = false;
+            this.pbBest.MouseEnter += new System.EventHandler(this.pbBest_MouseEnter);
+            this.pbBest.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
             // rtbTestType
             // 
@@ -432,6 +426,8 @@ namespace Typing_Test
             this.rtbWordsCounter.Name = "rtbWordsCounter";
             this.rtbWordsCounter.ReadOnly = true;
             this.rtbWordsCounter.TabStop = false;
+            this.rtbWordsCounter.MouseEnter += new System.EventHandler(this.rtbWordsCounter_MouseEnter);
+            this.rtbWordsCounter.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
             // rtbCharactersWord
             // 
@@ -454,6 +450,8 @@ namespace Typing_Test
             this.rtbCharacters.Name = "rtbCharacters";
             this.rtbCharacters.ReadOnly = true;
             this.rtbCharacters.TabStop = false;
+            this.rtbCharacters.MouseEnter += new System.EventHandler(this.rtbCharacters_MouseEnter);
+            this.rtbCharacters.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
             // rtbDuration
             // 
@@ -465,6 +463,8 @@ namespace Typing_Test
             this.rtbDuration.Name = "rtbDuration";
             this.rtbDuration.ReadOnly = true;
             this.rtbDuration.TabStop = false;
+            this.rtbDuration.MouseEnter += new System.EventHandler(this.rtbDuration_MouseEnter);
+            this.rtbDuration.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
             // rtbTimeWord
             // 
@@ -498,6 +498,8 @@ namespace Typing_Test
             this.rtbAccuracy.Name = "rtbAccuracy";
             this.rtbAccuracy.ReadOnly = true;
             this.rtbAccuracy.TabStop = false;
+            this.rtbAccuracy.MouseEnter += new System.EventHandler(this.rtbAccuracy_MouseEnter);
+            this.rtbAccuracy.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
             // rtbWPMWord
             // 
@@ -520,25 +522,26 @@ namespace Typing_Test
             this.rtbFinalWPM.Name = "rtbFinalWPM";
             this.rtbFinalWPM.ReadOnly = true;
             this.rtbFinalWPM.TabStop = false;
+            this.rtbFinalWPM.MouseEnter += new System.EventHandler(this.rtbFinalWPM_MouseEnter);
+            this.rtbFinalWPM.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
             // tabResultsTable
             // 
+            this.tabResultsTable.BackColor = System.Drawing.Color.Black;
             this.tabResultsTable.Controls.Add(this.dgvResults);
             this.tabResultsTable.Controls.Add(this.lbClearResults);
-            this.tabResultsTable.Controls.Add(this.lbHideResults);
             this.tabResultsTable.Controls.Add(this.lbExportResultsToExcel);
             resources.ApplyResources(this.tabResultsTable, "tabResultsTable");
             this.tabResultsTable.Name = "tabResultsTable";
-            this.tabResultsTable.UseVisualStyleBackColor = true;
             // 
             // dgvResults
             // 
             this.dgvResults.AllowUserToAddRows = false;
             this.dgvResults.AllowUserToOrderColumns = true;
+            resources.ApplyResources(this.dgvResults, "dgvResults");
             this.dgvResults.BackgroundColor = System.Drawing.Color.Black;
             this.dgvResults.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvResults.GridColor = System.Drawing.Color.Blue;
-            resources.ApplyResources(this.dgvResults, "dgvResults");
             this.dgvResults.Name = "dgvResults";
             this.dgvResults.ReadOnly = true;
             this.dgvResults.RowTemplate.Height = 24;
@@ -569,6 +572,7 @@ namespace Typing_Test
             this.lbShowResults.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbShowResults.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbShowResults.Name = "lbShowResults";
+            this.lbShowResults.Click += new System.EventHandler(this.lbShowResults_Click);
             // 
             // lbChangeCountersColor
             // 
@@ -584,7 +588,7 @@ namespace Typing_Test
             this.lbTypeBarForeColor.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbTypeBarForeColor.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbTypeBarForeColor.Name = "lbTypeBarForeColor";
-            this.lbTypeBarForeColor.Click += new System.EventHandler(this.lbTypeBarForeColor_Click);
+            this.lbTypeBarForeColor.Click += new System.EventHandler(this.lbChangetbTypeForeColor_Click);
             // 
             // cbLanguage
             // 
@@ -604,6 +608,7 @@ namespace Typing_Test
             this.lbResetDefaultSettings.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbResetDefaultSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbResetDefaultSettings.Name = "lbResetDefaultSettings";
+            this.lbResetDefaultSettings.Click += new System.EventHandler(this.lbResetDefaultSettings_Click);
             // 
             // lbImportSettings
             // 
@@ -611,6 +616,7 @@ namespace Typing_Test
             this.lbImportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbImportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbImportSettings.Name = "lbImportSettings";
+            this.lbImportSettings.Click += new System.EventHandler(this.lbImportSettings_Click);
             // 
             // lbWrongWordColor
             // 
@@ -618,7 +624,7 @@ namespace Typing_Test
             this.lbWrongWordColor.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbWrongWordColor.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbWrongWordColor.Name = "lbWrongWordColor";
-            this.lbWrongWordColor.Click += new System.EventHandler(this.lbWrongWordColor_Click);
+            this.lbWrongWordColor.Click += new System.EventHandler(this.lbChangeWrongWordColor_Click);
             // 
             // lbExportSettings
             // 
@@ -626,6 +632,7 @@ namespace Typing_Test
             this.lbExportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbExportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbExportSettings.Name = "lbExportSettings";
+            this.lbExportSettings.Click += new System.EventHandler(this.lbExportSettings_Click);
             // 
             // lbCorrectWordColor
             // 
@@ -633,7 +640,7 @@ namespace Typing_Test
             this.lbCorrectWordColor.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbCorrectWordColor.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbCorrectWordColor.Name = "lbCorrectWordColor";
-            this.lbCorrectWordColor.Click += new System.EventHandler(this.lbCorrectWordColor_Click);
+            this.lbCorrectWordColor.Click += new System.EventHandler(this.lbChangeCorrectWordColor_Click);
             // 
             // lbCurrentWordColor
             // 
@@ -641,7 +648,7 @@ namespace Typing_Test
             this.lbCurrentWordColor.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbCurrentWordColor.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbCurrentWordColor.Name = "lbCurrentWordColor";
-            this.lbCurrentWordColor.Click += new System.EventHandler(this.lbCurrentWordColor_Click);
+            this.lbCurrentWordColor.Click += new System.EventHandler(this.lbChangeCurrentWordColor_Click);
             // 
             // lbFormBackColor
             // 
@@ -657,7 +664,7 @@ namespace Typing_Test
             this.lbFontColor.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbFontColor.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbFontColor.Name = "lbFontColor";
-            this.lbFontColor.Click += new System.EventHandler(this.lbFontColor_Click);
+            this.lbFontColor.Click += new System.EventHandler(this.lbChangertbWordsForeColor_Click);
             // 
             // lbChangeSelectColor
             // 
@@ -679,23 +686,18 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.pnlKeyboard, "pnlKeyboard");
             this.pnlKeyboard.BackColor = System.Drawing.Color.Black;
-            this.pnlKeyboard.Controls.Add(this.lbCloseBracket);
-            this.pnlKeyboard.Controls.Add(this.lbOpenBracket);
-            this.pnlKeyboard.Controls.Add(this.lbQuote);
-            this.pnlKeyboard.Controls.Add(this.lbSemiColon);
             this.pnlKeyboard.Controls.Add(this.lbSlash);
             this.pnlKeyboard.Controls.Add(this.lbPeriod);
             this.pnlKeyboard.Controls.Add(this.lbComma);
-            this.pnlKeyboard.Controls.Add(this.lbL);
-            this.pnlKeyboard.Controls.Add(this.lbK);
-            this.pnlKeyboard.Controls.Add(this.lbJ);
-            this.pnlKeyboard.Controls.Add(this.lbH);
-            this.pnlKeyboard.Controls.Add(this.lbG);
-            this.pnlKeyboard.Controls.Add(this.lbF);
-            this.pnlKeyboard.Controls.Add(this.lbD);
-            this.pnlKeyboard.Controls.Add(this.lbS);
-            this.pnlKeyboard.Controls.Add(this.lbA);
-            this.pnlKeyboard.Controls.Add(this.lbSpace);
+            this.pnlKeyboard.Controls.Add(this.lbM);
+            this.pnlKeyboard.Controls.Add(this.lbN);
+            this.pnlKeyboard.Controls.Add(this.lbB);
+            this.pnlKeyboard.Controls.Add(this.lbV);
+            this.pnlKeyboard.Controls.Add(this.lbC);
+            this.pnlKeyboard.Controls.Add(this.lbX);
+            this.pnlKeyboard.Controls.Add(this.lbZ);
+            this.pnlKeyboard.Controls.Add(this.lbCloseBracket);
+            this.pnlKeyboard.Controls.Add(this.lbOpenBracket);
             this.pnlKeyboard.Controls.Add(this.lbP);
             this.pnlKeyboard.Controls.Add(this.lbO);
             this.pnlKeyboard.Controls.Add(this.lbI);
@@ -706,124 +708,248 @@ namespace Typing_Test
             this.pnlKeyboard.Controls.Add(this.lbE);
             this.pnlKeyboard.Controls.Add(this.lbW);
             this.pnlKeyboard.Controls.Add(this.lbQ);
-            this.pnlKeyboard.Controls.Add(this.lbM);
-            this.pnlKeyboard.Controls.Add(this.lbN);
-            this.pnlKeyboard.Controls.Add(this.lbB);
-            this.pnlKeyboard.Controls.Add(this.lbV);
-            this.pnlKeyboard.Controls.Add(this.lbC);
-            this.pnlKeyboard.Controls.Add(this.lbX);
-            this.pnlKeyboard.Controls.Add(this.lbZ);
+            this.pnlKeyboard.Controls.Add(this.lbQuote);
+            this.pnlKeyboard.Controls.Add(this.lbSemiColon);
+            this.pnlKeyboard.Controls.Add(this.lbL);
+            this.pnlKeyboard.Controls.Add(this.lbK);
+            this.pnlKeyboard.Controls.Add(this.lbJ);
+            this.pnlKeyboard.Controls.Add(this.lbH);
+            this.pnlKeyboard.Controls.Add(this.lbG);
+            this.pnlKeyboard.Controls.Add(this.lbF);
+            this.pnlKeyboard.Controls.Add(this.lbD);
+            this.pnlKeyboard.Controls.Add(this.lbS);
+            this.pnlKeyboard.Controls.Add(this.lbA);
+            this.pnlKeyboard.Controls.Add(this.lbSpace);
             this.pnlKeyboard.Name = "pnlKeyboard";
-            // 
-            // lbCloseBracket
-            // 
-            this.lbCloseBracket.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbCloseBracket, "lbCloseBracket");
-            this.lbCloseBracket.ForeColor = System.Drawing.Color.White;
-            this.lbCloseBracket.Name = "lbCloseBracket";
-            // 
-            // lbOpenBracket
-            // 
-            this.lbOpenBracket.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbOpenBracket, "lbOpenBracket");
-            this.lbOpenBracket.ForeColor = System.Drawing.Color.White;
-            this.lbOpenBracket.Name = "lbOpenBracket";
-            // 
-            // lbQuote
-            // 
-            this.lbQuote.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbQuote, "lbQuote");
-            this.lbQuote.ForeColor = System.Drawing.Color.White;
-            this.lbQuote.Name = "lbQuote";
-            // 
-            // lbSemiColon
-            // 
-            this.lbSemiColon.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbSemiColon, "lbSemiColon");
-            this.lbSemiColon.ForeColor = System.Drawing.Color.White;
-            this.lbSemiColon.Name = "lbSemiColon";
             // 
             // lbSlash
             // 
-            this.lbSlash.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbSlash, "lbSlash");
+            this.lbSlash.BackColor = System.Drawing.Color.Black;
             this.lbSlash.ForeColor = System.Drawing.Color.White;
             this.lbSlash.Name = "lbSlash";
             // 
             // lbPeriod
             // 
-            this.lbPeriod.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbPeriod, "lbPeriod");
+            this.lbPeriod.BackColor = System.Drawing.Color.Black;
             this.lbPeriod.ForeColor = System.Drawing.Color.White;
             this.lbPeriod.Name = "lbPeriod";
             // 
             // lbComma
             // 
-            this.lbComma.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbComma, "lbComma");
+            this.lbComma.BackColor = System.Drawing.Color.Black;
             this.lbComma.ForeColor = System.Drawing.Color.White;
             this.lbComma.Name = "lbComma";
             // 
+            // lbM
+            // 
+            resources.ApplyResources(this.lbM, "lbM");
+            this.lbM.BackColor = System.Drawing.Color.Black;
+            this.lbM.ForeColor = System.Drawing.Color.White;
+            this.lbM.Name = "lbM";
+            // 
+            // lbN
+            // 
+            resources.ApplyResources(this.lbN, "lbN");
+            this.lbN.BackColor = System.Drawing.Color.Black;
+            this.lbN.ForeColor = System.Drawing.Color.White;
+            this.lbN.Name = "lbN";
+            // 
+            // lbB
+            // 
+            resources.ApplyResources(this.lbB, "lbB");
+            this.lbB.BackColor = System.Drawing.Color.Black;
+            this.lbB.ForeColor = System.Drawing.Color.White;
+            this.lbB.Name = "lbB";
+            // 
+            // lbV
+            // 
+            resources.ApplyResources(this.lbV, "lbV");
+            this.lbV.BackColor = System.Drawing.Color.Black;
+            this.lbV.ForeColor = System.Drawing.Color.White;
+            this.lbV.Name = "lbV";
+            // 
+            // lbC
+            // 
+            resources.ApplyResources(this.lbC, "lbC");
+            this.lbC.BackColor = System.Drawing.Color.Black;
+            this.lbC.ForeColor = System.Drawing.Color.White;
+            this.lbC.Name = "lbC";
+            // 
+            // lbX
+            // 
+            resources.ApplyResources(this.lbX, "lbX");
+            this.lbX.BackColor = System.Drawing.Color.Black;
+            this.lbX.ForeColor = System.Drawing.Color.White;
+            this.lbX.Name = "lbX";
+            // 
+            // lbZ
+            // 
+            resources.ApplyResources(this.lbZ, "lbZ");
+            this.lbZ.BackColor = System.Drawing.Color.Black;
+            this.lbZ.ForeColor = System.Drawing.Color.White;
+            this.lbZ.Name = "lbZ";
+            // 
+            // lbCloseBracket
+            // 
+            resources.ApplyResources(this.lbCloseBracket, "lbCloseBracket");
+            this.lbCloseBracket.BackColor = System.Drawing.Color.Black;
+            this.lbCloseBracket.ForeColor = System.Drawing.Color.White;
+            this.lbCloseBracket.Name = "lbCloseBracket";
+            // 
+            // lbOpenBracket
+            // 
+            resources.ApplyResources(this.lbOpenBracket, "lbOpenBracket");
+            this.lbOpenBracket.BackColor = System.Drawing.Color.Black;
+            this.lbOpenBracket.ForeColor = System.Drawing.Color.White;
+            this.lbOpenBracket.Name = "lbOpenBracket";
+            // 
+            // lbP
+            // 
+            resources.ApplyResources(this.lbP, "lbP");
+            this.lbP.BackColor = System.Drawing.Color.Black;
+            this.lbP.ForeColor = System.Drawing.Color.White;
+            this.lbP.Name = "lbP";
+            // 
+            // lbO
+            // 
+            resources.ApplyResources(this.lbO, "lbO");
+            this.lbO.BackColor = System.Drawing.Color.Black;
+            this.lbO.ForeColor = System.Drawing.Color.White;
+            this.lbO.Name = "lbO";
+            // 
+            // lbI
+            // 
+            resources.ApplyResources(this.lbI, "lbI");
+            this.lbI.BackColor = System.Drawing.Color.Black;
+            this.lbI.ForeColor = System.Drawing.Color.White;
+            this.lbI.Name = "lbI";
+            // 
+            // lbU
+            // 
+            resources.ApplyResources(this.lbU, "lbU");
+            this.lbU.BackColor = System.Drawing.Color.Black;
+            this.lbU.ForeColor = System.Drawing.Color.White;
+            this.lbU.Name = "lbU";
+            // 
+            // lbY
+            // 
+            resources.ApplyResources(this.lbY, "lbY");
+            this.lbY.BackColor = System.Drawing.Color.Black;
+            this.lbY.ForeColor = System.Drawing.Color.White;
+            this.lbY.Name = "lbY";
+            // 
+            // lbT
+            // 
+            resources.ApplyResources(this.lbT, "lbT");
+            this.lbT.BackColor = System.Drawing.Color.Black;
+            this.lbT.ForeColor = System.Drawing.Color.White;
+            this.lbT.Name = "lbT";
+            // 
+            // lbR
+            // 
+            resources.ApplyResources(this.lbR, "lbR");
+            this.lbR.BackColor = System.Drawing.Color.Black;
+            this.lbR.ForeColor = System.Drawing.Color.White;
+            this.lbR.Name = "lbR";
+            // 
+            // lbE
+            // 
+            resources.ApplyResources(this.lbE, "lbE");
+            this.lbE.BackColor = System.Drawing.Color.Black;
+            this.lbE.ForeColor = System.Drawing.Color.White;
+            this.lbE.Name = "lbE";
+            // 
+            // lbW
+            // 
+            resources.ApplyResources(this.lbW, "lbW");
+            this.lbW.BackColor = System.Drawing.Color.Black;
+            this.lbW.ForeColor = System.Drawing.Color.White;
+            this.lbW.Name = "lbW";
+            // 
+            // lbQ
+            // 
+            resources.ApplyResources(this.lbQ, "lbQ");
+            this.lbQ.BackColor = System.Drawing.Color.Black;
+            this.lbQ.ForeColor = System.Drawing.Color.White;
+            this.lbQ.Name = "lbQ";
+            // 
+            // lbQuote
+            // 
+            resources.ApplyResources(this.lbQuote, "lbQuote");
+            this.lbQuote.BackColor = System.Drawing.Color.Black;
+            this.lbQuote.ForeColor = System.Drawing.Color.White;
+            this.lbQuote.Name = "lbQuote";
+            // 
+            // lbSemiColon
+            // 
+            resources.ApplyResources(this.lbSemiColon, "lbSemiColon");
+            this.lbSemiColon.BackColor = System.Drawing.Color.Black;
+            this.lbSemiColon.ForeColor = System.Drawing.Color.White;
+            this.lbSemiColon.Name = "lbSemiColon";
+            // 
             // lbL
             // 
-            this.lbL.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbL, "lbL");
+            this.lbL.BackColor = System.Drawing.Color.Black;
             this.lbL.ForeColor = System.Drawing.Color.White;
             this.lbL.Name = "lbL";
             // 
             // lbK
             // 
-            this.lbK.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbK, "lbK");
+            this.lbK.BackColor = System.Drawing.Color.Black;
             this.lbK.ForeColor = System.Drawing.Color.White;
             this.lbK.Name = "lbK";
             // 
             // lbJ
             // 
-            this.lbJ.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbJ, "lbJ");
+            this.lbJ.BackColor = System.Drawing.Color.Black;
             this.lbJ.ForeColor = System.Drawing.Color.White;
             this.lbJ.Name = "lbJ";
             // 
             // lbH
             // 
-            this.lbH.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbH, "lbH");
+            this.lbH.BackColor = System.Drawing.Color.Black;
             this.lbH.ForeColor = System.Drawing.Color.White;
             this.lbH.Name = "lbH";
             // 
             // lbG
             // 
-            this.lbG.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbG, "lbG");
+            this.lbG.BackColor = System.Drawing.Color.Black;
             this.lbG.ForeColor = System.Drawing.Color.White;
             this.lbG.Name = "lbG";
             // 
             // lbF
             // 
-            this.lbF.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbF, "lbF");
+            this.lbF.BackColor = System.Drawing.Color.Black;
             this.lbF.ForeColor = System.Drawing.Color.White;
             this.lbF.Name = "lbF";
             // 
             // lbD
             // 
-            this.lbD.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbD, "lbD");
+            this.lbD.BackColor = System.Drawing.Color.Black;
             this.lbD.ForeColor = System.Drawing.Color.White;
             this.lbD.Name = "lbD";
             // 
             // lbS
             // 
-            this.lbS.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbS, "lbS");
+            this.lbS.BackColor = System.Drawing.Color.Black;
             this.lbS.ForeColor = System.Drawing.Color.White;
             this.lbS.Name = "lbS";
             // 
             // lbA
             // 
-            this.lbA.BackColor = System.Drawing.Color.Black;
             resources.ApplyResources(this.lbA, "lbA");
+            this.lbA.BackColor = System.Drawing.Color.Black;
             this.lbA.ForeColor = System.Drawing.Color.White;
             this.lbA.Name = "lbA";
             // 
@@ -833,125 +959,6 @@ namespace Typing_Test
             resources.ApplyResources(this.lbSpace, "lbSpace");
             this.lbSpace.ForeColor = System.Drawing.Color.White;
             this.lbSpace.Name = "lbSpace";
-            // 
-            // lbP
-            // 
-            this.lbP.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbP, "lbP");
-            this.lbP.ForeColor = System.Drawing.Color.White;
-            this.lbP.Name = "lbP";
-            // 
-            // lbO
-            // 
-            this.lbO.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbO, "lbO");
-            this.lbO.ForeColor = System.Drawing.Color.White;
-            this.lbO.Name = "lbO";
-            // 
-            // lbI
-            // 
-            this.lbI.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbI, "lbI");
-            this.lbI.ForeColor = System.Drawing.Color.White;
-            this.lbI.Name = "lbI";
-            // 
-            // lbU
-            // 
-            this.lbU.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbU, "lbU");
-            this.lbU.ForeColor = System.Drawing.Color.White;
-            this.lbU.Name = "lbU";
-            // 
-            // lbY
-            // 
-            this.lbY.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbY, "lbY");
-            this.lbY.ForeColor = System.Drawing.Color.White;
-            this.lbY.Name = "lbY";
-            // 
-            // lbT
-            // 
-            this.lbT.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbT, "lbT");
-            this.lbT.ForeColor = System.Drawing.Color.White;
-            this.lbT.Name = "lbT";
-            // 
-            // lbR
-            // 
-            this.lbR.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbR, "lbR");
-            this.lbR.ForeColor = System.Drawing.Color.White;
-            this.lbR.Name = "lbR";
-            // 
-            // lbE
-            // 
-            this.lbE.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbE, "lbE");
-            this.lbE.ForeColor = System.Drawing.Color.White;
-            this.lbE.Name = "lbE";
-            // 
-            // lbW
-            // 
-            this.lbW.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbW, "lbW");
-            this.lbW.ForeColor = System.Drawing.Color.White;
-            this.lbW.Name = "lbW";
-            // 
-            // lbQ
-            // 
-            this.lbQ.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbQ, "lbQ");
-            this.lbQ.ForeColor = System.Drawing.Color.White;
-            this.lbQ.Name = "lbQ";
-            // 
-            // lbM
-            // 
-            this.lbM.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbM, "lbM");
-            this.lbM.ForeColor = System.Drawing.Color.White;
-            this.lbM.Name = "lbM";
-            // 
-            // lbN
-            // 
-            this.lbN.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbN, "lbN");
-            this.lbN.ForeColor = System.Drawing.Color.White;
-            this.lbN.Name = "lbN";
-            // 
-            // lbB
-            // 
-            this.lbB.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbB, "lbB");
-            this.lbB.ForeColor = System.Drawing.Color.White;
-            this.lbB.Name = "lbB";
-            // 
-            // lbV
-            // 
-            this.lbV.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbV, "lbV");
-            this.lbV.ForeColor = System.Drawing.Color.White;
-            this.lbV.Name = "lbV";
-            // 
-            // lbC
-            // 
-            this.lbC.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbC, "lbC");
-            this.lbC.ForeColor = System.Drawing.Color.White;
-            this.lbC.Name = "lbC";
-            // 
-            // lbX
-            // 
-            this.lbX.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbX, "lbX");
-            this.lbX.ForeColor = System.Drawing.Color.White;
-            this.lbX.Name = "lbX";
-            // 
-            // lbZ
-            // 
-            this.lbZ.BackColor = System.Drawing.Color.Black;
-            resources.ApplyResources(this.lbZ, "lbZ");
-            this.lbZ.ForeColor = System.Drawing.Color.White;
-            this.lbZ.Name = "lbZ";
             // 
             // rtbWords
             // 
@@ -964,25 +971,28 @@ namespace Typing_Test
             this.rtbWords.Name = "rtbWords";
             this.rtbWords.ReadOnly = true;
             this.rtbWords.TabStop = false;
-            this.rtbWords.VisibleChanged += new System.EventHandler(this.rtbWords_VisibleChanged);
             this.rtbWords.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
-            // tabControl
+            // tabs
             // 
-            resources.ApplyResources(this.tabControl, "tabControl");
-            this.tabControl.Controls.Add(this.tabTyping);
-            this.tabControl.Controls.Add(this.tabSettings);
-            this.tabControl.Controls.Add(this.tabResultsTable);
-            this.tabControl.Controls.Add(this.tabResult);
-            this.tabControl.Name = "tabControl";
-            this.tabControl.SelectedIndex = 0;
+            resources.ApplyResources(this.tabs, "tabs");
+            this.tabs.Controls.Add(this.tabTyping);
+            this.tabs.Controls.Add(this.tabSettings);
+            this.tabs.Controls.Add(this.tabResultsTable);
+            this.tabs.Controls.Add(this.tabResult);
+            this.tabs.Name = "tabs";
+            this.tabs.SelectedIndex = 0;
+            this.tabs.TabStop = false;
+            this.tabs.SelectedIndexChanged += new System.EventHandler(this.tabs_SelectedIndexChanged);
             // 
             // Form1
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
-            this.Controls.Add(this.tabControl);
+            this.Controls.Add(this.btnRestart);
+            this.Controls.Add(this.tbType);
+            this.Controls.Add(this.tabs);
             this.Controls.Add(this.btn120);
             this.Controls.Add(this.btn60);
             this.Controls.Add(this.btn30);
@@ -995,8 +1005,6 @@ namespace Typing_Test
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.btnWords);
             this.Controls.Add(this.btnTime);
-            this.Controls.Add(this.tbType);
-            this.Controls.Add(this.btnRestart);
             this.Controls.Add(this.tbLiveWPM);
             this.Controls.Add(this.tbTimer);
             this.Controls.Add(this.tbWordsCounter);
@@ -1021,7 +1029,8 @@ namespace Typing_Test
             this.tabSettings.PerformLayout();
             this.tabTyping.ResumeLayout(false);
             this.pnlKeyboard.ResumeLayout(false);
-            this.tabControl.ResumeLayout(false);
+            this.pnlKeyboard.PerformLayout();
+            this.tabs.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1052,7 +1061,6 @@ namespace Typing_Test
         private System.Windows.Forms.SaveFileDialog sfdExportResultsToExcel;
         private System.Windows.Forms.Label lbClearResults;
         private System.Windows.Forms.Label lbExportResultsToExcel;
-        private System.Windows.Forms.Label lbHideResults;
         private TabPage tabResult;
         private PictureBox pbBest;
         public RichTextBox rtbTestType;
@@ -1120,7 +1128,7 @@ namespace Typing_Test
         public Label lbX;
         public Label lbZ;
         public RichTextBox rtbWords;
-        private TabControl tabControl;
+        private TabControl tabs;
     }
 }
 

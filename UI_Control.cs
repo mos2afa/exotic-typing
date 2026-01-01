@@ -106,23 +106,21 @@ namespace Typing_Test
         {
             Restart();
 
-            if (true) // to open
+            if (!(tabs.SelectedTab == tabSettings)) // to open
             {
-                ShowSettingsScreen();
+                tabs.SelectTab(tabSettings);
             }
             else// to close
             {
                 if(IsTestCompleted)
                 {
-                    ShowResultScreen();
+                    tabs.SelectTab(tabResult);
                 }
                 else
                 {
-                    ShowTypingTestScreen();
-                    tbType.Focus();
+                    tabs.SelectTab(tabTyping);
                 }
-
-                HideTestsScreen();
+                tbType.Focus();
             }
 
             CanType();
@@ -133,6 +131,7 @@ namespace Typing_Test
             ChangeCountersBackColor(this.BackColor);
 
             pnlKeyboard.Controls.OfType<Label>().ToList().ForEach(lbl => lbl.BackColor = this.BackColor);
+            tabs.TabPages.OfType<TabPage>().ToList().ForEach(p => p.BackColor = this.BackColor);
 
             pnlKeyboard.BackColor = this.BackColor;
             rtbWords.BackColor = this.BackColor;
@@ -155,13 +154,6 @@ namespace Typing_Test
                 this.FormBorderStyle = FormBorderStyle.Fixed3D;
                 rtbWords.ZoomFactor -= 0.25f;
             }
-
-            dgvResults.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
-            tabControl.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
-
-            pnlKeyboard.Location = new Point(Width / 4 + 50, rtbWords.Height+10);
-            tbType.Location = new Point(pnlKeyboard.Location.X, tbType.Location.Y);
-
         }
 
         private void Form1_Resize(object sender, EventArgs e)
@@ -175,14 +167,6 @@ namespace Typing_Test
             {
                 rtbWords.ZoomFactor = 1.45f;
             }
-
-            btnRestart.Location = new Point(tbType.Location.X+tbType.Width+5 , btnRestart.Location.Y);
-
-            dgvResults.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
-            tabControl.Size = new Size(this.Width - 30, this.Height - tbType.Height - rtbCapsLock.Height - 50);
-
-            pnlKeyboard.Location = new Point(Width/4+50, rtbWords.Height + 10);
-            tbType.Location = new Point( pnlKeyboard.Location.X,tbType.Location.Y);
         }
 
         private void PerformShowResultsButton()
@@ -215,13 +199,12 @@ namespace Typing_Test
             dgvResults.AlternatingRowsDefaultCellStyle.BackColor = Color.FromArgb(1,3,70);
 
             dgvResults.Font = new Font(this.Font.FontFamily, 18);
-            dgvResults.Size = new Size(this.Width-30, this.Height - tbType.Height - rtbCapsLock.Height-50);
 
             dgvResults.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
             dgvResults.RowTemplate.Height = 50;
 
 
-            ShowTestsScreen();
+            tabs.SelectTab(tabResultsTable);
             dgvResults.ClearSelection();
         }
 
@@ -405,52 +388,5 @@ namespace Typing_Test
             btn60.BringToFront();
             btn120.BringToFront();
         }
-
-        private void ShowTestsScreen()
-        {
-            lbHideResults.Show();
-            lbExportResultsToExcel.Show();
-            lbClearResults.Show();
-
-            dgvResults.Show();
-        }
-
-        private void HideTestsScreen()
-        {
-            lbHideResults.Hide();
-            lbExportResultsToExcel.Hide();
-            lbClearResults.Hide();
-
-            dgvResults.Hide();
-        }
-
-
-        private void ShowResultScreen()
-        {
-            //pnlResults.Show();
-            //rtbWords.Hide();
-            //pnlSettings.Hide();
-            //btnRestart.Show();
-            //tbType.Show();
-        }
-
-        private void ShowTypingTestScreen()
-        {
-            //rtbWords.Show();
-            //pnlResults.Hide();
-            //pnlSettings.Hide();
-            //btnRestart.Show();
-            //tbType.Show();
-        }
-
-        private void ShowSettingsScreen()
-        {
-            //pnlSettings.Show();
-            //pnlResults.Hide();
-            //rtbWords.Hide();
-            //btnRestart.Hide();
-            //tbType.Hide();
-        }
-
     }
 }
