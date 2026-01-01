@@ -8,7 +8,7 @@ using static Typing_Test.AppSettings;
 
 namespace Typing_Test
 {
-    public partial class Form1
+    public partial class TypingTest
     {
         System.Windows.Forms.Button CurrentBtn;
 
@@ -221,7 +221,7 @@ namespace Typing_Test
 
                 CurrentBtn.BackColor = color(settings.SelectColor);
 
-                if (Test.IsTimeMode()) 
+                if (Test.IsTimeMode())
                     btnTime.BackColor = color(settings.SelectColor);
                 else
                     btnWords.BackColor = color(settings.SelectColor);

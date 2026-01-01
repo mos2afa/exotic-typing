@@ -795,189 +795,6 @@
   <data name="&gt;&gt;btnSettings.ZOrder" xml:space="preserve">
     <value>18</value>
   </data>
-  <data name="&gt;&gt;pbBest.Name" xml:space="preserve">
-    <value>pbBest</value>
-  </data>
-  <data name="&gt;&gt;pbBest.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;pbBest.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;pbBest.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;rtbTestType.Name" xml:space="preserve">
-    <value>rtbTestType</value>
-  </data>
-  <data name="&gt;&gt;rtbTestType.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbTestType.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbTestType.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;rtbTestTypeWord.Name" xml:space="preserve">
-    <value>rtbTestTypeWord</value>
-  </data>
-  <data name="&gt;&gt;rtbTestTypeWord.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbTestTypeWord.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbTestTypeWord.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsWord.Name" xml:space="preserve">
-    <value>rtbWordsWord</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsWord.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsWord.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsWord.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsCounter.Name" xml:space="preserve">
-    <value>rtbWordsCounter</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsCounter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsCounter.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbWordsCounter.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;rtbCharactersWord.Name" xml:space="preserve">
-    <value>rtbCharactersWord</value>
-  </data>
-  <data name="&gt;&gt;rtbCharactersWord.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbCharactersWord.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbCharactersWord.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;rtbCharacters.Name" xml:space="preserve">
-    <value>rtbCharacters</value>
-  </data>
-  <data name="&gt;&gt;rtbCharacters.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbCharacters.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbCharacters.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;rtbDuration.Name" xml:space="preserve">
-    <value>rtbDuration</value>
-  </data>
-  <data name="&gt;&gt;rtbDuration.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbDuration.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbDuration.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="&gt;&gt;rtbTimeWord.Name" xml:space="preserve">
-    <value>rtbTimeWord</value>
-  </data>
-  <data name="&gt;&gt;rtbTimeWord.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbTimeWord.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbTimeWord.ZOrder" xml:space="preserve">
-    <value>8</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracyWord.Name" xml:space="preserve">
-    <value>rtbAccuracyWord</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracyWord.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracyWord.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracyWord.ZOrder" xml:space="preserve">
-    <value>9</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracy.Name" xml:space="preserve">
-    <value>rtbAccuracy</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracy.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracy.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbAccuracy.ZOrder" xml:space="preserve">
-    <value>10</value>
-  </data>
-  <data name="&gt;&gt;rtbWPMWord.Name" xml:space="preserve">
-    <value>rtbWPMWord</value>
-  </data>
-  <data name="&gt;&gt;rtbWPMWord.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbWPMWord.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbWPMWord.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="&gt;&gt;rtbFinalWPM.Name" xml:space="preserve">
-    <value>rtbFinalWPM</value>
-  </data>
-  <data name="&gt;&gt;rtbFinalWPM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbFinalWPM.Parent" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;rtbFinalWPM.ZOrder" xml:space="preserve">
-    <value>12</value>
-  </data>
-  <data name="tabResult.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 24</value>
-  </data>
-  <data name="tabResult.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabResult.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1501, 568</value>
-  </data>
-  <data name="tabResult.TabIndex" type="System.Int32, mscorlib">
-    <value>3</value>
-  </data>
-  <data name="tabResult.Text" xml:space="preserve">
-    <value>Result</value>
-  </data>
-  <data name="&gt;&gt;tabResult.Name" xml:space="preserve">
-    <value>tabResult</value>
-  </data>
-  <data name="&gt;&gt;tabResult.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabResult.Parent" xml:space="preserve">
-    <value>tabs</value>
-  </data>
-  <data name="&gt;&gt;tabResult.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
   <data name="pbBest.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
@@ -1368,6 +1185,48 @@
   <data name="&gt;&gt;rtbFinalWPM.ZOrder" xml:space="preserve">
     <value>12</value>
   </data>
+  <data name="tabResult.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 24</value>
+  </data>
+  <data name="tabResult.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabResult.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1501, 568</value>
+  </data>
+  <data name="tabResult.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="tabResult.Text" xml:space="preserve">
+    <value>Result</value>
+  </data>
+  <data name="&gt;&gt;tabResult.Name" xml:space="preserve">
+    <value>tabResult</value>
+  </data>
+  <data name="&gt;&gt;tabResult.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabResult.Parent" xml:space="preserve">
+    <value>tabs</value>
+  </data>
+  <data name="&gt;&gt;tabResult.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="dgvResults.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="dgvResults.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 45</value>
+  </data>
+  <data name="dgvResults.RowHeadersWidth" type="System.Int32, mscorlib">
+    <value>51</value>
+  </data>
+  <data name="dgvResults.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1492, 501</value>
+  </data>
+  <data name="dgvResults.TabIndex" type="System.Int32, mscorlib">
+    <value>42</value>
+  </data>
   <data name="&gt;&gt;dgvResults.Name" xml:space="preserve">
     <value>dgvResults</value>
   </data>
@@ -1407,216 +1266,6 @@
   <data name="&gt;&gt;tabResultsTable.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="dgvResults.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Bottom, Left, Right</value>
-  </data>
-  <data name="dgvResults.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 45</value>
-  </data>
-  <data name="dgvResults.RowHeadersWidth" type="System.Int32, mscorlib">
-    <value>51</value>
-  </data>
-  <data name="dgvResults.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1492, 501</value>
-  </data>
-  <data name="dgvResults.TabIndex" type="System.Int32, mscorlib">
-    <value>42</value>
-  </data>
-  <data name="&gt;&gt;dgvResults.Name" xml:space="preserve">
-    <value>dgvResults</value>
-  </data>
-  <data name="&gt;&gt;dgvResults.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;dgvResults.Parent" xml:space="preserve">
-    <value>tabResultsTable</value>
-  </data>
-  <data name="&gt;&gt;dgvResults.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.Name" xml:space="preserve">
-    <value>lbShowResults</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;lbChangeCountersColor.Name" xml:space="preserve">
-    <value>lbChangeCountersColor</value>
-  </data>
-  <data name="&gt;&gt;lbChangeCountersColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbChangeCountersColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbChangeCountersColor.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.Name" xml:space="preserve">
-    <value>lbTypeBarForeColor</value>
-  </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;cbLanguage.Name" xml:space="preserve">
-    <value>cbLanguage</value>
-  </data>
-  <data name="&gt;&gt;cbLanguage.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;cbLanguage.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;cbLanguage.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.Name" xml:space="preserve">
-    <value>lbResetDefaultSettings</value>
-  </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.Name" xml:space="preserve">
-    <value>lbImportSettings</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;lbWrongWordColor.Name" xml:space="preserve">
-    <value>lbWrongWordColor</value>
-  </data>
-  <data name="&gt;&gt;lbWrongWordColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbWrongWordColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbWrongWordColor.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.Name" xml:space="preserve">
-    <value>lbExportSettings</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="&gt;&gt;lbCorrectWordColor.Name" xml:space="preserve">
-    <value>lbCorrectWordColor</value>
-  </data>
-  <data name="&gt;&gt;lbCorrectWordColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbCorrectWordColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbCorrectWordColor.ZOrder" xml:space="preserve">
-    <value>8</value>
-  </data>
-  <data name="&gt;&gt;lbCurrentWordColor.Name" xml:space="preserve">
-    <value>lbCurrentWordColor</value>
-  </data>
-  <data name="&gt;&gt;lbCurrentWordColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbCurrentWordColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbCurrentWordColor.ZOrder" xml:space="preserve">
-    <value>9</value>
-  </data>
-  <data name="&gt;&gt;lbFormBackColor.Name" xml:space="preserve">
-    <value>lbFormBackColor</value>
-  </data>
-  <data name="&gt;&gt;lbFormBackColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbFormBackColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbFormBackColor.ZOrder" xml:space="preserve">
-    <value>10</value>
-  </data>
-  <data name="&gt;&gt;lbFontColor.Name" xml:space="preserve">
-    <value>lbFontColor</value>
-  </data>
-  <data name="&gt;&gt;lbFontColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbFontColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbFontColor.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="&gt;&gt;lbChangeSelectColor.Name" xml:space="preserve">
-    <value>lbChangeSelectColor</value>
-  </data>
-  <data name="&gt;&gt;lbChangeSelectColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbChangeSelectColor.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbChangeSelectColor.ZOrder" xml:space="preserve">
-    <value>12</value>
-  </data>
-  <data name="tabSettings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 24</value>
-  </data>
-  <data name="tabSettings.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1501, 568</value>
-  </data>
-  <data name="tabSettings.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="tabSettings.Text" xml:space="preserve">
-    <value>Settings</value>
-  </data>
-  <data name="&gt;&gt;tabSettings.Name" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;tabSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabSettings.Parent" xml:space="preserve">
-    <value>tabs</value>
-  </data>
-  <data name="&gt;&gt;tabSettings.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
   <data name="lbShowResults.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
@@ -1650,77 +1299,89 @@
   <data name="&gt;&gt;lbShowResults.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="lbChangeCountersColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnCounters.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbChangeCountersColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnCounters.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbChangeCountersColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnCounters.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbChangeCountersColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 409</value>
+  <data name="clrbtnCounters.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 348</value>
   </data>
-  <data name="lbChangeCountersColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>246, 39</value>
+  <data name="clrbtnCounters.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbChangeCountersColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnCounters.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnCounters.TabIndex" type="System.Int32, mscorlib">
     <value>25</value>
   </data>
-  <data name="lbChangeCountersColor.Text" xml:space="preserve">
-    <value>Counters Color</value>
+  <data name="clrbtnCounters.Text" xml:space="preserve">
+    <value>Counters color</value>
   </data>
-  <data name="&gt;&gt;lbChangeCountersColor.Name" xml:space="preserve">
-    <value>lbChangeCountersColor</value>
+  <data name="clrbtnCounters.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbChangeCountersColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnCounters.Name" xml:space="preserve">
+    <value>clrbtnCounters</value>
   </data>
-  <data name="&gt;&gt;lbChangeCountersColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnCounters.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCounters.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbChangeCountersColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnCounters.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="lbTypeBarForeColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnTypeBarFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbTypeBarForeColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnTypeBarFont.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbTypeBarForeColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnTypeBarFont.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbTypeBarForeColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 351</value>
+  <data name="clrbtnTypeBarFont.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 291</value>
   </data>
-  <data name="lbTypeBarForeColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>316, 39</value>
+  <data name="clrbtnTypeBarFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbTypeBarForeColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnTypeBarFont.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnTypeBarFont.TabIndex" type="System.Int32, mscorlib">
     <value>21</value>
   </data>
-  <data name="lbTypeBarForeColor.Text" xml:space="preserve">
-    <value>TypeBar Fore Color</value>
+  <data name="clrbtnTypeBarFont.Text" xml:space="preserve">
+    <value>Type bar font color</value>
   </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.Name" xml:space="preserve">
-    <value>lbTypeBarForeColor</value>
+  <data name="clrbtnTypeBarFont.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnTypeBarFont.Name" xml:space="preserve">
+    <value>clrbtnTypeBarFont</value>
   </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnTypeBarFont.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnTypeBarFont.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbTypeBarForeColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnTypeBarFont.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
   <data name="cbLanguage.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
   <data name="cbLanguage.Location" type="System.Drawing.Point, System.Drawing">
-    <value>353, 49</value>
+    <value>516, 235</value>
   </data>
   <data name="cbLanguage.Size" type="System.Drawing.Size, System.Drawing">
     <value>243, 46</value>
@@ -1806,37 +1467,43 @@
   <data name="&gt;&gt;lbImportSettings.ZOrder" xml:space="preserve">
     <value>5</value>
   </data>
-  <data name="lbWrongWordColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnWrongWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbWrongWordColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnWrongWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbWrongWordColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnWrongWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbWrongWordColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 293</value>
+  <data name="clrbtnWrongWord.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 234</value>
   </data>
-  <data name="lbWrongWordColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>298, 39</value>
+  <data name="clrbtnWrongWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbWrongWordColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnWrongWord.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnWrongWord.TabIndex" type="System.Int32, mscorlib">
     <value>19</value>
   </data>
-  <data name="lbWrongWordColor.Text" xml:space="preserve">
-    <value>Wrong Word Color</value>
+  <data name="clrbtnWrongWord.Text" xml:space="preserve">
+    <value>Wrong word color</value>
   </data>
-  <data name="&gt;&gt;lbWrongWordColor.Name" xml:space="preserve">
-    <value>lbWrongWordColor</value>
+  <data name="clrbtnWrongWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbWrongWordColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnWrongWord.Name" xml:space="preserve">
+    <value>clrbtnWrongWord</value>
   </data>
-  <data name="&gt;&gt;lbWrongWordColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnWrongWord.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnWrongWord.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbWrongWordColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnWrongWord.ZOrder" xml:space="preserve">
     <value>6</value>
   </data>
   <data name="lbExportSettings.AutoSize" type="System.Boolean, mscorlib">
@@ -1872,668 +1539,230 @@
   <data name="&gt;&gt;lbExportSettings.ZOrder" xml:space="preserve">
     <value>7</value>
   </data>
-  <data name="lbCorrectWordColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnCorrectWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbCorrectWordColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnCorrectWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbCorrectWordColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnCorrectWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbCorrectWordColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 235</value>
+  <data name="clrbtnCorrectWord.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 177</value>
   </data>
-  <data name="lbCorrectWordColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>309, 39</value>
+  <data name="clrbtnCorrectWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbCorrectWordColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnCorrectWord.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnCorrectWord.TabIndex" type="System.Int32, mscorlib">
     <value>18</value>
   </data>
-  <data name="lbCorrectWordColor.Text" xml:space="preserve">
-    <value>Correct Word Color</value>
+  <data name="clrbtnCorrectWord.Text" xml:space="preserve">
+    <value>Correct word color</value>
   </data>
-  <data name="&gt;&gt;lbCorrectWordColor.Name" xml:space="preserve">
-    <value>lbCorrectWordColor</value>
+  <data name="clrbtnCorrectWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbCorrectWordColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnCorrectWord.Name" xml:space="preserve">
+    <value>clrbtnCorrectWord</value>
   </data>
-  <data name="&gt;&gt;lbCorrectWordColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnCorrectWord.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCorrectWord.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbCorrectWordColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnCorrectWord.ZOrder" xml:space="preserve">
     <value>8</value>
   </data>
-  <data name="lbCurrentWordColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnCurrentWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbCurrentWordColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnCurrentWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbCurrentWordColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnCurrentWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbCurrentWordColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 177</value>
+  <data name="clrbtnCurrentWord.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 120</value>
   </data>
-  <data name="lbCurrentWordColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>311, 39</value>
+  <data name="clrbtnCurrentWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbCurrentWordColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnCurrentWord.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnCurrentWord.TabIndex" type="System.Int32, mscorlib">
     <value>17</value>
   </data>
-  <data name="lbCurrentWordColor.Text" xml:space="preserve">
-    <value>Current Word Color</value>
+  <data name="clrbtnCurrentWord.Text" xml:space="preserve">
+    <value>Current word color</value>
   </data>
-  <data name="&gt;&gt;lbCurrentWordColor.Name" xml:space="preserve">
-    <value>lbCurrentWordColor</value>
+  <data name="clrbtnCurrentWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbCurrentWordColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnCurrentWord.Name" xml:space="preserve">
+    <value>clrbtnCurrentWord</value>
   </data>
-  <data name="&gt;&gt;lbCurrentWordColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnCurrentWord.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCurrentWord.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbCurrentWordColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnCurrentWord.ZOrder" xml:space="preserve">
     <value>9</value>
   </data>
-  <data name="lbFormBackColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnBack.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbFormBackColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnBack.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbFormBackColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnBack.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbFormBackColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 61</value>
+  <data name="clrbtnBack.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 6</value>
   </data>
-  <data name="lbFormBackColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>263, 39</value>
+  <data name="clrbtnBack.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbFormBackColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnBack.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnBack.TabIndex" type="System.Int32, mscorlib">
     <value>15</value>
   </data>
-  <data name="lbFormBackColor.Text" xml:space="preserve">
-    <value>Form BackColor</value>
+  <data name="clrbtnBack.Text" xml:space="preserve">
+    <value>Back color</value>
   </data>
-  <data name="&gt;&gt;lbFormBackColor.Name" xml:space="preserve">
-    <value>lbFormBackColor</value>
+  <data name="clrbtnBack.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbFormBackColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnBack.Name" xml:space="preserve">
+    <value>clrbtnBack</value>
   </data>
-  <data name="&gt;&gt;lbFormBackColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnBack.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnBack.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbFormBackColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnBack.ZOrder" xml:space="preserve">
     <value>10</value>
   </data>
-  <data name="lbFontColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbFontColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnFont.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbFontColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnFont.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbFontColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 119</value>
+  <data name="clrbtnFont.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 63</value>
   </data>
-  <data name="lbFontColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>176, 39</value>
+  <data name="clrbtnFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbFontColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnFont.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnFont.TabIndex" type="System.Int32, mscorlib">
     <value>16</value>
   </data>
-  <data name="lbFontColor.Text" xml:space="preserve">
-    <value>Font Color</value>
+  <data name="clrbtnFont.Text" xml:space="preserve">
+    <value>Font color</value>
   </data>
-  <data name="&gt;&gt;lbFontColor.Name" xml:space="preserve">
-    <value>lbFontColor</value>
+  <data name="clrbtnFont.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbFontColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnFont.Name" xml:space="preserve">
+    <value>clrbtnFont</value>
   </data>
-  <data name="&gt;&gt;lbFontColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnFont.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnFont.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbFontColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnFont.ZOrder" xml:space="preserve">
     <value>11</value>
   </data>
-  <data name="lbChangeSelectColor.AutoSize" type="System.Boolean, mscorlib">
+  <data name="clrbtnSelect.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbChangeSelectColor.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="clrbtnSelect.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbChangeSelectColor.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="clrbtnSelect.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbChangeSelectColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 467</value>
+  <data name="clrbtnSelect.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 405</value>
   </data>
-  <data name="lbChangeSelectColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>203, 39</value>
+  <data name="clrbtnSelect.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
   </data>
-  <data name="lbChangeSelectColor.TabIndex" type="System.Int32, mscorlib">
+  <data name="clrbtnSelect.Size" type="System.Drawing.Size, System.Drawing">
+    <value>448, 49</value>
+  </data>
+  <data name="clrbtnSelect.TabIndex" type="System.Int32, mscorlib">
     <value>26</value>
   </data>
-  <data name="lbChangeSelectColor.Text" xml:space="preserve">
-    <value>Select Color</value>
+  <data name="clrbtnSelect.Text" xml:space="preserve">
+    <value>Select color</value>
   </data>
-  <data name="&gt;&gt;lbChangeSelectColor.Name" xml:space="preserve">
-    <value>lbChangeSelectColor</value>
+  <data name="clrbtnSelect.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
   </data>
-  <data name="&gt;&gt;lbChangeSelectColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;clrbtnSelect.Name" xml:space="preserve">
+    <value>clrbtnSelect</value>
   </data>
-  <data name="&gt;&gt;lbChangeSelectColor.Parent" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnSelect.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnSelect.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
-  <data name="&gt;&gt;lbChangeSelectColor.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;clrbtnSelect.ZOrder" xml:space="preserve">
     <value>12</value>
+  </data>
+  <data name="tabSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 24</value>
+  </data>
+  <data name="tabSettings.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1501, 568</value>
+  </data>
+  <data name="tabSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="tabSettings.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="&gt;&gt;tabSettings.Name" xml:space="preserve">
+    <value>tabSettings</value>
+  </data>
+  <data name="&gt;&gt;tabSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabSettings.Parent" xml:space="preserve">
+    <value>tabs</value>
+  </data>
+  <data name="&gt;&gt;tabSettings.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="pnlKeyboard.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom</value>
-  </data>
-  <data name="&gt;&gt;lbSlash.Name" xml:space="preserve">
-    <value>lbSlash</value>
-  </data>
-  <data name="&gt;&gt;lbSlash.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbSlash.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbSlash.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;lbPeriod.Name" xml:space="preserve">
-    <value>lbPeriod</value>
-  </data>
-  <data name="&gt;&gt;lbPeriod.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbPeriod.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbPeriod.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;lbComma.Name" xml:space="preserve">
-    <value>lbComma</value>
-  </data>
-  <data name="&gt;&gt;lbComma.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbComma.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbComma.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;lbM.Name" xml:space="preserve">
-    <value>lbM</value>
-  </data>
-  <data name="&gt;&gt;lbM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbM.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbM.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="&gt;&gt;lbN.Name" xml:space="preserve">
-    <value>lbN</value>
-  </data>
-  <data name="&gt;&gt;lbN.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbN.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbN.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="&gt;&gt;lbB.Name" xml:space="preserve">
-    <value>lbB</value>
-  </data>
-  <data name="&gt;&gt;lbB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbB.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbB.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="&gt;&gt;lbV.Name" xml:space="preserve">
-    <value>lbV</value>
-  </data>
-  <data name="&gt;&gt;lbV.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbV.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbV.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="&gt;&gt;lbC.Name" xml:space="preserve">
-    <value>lbC</value>
-  </data>
-  <data name="&gt;&gt;lbC.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbC.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbC.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="&gt;&gt;lbX.Name" xml:space="preserve">
-    <value>lbX</value>
-  </data>
-  <data name="&gt;&gt;lbX.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbX.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbX.ZOrder" xml:space="preserve">
-    <value>8</value>
-  </data>
-  <data name="&gt;&gt;lbZ.Name" xml:space="preserve">
-    <value>lbZ</value>
-  </data>
-  <data name="&gt;&gt;lbZ.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbZ.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbZ.ZOrder" xml:space="preserve">
-    <value>9</value>
-  </data>
-  <data name="&gt;&gt;lbCloseBracket.Name" xml:space="preserve">
-    <value>lbCloseBracket</value>
-  </data>
-  <data name="&gt;&gt;lbCloseBracket.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbCloseBracket.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbCloseBracket.ZOrder" xml:space="preserve">
-    <value>10</value>
-  </data>
-  <data name="&gt;&gt;lbOpenBracket.Name" xml:space="preserve">
-    <value>lbOpenBracket</value>
-  </data>
-  <data name="&gt;&gt;lbOpenBracket.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbOpenBracket.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbOpenBracket.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="&gt;&gt;lbP.Name" xml:space="preserve">
-    <value>lbP</value>
-  </data>
-  <data name="&gt;&gt;lbP.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbP.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbP.ZOrder" xml:space="preserve">
-    <value>12</value>
-  </data>
-  <data name="&gt;&gt;lbO.Name" xml:space="preserve">
-    <value>lbO</value>
-  </data>
-  <data name="&gt;&gt;lbO.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbO.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbO.ZOrder" xml:space="preserve">
-    <value>13</value>
-  </data>
-  <data name="&gt;&gt;lbI.Name" xml:space="preserve">
-    <value>lbI</value>
-  </data>
-  <data name="&gt;&gt;lbI.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbI.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbI.ZOrder" xml:space="preserve">
-    <value>14</value>
-  </data>
-  <data name="&gt;&gt;lbU.Name" xml:space="preserve">
-    <value>lbU</value>
-  </data>
-  <data name="&gt;&gt;lbU.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbU.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbU.ZOrder" xml:space="preserve">
-    <value>15</value>
-  </data>
-  <data name="&gt;&gt;lbY.Name" xml:space="preserve">
-    <value>lbY</value>
-  </data>
-  <data name="&gt;&gt;lbY.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbY.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbY.ZOrder" xml:space="preserve">
-    <value>16</value>
-  </data>
-  <data name="&gt;&gt;lbT.Name" xml:space="preserve">
-    <value>lbT</value>
-  </data>
-  <data name="&gt;&gt;lbT.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbT.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbT.ZOrder" xml:space="preserve">
-    <value>17</value>
-  </data>
-  <data name="&gt;&gt;lbR.Name" xml:space="preserve">
-    <value>lbR</value>
-  </data>
-  <data name="&gt;&gt;lbR.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbR.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbR.ZOrder" xml:space="preserve">
-    <value>18</value>
-  </data>
-  <data name="&gt;&gt;lbE.Name" xml:space="preserve">
-    <value>lbE</value>
-  </data>
-  <data name="&gt;&gt;lbE.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbE.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbE.ZOrder" xml:space="preserve">
-    <value>19</value>
-  </data>
-  <data name="&gt;&gt;lbW.Name" xml:space="preserve">
-    <value>lbW</value>
-  </data>
-  <data name="&gt;&gt;lbW.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbW.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbW.ZOrder" xml:space="preserve">
-    <value>20</value>
-  </data>
-  <data name="&gt;&gt;lbQ.Name" xml:space="preserve">
-    <value>lbQ</value>
-  </data>
-  <data name="&gt;&gt;lbQ.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbQ.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbQ.ZOrder" xml:space="preserve">
-    <value>21</value>
-  </data>
-  <data name="&gt;&gt;lbQuote.Name" xml:space="preserve">
-    <value>lbQuote</value>
-  </data>
-  <data name="&gt;&gt;lbQuote.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbQuote.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbQuote.ZOrder" xml:space="preserve">
-    <value>22</value>
-  </data>
-  <data name="&gt;&gt;lbSemiColon.Name" xml:space="preserve">
-    <value>lbSemiColon</value>
-  </data>
-  <data name="&gt;&gt;lbSemiColon.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbSemiColon.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbSemiColon.ZOrder" xml:space="preserve">
-    <value>23</value>
-  </data>
-  <data name="&gt;&gt;lbL.Name" xml:space="preserve">
-    <value>lbL</value>
-  </data>
-  <data name="&gt;&gt;lbL.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbL.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbL.ZOrder" xml:space="preserve">
-    <value>24</value>
-  </data>
-  <data name="&gt;&gt;lbK.Name" xml:space="preserve">
-    <value>lbK</value>
-  </data>
-  <data name="&gt;&gt;lbK.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbK.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbK.ZOrder" xml:space="preserve">
-    <value>25</value>
-  </data>
-  <data name="&gt;&gt;lbJ.Name" xml:space="preserve">
-    <value>lbJ</value>
-  </data>
-  <data name="&gt;&gt;lbJ.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbJ.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbJ.ZOrder" xml:space="preserve">
-    <value>26</value>
-  </data>
-  <data name="&gt;&gt;lbH.Name" xml:space="preserve">
-    <value>lbH</value>
-  </data>
-  <data name="&gt;&gt;lbH.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbH.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbH.ZOrder" xml:space="preserve">
-    <value>27</value>
-  </data>
-  <data name="&gt;&gt;lbG.Name" xml:space="preserve">
-    <value>lbG</value>
-  </data>
-  <data name="&gt;&gt;lbG.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbG.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbG.ZOrder" xml:space="preserve">
-    <value>28</value>
-  </data>
-  <data name="&gt;&gt;lbF.Name" xml:space="preserve">
-    <value>lbF</value>
-  </data>
-  <data name="&gt;&gt;lbF.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbF.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbF.ZOrder" xml:space="preserve">
-    <value>29</value>
-  </data>
-  <data name="&gt;&gt;lbD.Name" xml:space="preserve">
-    <value>lbD</value>
-  </data>
-  <data name="&gt;&gt;lbD.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbD.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbD.ZOrder" xml:space="preserve">
-    <value>30</value>
-  </data>
-  <data name="&gt;&gt;lbS.Name" xml:space="preserve">
-    <value>lbS</value>
-  </data>
-  <data name="&gt;&gt;lbS.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbS.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbS.ZOrder" xml:space="preserve">
-    <value>31</value>
-  </data>
-  <data name="&gt;&gt;lbA.Name" xml:space="preserve">
-    <value>lbA</value>
-  </data>
-  <data name="&gt;&gt;lbA.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbA.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbA.ZOrder" xml:space="preserve">
-    <value>32</value>
-  </data>
-  <data name="&gt;&gt;lbSpace.Name" xml:space="preserve">
-    <value>lbSpace</value>
-  </data>
-  <data name="&gt;&gt;lbSpace.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbSpace.Parent" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;lbSpace.ZOrder" xml:space="preserve">
-    <value>33</value>
-  </data>
-  <data name="pnlKeyboard.Location" type="System.Drawing.Point, System.Drawing">
-    <value>412, 315</value>
-  </data>
-  <data name="pnlKeyboard.Size" type="System.Drawing.Size, System.Drawing">
-    <value>618, 236</value>
-  </data>
-  <data name="pnlKeyboard.TabIndex" type="System.Int32, mscorlib">
-    <value>42</value>
-  </data>
-  <data name="&gt;&gt;pnlKeyboard.Name" xml:space="preserve">
-    <value>pnlKeyboard</value>
-  </data>
-  <data name="&gt;&gt;pnlKeyboard.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;pnlKeyboard.Parent" xml:space="preserve">
-    <value>tabTyping</value>
-  </data>
-  <data name="&gt;&gt;pnlKeyboard.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="rtbWords.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Bottom, Left, Right</value>
-  </data>
-  <data name="rtbWords.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 37pt</value>
-  </data>
-  <data name="rtbWords.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 5</value>
-  </data>
-  <data name="rtbWords.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="rtbWords.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
-    <value>No</value>
-  </data>
-  <data name="rtbWords.ScrollBars" type="System.Windows.Forms.RichTextBoxScrollBars, System.Windows.Forms">
-    <value>None</value>
-  </data>
-  <data name="rtbWords.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1492, 279</value>
-  </data>
-  <data name="rtbWords.TabIndex" type="System.Int32, mscorlib">
-    <value>6</value>
-  </data>
-  <data name="rtbWords.Text" xml:space="preserve">
-    <value />
-  </data>
-  <data name="&gt;&gt;rtbWords.Name" xml:space="preserve">
-    <value>rtbWords</value>
-  </data>
-  <data name="&gt;&gt;rtbWords.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;rtbWords.Parent" xml:space="preserve">
-    <value>tabTyping</value>
-  </data>
-  <data name="&gt;&gt;rtbWords.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="tabTyping.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 24</value>
-  </data>
-  <data name="tabTyping.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
-  </data>
-  <data name="tabTyping.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1501, 568</value>
-  </data>
-  <data name="tabTyping.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="tabTyping.Text" xml:space="preserve">
-    <value>Typing</value>
-  </data>
-  <data name="&gt;&gt;tabTyping.Name" xml:space="preserve">
-    <value>tabTyping</value>
-  </data>
-  <data name="&gt;&gt;tabTyping.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;tabTyping.Parent" xml:space="preserve">
-    <value>tabs</value>
-  </data>
-  <data name="&gt;&gt;tabTyping.ZOrder" xml:space="preserve">
-    <value>0</value>
   </data>
   <data name="lbSlash.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -3756,6 +2985,93 @@
   <data name="&gt;&gt;lbSpace.ZOrder" xml:space="preserve">
     <value>33</value>
   </data>
+  <data name="pnlKeyboard.Location" type="System.Drawing.Point, System.Drawing">
+    <value>412, 315</value>
+  </data>
+  <data name="pnlKeyboard.Size" type="System.Drawing.Size, System.Drawing">
+    <value>618, 236</value>
+  </data>
+  <data name="pnlKeyboard.TabIndex" type="System.Int32, mscorlib">
+    <value>42</value>
+  </data>
+  <data name="&gt;&gt;pnlKeyboard.Name" xml:space="preserve">
+    <value>pnlKeyboard</value>
+  </data>
+  <data name="&gt;&gt;pnlKeyboard.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlKeyboard.Parent" xml:space="preserve">
+    <value>tabTyping</value>
+  </data>
+  <data name="&gt;&gt;pnlKeyboard.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="rtbWords.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="rtbWords.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 37pt</value>
+  </data>
+  <data name="rtbWords.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 5</value>
+  </data>
+  <data name="rtbWords.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 2, 3, 2</value>
+  </data>
+  <data name="rtbWords.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="rtbWords.ScrollBars" type="System.Windows.Forms.RichTextBoxScrollBars, System.Windows.Forms">
+    <value>None</value>
+  </data>
+  <data name="rtbWords.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1492, 279</value>
+  </data>
+  <data name="rtbWords.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="rtbWords.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="&gt;&gt;rtbWords.Name" xml:space="preserve">
+    <value>rtbWords</value>
+  </data>
+  <data name="&gt;&gt;rtbWords.Type" xml:space="preserve">
+    <value>System.Windows.Forms.RichTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;rtbWords.Parent" xml:space="preserve">
+    <value>tabTyping</value>
+  </data>
+  <data name="&gt;&gt;rtbWords.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="tabTyping.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 24</value>
+  </data>
+  <data name="tabTyping.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 3, 3</value>
+  </data>
+  <data name="tabTyping.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1501, 568</value>
+  </data>
+  <data name="tabTyping.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tabTyping.Text" xml:space="preserve">
+    <value>Typing</value>
+  </data>
+  <data name="&gt;&gt;tabTyping.Name" xml:space="preserve">
+    <value>tabTyping</value>
+  </data>
+  <data name="&gt;&gt;tabTyping.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabTyping.Parent" xml:space="preserve">
+    <value>tabs</value>
+  </data>
+  <data name="&gt;&gt;tabTyping.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
   <data name="tabs.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Bottom, Left, Right</value>
   </data>
@@ -3784,7 +3100,7 @@
     <value>tabs</value>
   </data>
   <data name="&gt;&gt;tabs.Type" xml:space="preserve">
-    <value>Typing_Test.Form1+BorderlessTabControl, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>Typing_Test.TypingTest+BorderlessTabControl, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;tabs.Parent" xml:space="preserve">
     <value>$this</value>
@@ -4200,7 +3516,7 @@
     <value>System.Windows.Forms.SaveFileDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
-    <value>Form1</value>
+    <value>TypingTest</value>
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>

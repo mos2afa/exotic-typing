@@ -7,9 +7,9 @@ using System.Windows.Forms;
 
 namespace Typing_Test
 {
-    public partial class Form1 : Form
+    public partial class TypingTest : Form
     {
-        public Form1()
+        public TypingTest()
         {
             InitializeComponent();
         }

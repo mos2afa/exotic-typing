@@ -21,7 +21,7 @@ namespace Typing_Test
             //form1.Show();
             //Application.Run();
 
-            Application.Run(new Form1());
+            Application.Run(new TypingTest());
         }
     }
 }

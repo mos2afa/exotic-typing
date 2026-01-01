@@ -7,7 +7,7 @@ using static Typing_Test.AppSettings;
 
 namespace Typing_Test
 {
-    public partial class Form1
+    public partial class TypingTest
     {
         static short NumberOfSeconds = 15;
 
@@ -52,7 +52,7 @@ namespace Typing_Test
             rtbWords.ScrollToCaret();
         }
 
-        private void SetFirstWordColor()
+        public void SetFirstWordColor()
         {
             IndexOfFirstCharOfCurrentWord = 0;
             rtbWords.Select(IndexOfFirstCharOfCurrentWord, CurrentWords[0].Length);

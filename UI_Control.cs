@@ -14,7 +14,7 @@ using System.Net.Configuration;
 
 namespace Typing_Test
 {
-    public partial class Form1
+    public partial class TypingTest
     {
         private void LoadColorsSettings(AppSettings settings)
         {
@@ -25,7 +25,7 @@ namespace Typing_Test
             ChangeCountersForeColor(color(settings.CountersColor));   
         }
 
-        private void ChangeCountersForeColor(Color TargetColor)
+        public void ChangeCountersForeColor(Color TargetColor)
         {
             tbTimer.ForeColor = TargetColor;
             tbLiveWPM.ForeColor = TargetColor;
@@ -38,7 +38,7 @@ namespace Typing_Test
             pbBest.BackColor = TargetColor;
         }
 
-        private void ChangeCountersBackColor(Color TargetColor)
+        public void ChangeCountersBackColor(Color TargetColor)
         {
             tbTimer.BackColor = TargetColor;
             tbLiveWPM.BackColor = TargetColor;

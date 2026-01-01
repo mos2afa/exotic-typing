@@ -3,10 +3,11 @@ using System;
 using System.ComponentModel;
 using System.Windows.Forms;
 using System.Drawing;
+using Color_Button;
 
 namespace Typing_Test
 {
-    partial class Form1
+    partial class TypingTest
     {
         /// <summary>
         /// Required designer variable.
@@ -60,7 +61,7 @@ namespace Typing_Test
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
             this.tbType = new System.Windows.Forms.TextBox();
             this.btn10 = new System.Windows.Forms.Button();
             this.btn25 = new System.Windows.Forms.Button();
@@ -102,18 +103,18 @@ namespace Typing_Test
             this.dgvResults = new System.Windows.Forms.DataGridView();
             this.tabSettings = new System.Windows.Forms.TabPage();
             this.lbShowResults = new System.Windows.Forms.Label();
-            this.lbChangeCountersColor = new System.Windows.Forms.Label();
-            this.lbTypeBarForeColor = new System.Windows.Forms.Label();
+            this.clrbtnCounters = new Color_Button.ColorButton();
+            this.clrbtnTypeBarFont = new Color_Button.ColorButton();
             this.cbLanguage = new System.Windows.Forms.ComboBox();
             this.lbResetDefaultSettings = new System.Windows.Forms.Label();
             this.lbImportSettings = new System.Windows.Forms.Label();
-            this.lbWrongWordColor = new System.Windows.Forms.Label();
+            this.clrbtnWrongWord = new Color_Button.ColorButton();
             this.lbExportSettings = new System.Windows.Forms.Label();
-            this.lbCorrectWordColor = new System.Windows.Forms.Label();
-            this.lbCurrentWordColor = new System.Windows.Forms.Label();
-            this.lbFormBackColor = new System.Windows.Forms.Label();
-            this.lbFontColor = new System.Windows.Forms.Label();
-            this.lbChangeSelectColor = new System.Windows.Forms.Label();
+            this.clrbtnCorrectWord = new Color_Button.ColorButton();
+            this.clrbtnCurrentWord = new Color_Button.ColorButton();
+            this.clrbtnBack = new Color_Button.ColorButton();
+            this.clrbtnFont = new Color_Button.ColorButton();
+            this.clrbtnSelect = new Color_Button.ColorButton();
             this.tabTyping = new System.Windows.Forms.TabPage();
             this.pnlKeyboard = new System.Windows.Forms.Panel();
             this.lbSlash = new System.Windows.Forms.Label();
@@ -151,7 +152,7 @@ namespace Typing_Test
             this.lbA = new System.Windows.Forms.Label();
             this.lbSpace = new System.Windows.Forms.Label();
             this.rtbWords = new System.Windows.Forms.RichTextBox();
-            this.tabs = new Typing_Test.Form1.BorderlessTabControl();
+            this.tabs = new Typing_Test.TypingTest.BorderlessTabControl();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
             this.tabResult.SuspendLayout();
@@ -578,18 +579,18 @@ namespace Typing_Test
             // 
             this.tabSettings.BackColor = System.Drawing.Color.Black;
             this.tabSettings.Controls.Add(this.lbShowResults);
-            this.tabSettings.Controls.Add(this.lbChangeCountersColor);
-            this.tabSettings.Controls.Add(this.lbTypeBarForeColor);
+            this.tabSettings.Controls.Add(this.clrbtnCounters);
+            this.tabSettings.Controls.Add(this.clrbtnTypeBarFont);
             this.tabSettings.Controls.Add(this.cbLanguage);
             this.tabSettings.Controls.Add(this.lbResetDefaultSettings);
             this.tabSettings.Controls.Add(this.lbImportSettings);
-            this.tabSettings.Controls.Add(this.lbWrongWordColor);
+            this.tabSettings.Controls.Add(this.clrbtnWrongWord);
             this.tabSettings.Controls.Add(this.lbExportSettings);
-            this.tabSettings.Controls.Add(this.lbCorrectWordColor);
-            this.tabSettings.Controls.Add(this.lbCurrentWordColor);
-            this.tabSettings.Controls.Add(this.lbFormBackColor);
-            this.tabSettings.Controls.Add(this.lbFontColor);
-            this.tabSettings.Controls.Add(this.lbChangeSelectColor);
+            this.tabSettings.Controls.Add(this.clrbtnCorrectWord);
+            this.tabSettings.Controls.Add(this.clrbtnCurrentWord);
+            this.tabSettings.Controls.Add(this.clrbtnBack);
+            this.tabSettings.Controls.Add(this.clrbtnFont);
+            this.tabSettings.Controls.Add(this.clrbtnSelect);
             resources.ApplyResources(this.tabSettings, "tabSettings");
             this.tabSettings.Name = "tabSettings";
             // 
@@ -601,21 +602,23 @@ namespace Typing_Test
             this.lbShowResults.Name = "lbShowResults";
             this.lbShowResults.Click += new System.EventHandler(this.lbShowResults_Click);
             // 
-            // lbChangeCountersColor
+            // clrbtnCounters
             // 
-            resources.ApplyResources(this.lbChangeCountersColor, "lbChangeCountersColor");
-            this.lbChangeCountersColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbChangeCountersColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbChangeCountersColor.Name = "lbChangeCountersColor";
-            this.lbChangeCountersColor.Click += new System.EventHandler(this.lbChangeCountersColor_Click);
+            resources.ApplyResources(this.clrbtnCounters, "clrbtnCounters");
+            this.clrbtnCounters.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnCounters.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCounters.Name = "clrbtnCounters";
+            this.clrbtnCounters.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCounters.Click += new System.EventHandler(this.lbChangeCountersColor_Click);
             // 
-            // lbTypeBarForeColor
+            // clrbtnTypeBarFont
             // 
-            resources.ApplyResources(this.lbTypeBarForeColor, "lbTypeBarForeColor");
-            this.lbTypeBarForeColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbTypeBarForeColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbTypeBarForeColor.Name = "lbTypeBarForeColor";
-            this.lbTypeBarForeColor.Click += new System.EventHandler(this.lbChangetbTypeForeColor_Click);
+            resources.ApplyResources(this.clrbtnTypeBarFont, "clrbtnTypeBarFont");
+            this.clrbtnTypeBarFont.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnTypeBarFont.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnTypeBarFont.Name = "clrbtnTypeBarFont";
+            this.clrbtnTypeBarFont.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnTypeBarFont.Click += new System.EventHandler(this.lbChangetbTypeForeColor_Click);
             // 
             // cbLanguage
             // 
@@ -645,13 +648,14 @@ namespace Typing_Test
             this.lbImportSettings.Name = "lbImportSettings";
             this.lbImportSettings.Click += new System.EventHandler(this.lbImportSettings_Click);
             // 
-            // lbWrongWordColor
+            // clrbtnWrongWord
             // 
-            resources.ApplyResources(this.lbWrongWordColor, "lbWrongWordColor");
-            this.lbWrongWordColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbWrongWordColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbWrongWordColor.Name = "lbWrongWordColor";
-            this.lbWrongWordColor.Click += new System.EventHandler(this.lbChangeWrongWordColor_Click);
+            resources.ApplyResources(this.clrbtnWrongWord, "clrbtnWrongWord");
+            this.clrbtnWrongWord.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnWrongWord.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnWrongWord.Name = "clrbtnWrongWord";
+            this.clrbtnWrongWord.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnWrongWord.Click += new System.EventHandler(this.lbChangeWrongWordColor_Click);
             // 
             // lbExportSettings
             // 
@@ -661,45 +665,50 @@ namespace Typing_Test
             this.lbExportSettings.Name = "lbExportSettings";
             this.lbExportSettings.Click += new System.EventHandler(this.lbExportSettings_Click);
             // 
-            // lbCorrectWordColor
+            // clrbtnCorrectWord
             // 
-            resources.ApplyResources(this.lbCorrectWordColor, "lbCorrectWordColor");
-            this.lbCorrectWordColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbCorrectWordColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbCorrectWordColor.Name = "lbCorrectWordColor";
-            this.lbCorrectWordColor.Click += new System.EventHandler(this.lbChangeCorrectWordColor_Click);
+            resources.ApplyResources(this.clrbtnCorrectWord, "clrbtnCorrectWord");
+            this.clrbtnCorrectWord.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnCorrectWord.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCorrectWord.Name = "clrbtnCorrectWord";
+            this.clrbtnCorrectWord.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCorrectWord.Click += new System.EventHandler(this.lbChangeCorrectWordColor_Click);
             // 
-            // lbCurrentWordColor
+            // clrbtnCurrentWord
             // 
-            resources.ApplyResources(this.lbCurrentWordColor, "lbCurrentWordColor");
-            this.lbCurrentWordColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbCurrentWordColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbCurrentWordColor.Name = "lbCurrentWordColor";
-            this.lbCurrentWordColor.Click += new System.EventHandler(this.lbChangeCurrentWordColor_Click);
+            resources.ApplyResources(this.clrbtnCurrentWord, "clrbtnCurrentWord");
+            this.clrbtnCurrentWord.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnCurrentWord.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCurrentWord.Name = "clrbtnCurrentWord";
+            this.clrbtnCurrentWord.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCurrentWord.Click += new System.EventHandler(this.lbChangeCurrentWordColor_Click);
             // 
-            // lbFormBackColor
+            // clrbtnBack
             // 
-            resources.ApplyResources(this.lbFormBackColor, "lbFormBackColor");
-            this.lbFormBackColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbFormBackColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbFormBackColor.Name = "lbFormBackColor";
-            this.lbFormBackColor.Click += new System.EventHandler(this.lbChangeFormBackColor_Click);
+            resources.ApplyResources(this.clrbtnBack, "clrbtnBack");
+            this.clrbtnBack.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnBack.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnBack.Name = "clrbtnBack";
+            this.clrbtnBack.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnBack.Click += new System.EventHandler(this.lbChangeFormBackColor_Click);
             // 
-            // lbFontColor
+            // clrbtnFont
             // 
-            resources.ApplyResources(this.lbFontColor, "lbFontColor");
-            this.lbFontColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbFontColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbFontColor.Name = "lbFontColor";
-            this.lbFontColor.Click += new System.EventHandler(this.lbChangertbWordsForeColor_Click);
+            resources.ApplyResources(this.clrbtnFont, "clrbtnFont");
+            this.clrbtnFont.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnFont.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnFont.Name = "clrbtnFont";
+            this.clrbtnFont.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnFont.Click += new System.EventHandler(this.lbChangertbWordsForeColor_Click);
             // 
-            // lbChangeSelectColor
+            // clrbtnSelect
             // 
-            resources.ApplyResources(this.lbChangeSelectColor, "lbChangeSelectColor");
-            this.lbChangeSelectColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbChangeSelectColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbChangeSelectColor.Name = "lbChangeSelectColor";
-            this.lbChangeSelectColor.Click += new System.EventHandler(this.lbChangeSelectColor_Click);
+            resources.ApplyResources(this.clrbtnSelect, "clrbtnSelect");
+            this.clrbtnSelect.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnSelect.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnSelect.Name = "clrbtnSelect";
+            this.clrbtnSelect.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnSelect.Click += new System.EventHandler(this.lbChangeSelectColor_Click);
             // 
             // tabTyping
             // 
@@ -1012,7 +1021,7 @@ namespace Typing_Test
             this.tabs.TabStop = false;
             this.tabs.SelectedIndexChanged += new System.EventHandler(this.tabs_SelectedIndexChanged);
             // 
-            // Form1
+            // TypingTest
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -1038,7 +1047,7 @@ namespace Typing_Test
             this.Controls.Add(this.btnSettings);
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
-            this.Name = "Form1";
+            this.Name = "TypingTest";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form1_FormClosing);
             this.Load += new System.EventHandler(this.Form1_Load);
@@ -1107,18 +1116,10 @@ namespace Typing_Test
         private DataGridView dgvResults;
         private TabPage tabSettings;
         private Label lbShowResults;
-        private Label lbChangeCountersColor;
-        private Label lbTypeBarForeColor;
         private ComboBox cbLanguage;
         private Label lbResetDefaultSettings;
         private Label lbImportSettings;
-        private Label lbWrongWordColor;
         private Label lbExportSettings;
-        private Label lbCorrectWordColor;
-        private Label lbCurrentWordColor;
-        private Label lbFormBackColor;
-        private Label lbFontColor;
-        private Label lbChangeSelectColor;
         private TabPage tabTyping;
         private Panel pnlKeyboard;
         public Label lbCloseBracket;
@@ -1157,6 +1158,14 @@ namespace Typing_Test
         public Label lbZ;
         public RichTextBox rtbWords;
         private BorderlessTabControl tabs;
+        public ColorButton clrbtnCounters;
+        public ColorButton clrbtnTypeBarFont;
+        public ColorButton clrbtnWrongWord;
+        public ColorButton clrbtnCorrectWord;
+        public ColorButton clrbtnCurrentWord;
+        public ColorButton clrbtnBack;
+        public ColorButton clrbtnFont;
+        public ColorButton clrbtnSelect;
     }
 }
 
