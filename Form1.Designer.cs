@@ -101,19 +101,24 @@ namespace Typing_Test
             this.tabResultsTable = new System.Windows.Forms.TabPage();
             this.dgvResults = new System.Windows.Forms.DataGridView();
             this.tabSettings = new System.Windows.Forms.TabPage();
-            this.lbShowResults = new System.Windows.Forms.Label();
+            this.flpnlSettings = new System.Windows.Forms.FlowLayoutPanel();
+            this.pnlLang = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.cbLanguage = new System.Windows.Forms.ComboBox();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.label2 = new System.Windows.Forms.Label();
+            this.lbFormBackColor = new System.Windows.Forms.Label();
+            this.lbChangeSelectColor = new System.Windows.Forms.Label();
             this.lbChangeCountersColor = new System.Windows.Forms.Label();
             this.lbTypeBarForeColor = new System.Windows.Forms.Label();
-            this.cbLanguage = new System.Windows.Forms.ComboBox();
-            this.lbResetDefaultSettings = new System.Windows.Forms.Label();
-            this.lbImportSettings = new System.Windows.Forms.Label();
             this.lbWrongWordColor = new System.Windows.Forms.Label();
-            this.lbExportSettings = new System.Windows.Forms.Label();
             this.lbCorrectWordColor = new System.Windows.Forms.Label();
             this.lbCurrentWordColor = new System.Windows.Forms.Label();
-            this.lbFormBackColor = new System.Windows.Forms.Label();
             this.lbFontColor = new System.Windows.Forms.Label();
-            this.lbChangeSelectColor = new System.Windows.Forms.Label();
+            this.lbExportSettings = new System.Windows.Forms.Label();
+            this.lbImportSettings = new System.Windows.Forms.Label();
+            this.lbResetDefaultSettings = new System.Windows.Forms.Label();
+            this.lbShowResults = new System.Windows.Forms.Label();
             this.tabTyping = new System.Windows.Forms.TabPage();
             this.pnlKeyboard = new System.Windows.Forms.Panel();
             this.lbSlash = new System.Windows.Forms.Label();
@@ -159,6 +164,9 @@ namespace Typing_Test
             this.tabResultsTable.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvResults)).BeginInit();
             this.tabSettings.SuspendLayout();
+            this.flpnlSettings.SuspendLayout();
+            this.pnlLang.SuspendLayout();
+            this.panel1.SuspendLayout();
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
             this.tabs.SuspendLayout();
@@ -577,29 +585,85 @@ namespace Typing_Test
             // tabSettings
             // 
             this.tabSettings.BackColor = System.Drawing.Color.Black;
-            this.tabSettings.Controls.Add(this.lbShowResults);
-            this.tabSettings.Controls.Add(this.lbChangeCountersColor);
-            this.tabSettings.Controls.Add(this.lbTypeBarForeColor);
-            this.tabSettings.Controls.Add(this.cbLanguage);
-            this.tabSettings.Controls.Add(this.lbResetDefaultSettings);
-            this.tabSettings.Controls.Add(this.lbImportSettings);
-            this.tabSettings.Controls.Add(this.lbWrongWordColor);
-            this.tabSettings.Controls.Add(this.lbExportSettings);
-            this.tabSettings.Controls.Add(this.lbCorrectWordColor);
-            this.tabSettings.Controls.Add(this.lbCurrentWordColor);
-            this.tabSettings.Controls.Add(this.lbFormBackColor);
-            this.tabSettings.Controls.Add(this.lbFontColor);
-            this.tabSettings.Controls.Add(this.lbChangeSelectColor);
+            this.tabSettings.Controls.Add(this.flpnlSettings);
             resources.ApplyResources(this.tabSettings, "tabSettings");
             this.tabSettings.Name = "tabSettings";
             // 
-            // lbShowResults
+            // flpnlSettings
             // 
-            resources.ApplyResources(this.lbShowResults, "lbShowResults");
-            this.lbShowResults.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbShowResults.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbShowResults.Name = "lbShowResults";
-            this.lbShowResults.Click += new System.EventHandler(this.lbShowResults_Click);
+            resources.ApplyResources(this.flpnlSettings, "flpnlSettings");
+            this.flpnlSettings.Controls.Add(this.pnlLang);
+            this.flpnlSettings.Controls.Add(this.panel1);
+            this.flpnlSettings.Controls.Add(this.lbExportSettings);
+            this.flpnlSettings.Controls.Add(this.lbImportSettings);
+            this.flpnlSettings.Controls.Add(this.lbResetDefaultSettings);
+            this.flpnlSettings.Controls.Add(this.lbShowResults);
+            this.flpnlSettings.Name = "flpnlSettings";
+            // 
+            // pnlLang
+            // 
+            this.pnlLang.BackColor = System.Drawing.Color.Black;
+            this.pnlLang.Controls.Add(this.label1);
+            this.pnlLang.Controls.Add(this.cbLanguage);
+            this.pnlLang.ForeColor = System.Drawing.Color.Black;
+            resources.ApplyResources(this.pnlLang, "pnlLang");
+            this.pnlLang.Name = "pnlLang";
+            // 
+            // label1
+            // 
+            resources.ApplyResources(this.label1, "label1");
+            this.label1.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.label1.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label1.Name = "label1";
+            // 
+            // cbLanguage
+            // 
+            this.cbLanguage.BackColor = System.Drawing.Color.Black;
+            this.cbLanguage.DisplayMember = "0";
+            this.cbLanguage.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            resources.ApplyResources(this.cbLanguage, "cbLanguage");
+            this.cbLanguage.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.cbLanguage.FormattingEnabled = true;
+            this.cbLanguage.Name = "cbLanguage";
+            this.cbLanguage.TabStop = false;
+            this.cbLanguage.SelectedIndexChanged += new System.EventHandler(this.cbLanguage_SelectedIndexChanged);
+            // 
+            // panel1
+            // 
+            this.panel1.Controls.Add(this.label2);
+            this.panel1.Controls.Add(this.lbFormBackColor);
+            this.panel1.Controls.Add(this.lbChangeSelectColor);
+            this.panel1.Controls.Add(this.lbChangeCountersColor);
+            this.panel1.Controls.Add(this.lbTypeBarForeColor);
+            this.panel1.Controls.Add(this.lbWrongWordColor);
+            this.panel1.Controls.Add(this.lbCorrectWordColor);
+            this.panel1.Controls.Add(this.lbCurrentWordColor);
+            this.panel1.Controls.Add(this.lbFontColor);
+            resources.ApplyResources(this.panel1, "panel1");
+            this.panel1.Name = "panel1";
+            // 
+            // label2
+            // 
+            resources.ApplyResources(this.label2, "label2");
+            this.label2.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.label2.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label2.Name = "label2";
+            // 
+            // lbFormBackColor
+            // 
+            resources.ApplyResources(this.lbFormBackColor, "lbFormBackColor");
+            this.lbFormBackColor.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbFormBackColor.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbFormBackColor.Name = "lbFormBackColor";
+            this.lbFormBackColor.Click += new System.EventHandler(this.lbChangeFormBackColor_Click);
+            // 
+            // lbChangeSelectColor
+            // 
+            resources.ApplyResources(this.lbChangeSelectColor, "lbChangeSelectColor");
+            this.lbChangeSelectColor.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbChangeSelectColor.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbChangeSelectColor.Name = "lbChangeSelectColor";
+            this.lbChangeSelectColor.Click += new System.EventHandler(this.lbChangeSelectColor_Click);
             // 
             // lbChangeCountersColor
             // 
@@ -617,34 +681,6 @@ namespace Typing_Test
             this.lbTypeBarForeColor.Name = "lbTypeBarForeColor";
             this.lbTypeBarForeColor.Click += new System.EventHandler(this.lbChangetbTypeForeColor_Click);
             // 
-            // cbLanguage
-            // 
-            this.cbLanguage.BackColor = System.Drawing.Color.Black;
-            this.cbLanguage.DisplayMember = "0";
-            this.cbLanguage.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            resources.ApplyResources(this.cbLanguage, "cbLanguage");
-            this.cbLanguage.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.cbLanguage.FormattingEnabled = true;
-            this.cbLanguage.Name = "cbLanguage";
-            this.cbLanguage.TabStop = false;
-            this.cbLanguage.SelectedIndexChanged += new System.EventHandler(this.cbLanguage_SelectedIndexChanged);
-            // 
-            // lbResetDefaultSettings
-            // 
-            resources.ApplyResources(this.lbResetDefaultSettings, "lbResetDefaultSettings");
-            this.lbResetDefaultSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbResetDefaultSettings.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbResetDefaultSettings.Name = "lbResetDefaultSettings";
-            this.lbResetDefaultSettings.Click += new System.EventHandler(this.lbResetDefaultSettings_Click);
-            // 
-            // lbImportSettings
-            // 
-            resources.ApplyResources(this.lbImportSettings, "lbImportSettings");
-            this.lbImportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbImportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbImportSettings.Name = "lbImportSettings";
-            this.lbImportSettings.Click += new System.EventHandler(this.lbImportSettings_Click);
-            // 
             // lbWrongWordColor
             // 
             resources.ApplyResources(this.lbWrongWordColor, "lbWrongWordColor");
@@ -652,14 +688,6 @@ namespace Typing_Test
             this.lbWrongWordColor.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbWrongWordColor.Name = "lbWrongWordColor";
             this.lbWrongWordColor.Click += new System.EventHandler(this.lbChangeWrongWordColor_Click);
-            // 
-            // lbExportSettings
-            // 
-            resources.ApplyResources(this.lbExportSettings, "lbExportSettings");
-            this.lbExportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbExportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbExportSettings.Name = "lbExportSettings";
-            this.lbExportSettings.Click += new System.EventHandler(this.lbExportSettings_Click);
             // 
             // lbCorrectWordColor
             // 
@@ -677,14 +705,6 @@ namespace Typing_Test
             this.lbCurrentWordColor.Name = "lbCurrentWordColor";
             this.lbCurrentWordColor.Click += new System.EventHandler(this.lbChangeCurrentWordColor_Click);
             // 
-            // lbFormBackColor
-            // 
-            resources.ApplyResources(this.lbFormBackColor, "lbFormBackColor");
-            this.lbFormBackColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbFormBackColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbFormBackColor.Name = "lbFormBackColor";
-            this.lbFormBackColor.Click += new System.EventHandler(this.lbChangeFormBackColor_Click);
-            // 
             // lbFontColor
             // 
             resources.ApplyResources(this.lbFontColor, "lbFontColor");
@@ -693,13 +713,37 @@ namespace Typing_Test
             this.lbFontColor.Name = "lbFontColor";
             this.lbFontColor.Click += new System.EventHandler(this.lbChangertbWordsForeColor_Click);
             // 
-            // lbChangeSelectColor
+            // lbExportSettings
             // 
-            resources.ApplyResources(this.lbChangeSelectColor, "lbChangeSelectColor");
-            this.lbChangeSelectColor.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbChangeSelectColor.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbChangeSelectColor.Name = "lbChangeSelectColor";
-            this.lbChangeSelectColor.Click += new System.EventHandler(this.lbChangeSelectColor_Click);
+            resources.ApplyResources(this.lbExportSettings, "lbExportSettings");
+            this.lbExportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbExportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbExportSettings.Name = "lbExportSettings";
+            this.lbExportSettings.Click += new System.EventHandler(this.lbExportSettings_Click);
+            // 
+            // lbImportSettings
+            // 
+            resources.ApplyResources(this.lbImportSettings, "lbImportSettings");
+            this.lbImportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbImportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbImportSettings.Name = "lbImportSettings";
+            this.lbImportSettings.Click += new System.EventHandler(this.lbImportSettings_Click);
+            // 
+            // lbResetDefaultSettings
+            // 
+            resources.ApplyResources(this.lbResetDefaultSettings, "lbResetDefaultSettings");
+            this.lbResetDefaultSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbResetDefaultSettings.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbResetDefaultSettings.Name = "lbResetDefaultSettings";
+            this.lbResetDefaultSettings.Click += new System.EventHandler(this.lbResetDefaultSettings_Click);
+            // 
+            // lbShowResults
+            // 
+            resources.ApplyResources(this.lbShowResults, "lbShowResults");
+            this.lbShowResults.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbShowResults.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbShowResults.Name = "lbShowResults";
+            this.lbShowResults.Click += new System.EventHandler(this.lbShowResults_Click);
             // 
             // tabTyping
             // 
@@ -1054,7 +1098,12 @@ namespace Typing_Test
             this.tabResultsTable.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvResults)).EndInit();
             this.tabSettings.ResumeLayout(false);
-            this.tabSettings.PerformLayout();
+            this.flpnlSettings.ResumeLayout(false);
+            this.flpnlSettings.PerformLayout();
+            this.pnlLang.ResumeLayout(false);
+            this.pnlLang.PerformLayout();
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.tabTyping.ResumeLayout(false);
             this.pnlKeyboard.ResumeLayout(false);
             this.pnlKeyboard.PerformLayout();
@@ -1157,6 +1206,11 @@ namespace Typing_Test
         public Label lbZ;
         public RichTextBox rtbWords;
         private BorderlessTabControl tabs;
+        private FlowLayoutPanel flpnlSettings;
+        private Panel pnlLang;
+        private Label label1;
+        private Panel panel1;
+        private Label label2;
     }
 }
 
