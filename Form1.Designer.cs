@@ -152,6 +152,7 @@ namespace Typing_Test
             this.lbSpace = new System.Windows.Forms.Label();
             this.rtbWords = new System.Windows.Forms.RichTextBox();
             this.tabs = new Typing_Test.Form1.BorderlessTabControl();
+            this.tabProfile = new System.Windows.Forms.TabPage();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
             this.tabResult.SuspendLayout();
@@ -1007,10 +1008,17 @@ namespace Typing_Test
             this.tabs.Controls.Add(this.tabSettings);
             this.tabs.Controls.Add(this.tabResultsTable);
             this.tabs.Controls.Add(this.tabResult);
+            this.tabs.Controls.Add(this.tabProfile);
             this.tabs.Name = "tabs";
             this.tabs.SelectedIndex = 0;
             this.tabs.TabStop = false;
             this.tabs.SelectedIndexChanged += new System.EventHandler(this.tabs_SelectedIndexChanged);
+            // 
+            // tabProfile
+            // 
+            this.tabProfile.BackColor = System.Drawing.Color.Black;
+            resources.ApplyResources(this.tabProfile, "tabProfile");
+            this.tabProfile.Name = "tabProfile";
             // 
             // Form1
             // 
@@ -1157,6 +1165,7 @@ namespace Typing_Test
         public Label lbZ;
         public RichTextBox rtbWords;
         private BorderlessTabControl tabs;
+        private TabPage tabProfile;
     }
 }
 
