@@ -2,6 +2,7 @@
 using System.ComponentModel;
 using System.Drawing;
 using System.Windows.Forms;
+using Typing_Test;
 namespace Color_Button
 {
     public class ColorButton : Button
@@ -14,7 +15,12 @@ namespace Color_Button
         public Color SelectedColor
         {
             get => _selectedColor;
-            set { _selectedColor = value; Invalidate(); }
+            set 
+            { 
+                _selectedColor = value;
+                Invalidate();
+                form?.settings.UpdateSettings(form);
+            }
         }
 
         [Category("Misc")]
@@ -30,6 +36,13 @@ namespace Color_Button
                 UpdatePadding();
                 Invalidate();
             }
+        }
+
+        public static TypingTest form;
+
+        public static void Bind(TypingTest typingTestForm )
+        {
+            form = typingTestForm;
         }
 
         public ColorButton()

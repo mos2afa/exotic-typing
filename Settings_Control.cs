@@ -5,6 +5,7 @@ using System.IO;
 using DocumentFormat.OpenXml.Presentation;
 using Control = System.Windows.Forms.Control;
 using static Typing_Test.AppSettings;
+using Color_Button;
 
 namespace Typing_Test
 {
@@ -12,7 +13,7 @@ namespace Typing_Test
     {
         System.Windows.Forms.Button CurrentBtn;
 
-        AppSettings settings;
+        public AppSettings settings;
 
         private void LoadFirstTime()
         {
@@ -52,6 +53,8 @@ namespace Typing_Test
             InitializeKeyboardDictionary();
 
             CheckCapsLock();
+
+            ColorButton.Bind(this);
         }
 
         private void PerformBtnTimeClick()
@@ -144,8 +147,7 @@ namespace Typing_Test
             cdChangeColor.Color = this.BackColor;
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
-                this.BackColor = cdChangeColor.Color;
-                AppSettings.SaveToFile(settings);
+                clrbtnBack.SelectedColor = cdChangeColor.Color;
             }
         }
 
