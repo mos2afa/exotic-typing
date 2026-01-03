@@ -121,6 +121,8 @@ namespace Typing_Test
                     tabs.SelectTab(tabTyping);
                 }
                 tbType.Focus();
+
+                flpnlSettings.AutoScrollPosition = new Point(0, 0);
             }
 
             CanType();
@@ -133,6 +135,10 @@ namespace Typing_Test
             pnlKeyboard.Controls.OfType<Label>().ToList().ForEach(lbl => lbl.BackColor = this.BackColor);
             tabs.TabPages.OfType<TabPage>().ToList().ForEach(p => p.BackColor = this.BackColor);
 
+            flpnlSettings.BackColor = this.BackColor;
+            pnlColors.BackColor = this.BackColor;
+            pnlLanguage.BackColor = this.BackColor;
+            pnlConfig.BackColor = this.BackColor;
             pnlKeyboard.BackColor = this.BackColor;
             rtbWords.BackColor = this.BackColor;
             tbType.BackColor = this.BackColor;

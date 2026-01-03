@@ -1,4 +1,5 @@
 ﻿using DocumentFormat.OpenXml.Office.SpreadSheetML.Y2023.MsForms;
+using DocumentFormat.OpenXml.Packaging;
 using System;
 using System.Diagnostics;
 using System.Drawing;
@@ -167,17 +168,53 @@ namespace Typing_Test
             dgvResults.DataSource = null;
         }
 
+        private void ShowModsButtons()
+        {
+            btnTime.Show();
+            btnWords.Show();
+
+            btn10.Show();
+            btn25.Show();
+            btn50.Show();
+            btn100.Show();
+
+            btn15.Show();
+            btn30.Show();
+            btn60.Show();
+            btn120.Show();
+        }
+
+        private void HideModsButtons()
+        {
+            btnTime.Hide();
+            btnWords.Hide();
+
+            btn10.Hide();
+            btn25.Hide();
+            btn50.Hide();
+            btn100.Hide();
+
+            btn15.Hide();
+            btn30.Hide();
+            btn60.Hide();
+            btn120.Hide();
+        }
+
         private void tabs_SelectedIndexChanged(object sender, EventArgs e)
         {
             if(tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
             {
                 btnRestart.Show();
                 tbType.Show();
+                
+                ShowModsButtons();
             }
             else
             {
                 btnRestart.Hide();
                 tbType.Hide();
+
+                HideModsButtons();
             }
         }
 

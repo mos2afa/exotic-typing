@@ -1203,89 +1203,59 @@
   <data name="&gt;&gt;tabResultsTable.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="clrbtnCounters.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
-  </data>
-  <data name="clrbtnCounters.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="clrbtnCounters.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 426</value>
-  </data>
-  <data name="clrbtnCounters.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 112, 0</value>
-  </data>
-  <data name="clrbtnCounters.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 65</value>
-  </data>
-  <data name="clrbtnCounters.TabIndex" type="System.Int32, mscorlib">
-    <value>25</value>
-  </data>
-  <data name="clrbtnCounters.Text" xml:space="preserve">
-    <value>Counters color</value>
-  </data>
-  <data name="clrbtnCounters.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCounters.Name" xml:space="preserve">
-    <value>clrbtnCounters</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCounters.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCounters.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCounters.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="clrbtnTypeBarFont.AutoSize" type="System.Boolean, mscorlib">
+  <data name="flpnlSettings.AutoScroll" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="clrbtnTypeBarFont.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  <data name="flpnlSettings.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
   </data>
-  <data name="clrbtnTypeBarFont.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="label2.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label2.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 40pt</value>
+  </data>
+  <data name="label2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="clrbtnTypeBarFont.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 146</value>
+  <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 10</value>
   </data>
-  <data name="clrbtnTypeBarFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 112, 0</value>
+  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>328, 76</value>
   </data>
-  <data name="clrbtnTypeBarFont.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 65</value>
+  <data name="label2.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
   </data>
-  <data name="clrbtnTypeBarFont.TabIndex" type="System.Int32, mscorlib">
-    <value>21</value>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Language</value>
   </data>
-  <data name="clrbtnTypeBarFont.Text" xml:space="preserve">
-    <value>Type bar font color</value>
+  <data name="label2.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
   </data>
-  <data name="clrbtnTypeBarFont.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
+  <data name="&gt;&gt;label2.Name" xml:space="preserve">
+    <value>label2</value>
   </data>
-  <data name="&gt;&gt;clrbtnTypeBarFont.Name" xml:space="preserve">
-    <value>clrbtnTypeBarFont</value>
+  <data name="&gt;&gt;label2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;clrbtnTypeBarFont.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  <data name="&gt;&gt;label2.Parent" xml:space="preserve">
+    <value>pnlLanguage</value>
   </data>
-  <data name="&gt;&gt;clrbtnTypeBarFont.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;clrbtnTypeBarFont.ZOrder" xml:space="preserve">
-    <value>1</value>
+  <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="cbLanguage.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
+    <value>Microsoft Sans Serif, 28.2pt</value>
+  </data>
+  <data name="cbLanguage.IntegralHeight" type="System.Boolean, mscorlib">
+    <value>False</value>
   </data>
   <data name="cbLanguage.Location" type="System.Drawing.Point, System.Drawing">
-    <value>516, 235</value>
+    <value>52, 99</value>
   </data>
   <data name="cbLanguage.Size" type="System.Drawing.Size, System.Drawing">
-    <value>243, 46</value>
+    <value>451, 62</value>
   </data>
   <data name="cbLanguage.TabIndex" type="System.Int32, mscorlib">
     <value>22</value>
@@ -1297,226 +1267,64 @@
     <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;cbLanguage.Parent" xml:space="preserve">
-    <value>tabSettings</value>
+    <value>pnlLanguage</value>
   </data>
   <data name="&gt;&gt;cbLanguage.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>1</value>
   </data>
-  <data name="lbResetDefaultSettings.AutoSize" type="System.Boolean, mscorlib">
+  <data name="pnlLanguage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="pnlLanguage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>643, 252</value>
+  </data>
+  <data name="pnlLanguage.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="&gt;&gt;pnlLanguage.Name" xml:space="preserve">
+    <value>pnlLanguage</value>
+  </data>
+  <data name="&gt;&gt;pnlLanguage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlLanguage.Parent" xml:space="preserve">
+    <value>flpnlSettings</value>
+  </data>
+  <data name="&gt;&gt;pnlLanguage.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label1.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbResetDefaultSettings.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  <data name="label1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 40pt</value>
   </data>
-  <data name="lbResetDefaultSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 0</value>
   </data>
-  <data name="lbResetDefaultSettings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>617, 194</value>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>224, 76</value>
   </data>
-  <data name="lbResetDefaultSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>411, 65</value>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
   </data>
-  <data name="lbResetDefaultSettings.TabIndex" type="System.Int32, mscorlib">
-    <value>20</value>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Colors</value>
   </data>
-  <data name="lbResetDefaultSettings.Text" xml:space="preserve">
-    <value>Reset Default Settings</value>
+  <data name="label1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
   </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.Name" xml:space="preserve">
-    <value>lbResetDefaultSettings</value>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
   </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.Parent" xml:space="preserve">
-    <value>tabSettings</value>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>pnlColors</value>
   </data>
-  <data name="&gt;&gt;lbResetDefaultSettings.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="lbImportSettings.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="lbImportSettings.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
-  </data>
-  <data name="lbImportSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="lbImportSettings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>617, 121</value>
-  </data>
-  <data name="lbImportSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>411, 65</value>
-  </data>
-  <data name="lbImportSettings.TabIndex" type="System.Int32, mscorlib">
-    <value>24</value>
-  </data>
-  <data name="lbImportSettings.Text" xml:space="preserve">
-    <value>Import Settings (JSON)</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.Name" xml:space="preserve">
-    <value>lbImportSettings</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbImportSettings.ZOrder" xml:space="preserve">
-    <value>4</value>
-  </data>
-  <data name="clrbtnWrongWord.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="clrbtnWrongWord.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
-  </data>
-  <data name="clrbtnWrongWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="clrbtnWrongWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 356</value>
-  </data>
-  <data name="clrbtnWrongWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 112, 0</value>
-  </data>
-  <data name="clrbtnWrongWord.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 65</value>
-  </data>
-  <data name="clrbtnWrongWord.TabIndex" type="System.Int32, mscorlib">
-    <value>19</value>
-  </data>
-  <data name="clrbtnWrongWord.Text" xml:space="preserve">
-    <value>Wrong word color</value>
-  </data>
-  <data name="clrbtnWrongWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;clrbtnWrongWord.Name" xml:space="preserve">
-    <value>clrbtnWrongWord</value>
-  </data>
-  <data name="&gt;&gt;clrbtnWrongWord.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;clrbtnWrongWord.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;clrbtnWrongWord.ZOrder" xml:space="preserve">
-    <value>5</value>
-  </data>
-  <data name="lbExportSettings.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="lbExportSettings.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
-  </data>
-  <data name="lbExportSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="lbExportSettings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>617, 48</value>
-  </data>
-  <data name="lbExportSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>411, 65</value>
-  </data>
-  <data name="lbExportSettings.TabIndex" type="System.Int32, mscorlib">
-    <value>23</value>
-  </data>
-  <data name="lbExportSettings.Text" xml:space="preserve">
-    <value>Export Settings (JSON)</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.Name" xml:space="preserve">
-    <value>lbExportSettings</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbExportSettings.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="clrbtnCorrectWord.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="clrbtnCorrectWord.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
-  </data>
-  <data name="clrbtnCorrectWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="clrbtnCorrectWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 286</value>
-  </data>
-  <data name="clrbtnCorrectWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 112, 0</value>
-  </data>
-  <data name="clrbtnCorrectWord.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 65</value>
-  </data>
-  <data name="clrbtnCorrectWord.TabIndex" type="System.Int32, mscorlib">
-    <value>18</value>
-  </data>
-  <data name="clrbtnCorrectWord.Text" xml:space="preserve">
-    <value>Correct word color</value>
-  </data>
-  <data name="clrbtnCorrectWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCorrectWord.Name" xml:space="preserve">
-    <value>clrbtnCorrectWord</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCorrectWord.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCorrectWord.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCorrectWord.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="clrbtnCurrentWord.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="clrbtnCurrentWord.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
-  </data>
-  <data name="clrbtnCurrentWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="clrbtnCurrentWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 216</value>
-  </data>
-  <data name="clrbtnCurrentWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 112, 0</value>
-  </data>
-  <data name="clrbtnCurrentWord.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 65</value>
-  </data>
-  <data name="clrbtnCurrentWord.TabIndex" type="System.Int32, mscorlib">
-    <value>17</value>
-  </data>
-  <data name="clrbtnCurrentWord.Text" xml:space="preserve">
-    <value>Current word color</value>
-  </data>
-  <data name="clrbtnCurrentWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
-    <value>MiddleLeft</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCurrentWord.Name" xml:space="preserve">
-    <value>clrbtnCurrentWord</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCurrentWord.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCurrentWord.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;clrbtnCurrentWord.ZOrder" xml:space="preserve">
-    <value>8</value>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="clrbtnBack.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1528,13 +1336,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnBack.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 6</value>
+    <value>52, 90</value>
   </data>
   <data name="clrbtnBack.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnBack.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 65</value>
+    <value>451, 65</value>
   </data>
   <data name="clrbtnBack.TabIndex" type="System.Int32, mscorlib">
     <value>15</value>
@@ -1552,10 +1360,202 @@
     <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.Parent" xml:space="preserve">
-    <value>tabSettings</value>
+    <value>pnlColors</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>1</value>
+  </data>
+  <data name="clrbtnCounters.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="clrbtnCounters.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="clrbtnCounters.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 622</value>
+  </data>
+  <data name="clrbtnCounters.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
+  </data>
+  <data name="clrbtnCounters.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="clrbtnCounters.TabIndex" type="System.Int32, mscorlib">
+    <value>25</value>
+  </data>
+  <data name="clrbtnCounters.Text" xml:space="preserve">
+    <value>Counters color</value>
+  </data>
+  <data name="clrbtnCounters.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCounters.Name" xml:space="preserve">
+    <value>clrbtnCounters</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCounters.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCounters.Parent" xml:space="preserve">
+    <value>pnlColors</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCounters.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="clrbtnTypeBarFont.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="clrbtnTypeBarFont.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="clrbtnTypeBarFont.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="clrbtnTypeBarFont.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 242</value>
+  </data>
+  <data name="clrbtnTypeBarFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
+  </data>
+  <data name="clrbtnTypeBarFont.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="clrbtnTypeBarFont.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="clrbtnTypeBarFont.Text" xml:space="preserve">
+    <value>Type bar font color</value>
+  </data>
+  <data name="clrbtnTypeBarFont.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;clrbtnTypeBarFont.Name" xml:space="preserve">
+    <value>clrbtnTypeBarFont</value>
+  </data>
+  <data name="&gt;&gt;clrbtnTypeBarFont.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnTypeBarFont.Parent" xml:space="preserve">
+    <value>pnlColors</value>
+  </data>
+  <data name="&gt;&gt;clrbtnTypeBarFont.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="clrbtnWrongWord.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="clrbtnWrongWord.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="clrbtnWrongWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="clrbtnWrongWord.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 470</value>
+  </data>
+  <data name="clrbtnWrongWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
+  </data>
+  <data name="clrbtnWrongWord.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="clrbtnWrongWord.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="clrbtnWrongWord.Text" xml:space="preserve">
+    <value>Wrong word color</value>
+  </data>
+  <data name="clrbtnWrongWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;clrbtnWrongWord.Name" xml:space="preserve">
+    <value>clrbtnWrongWord</value>
+  </data>
+  <data name="&gt;&gt;clrbtnWrongWord.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnWrongWord.Parent" xml:space="preserve">
+    <value>pnlColors</value>
+  </data>
+  <data name="&gt;&gt;clrbtnWrongWord.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="clrbtnCorrectWord.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="clrbtnCorrectWord.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="clrbtnCorrectWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="clrbtnCorrectWord.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 394</value>
+  </data>
+  <data name="clrbtnCorrectWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
+  </data>
+  <data name="clrbtnCorrectWord.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="clrbtnCorrectWord.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="clrbtnCorrectWord.Text" xml:space="preserve">
+    <value>Correct word color</value>
+  </data>
+  <data name="clrbtnCorrectWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCorrectWord.Name" xml:space="preserve">
+    <value>clrbtnCorrectWord</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCorrectWord.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCorrectWord.Parent" xml:space="preserve">
+    <value>pnlColors</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCorrectWord.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="clrbtnCurrentWord.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="clrbtnCurrentWord.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="clrbtnCurrentWord.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="clrbtnCurrentWord.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 318</value>
+  </data>
+  <data name="clrbtnCurrentWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 112, 0</value>
+  </data>
+  <data name="clrbtnCurrentWord.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="clrbtnCurrentWord.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="clrbtnCurrentWord.Text" xml:space="preserve">
+    <value>Current word color</value>
+  </data>
+  <data name="clrbtnCurrentWord.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleLeft</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCurrentWord.Name" xml:space="preserve">
+    <value>clrbtnCurrentWord</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCurrentWord.Type" xml:space="preserve">
+    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCurrentWord.Parent" xml:space="preserve">
+    <value>pnlColors</value>
+  </data>
+  <data name="&gt;&gt;clrbtnCurrentWord.ZOrder" xml:space="preserve">
+    <value>6</value>
   </data>
   <data name="clrbtnFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1567,13 +1567,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnFont.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 76</value>
+    <value>52, 166</value>
   </data>
   <data name="clrbtnFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnFont.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 65</value>
+    <value>451, 65</value>
   </data>
   <data name="clrbtnFont.TabIndex" type="System.Int32, mscorlib">
     <value>16</value>
@@ -1591,10 +1591,10 @@
     <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.Parent" xml:space="preserve">
-    <value>tabSettings</value>
+    <value>pnlColors</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>7</value>
   </data>
   <data name="clrbtnSelect.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1606,7 +1606,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnSelect.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 496</value>
+    <value>52, 546</value>
   </data>
   <data name="clrbtnSelect.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1630,10 +1630,217 @@
     <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnSelect.Parent" xml:space="preserve">
-    <value>tabSettings</value>
+    <value>pnlColors</value>
   </data>
   <data name="&gt;&gt;clrbtnSelect.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>8</value>
+  </data>
+  <data name="pnlColors.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 261</value>
+  </data>
+  <data name="pnlColors.Size" type="System.Drawing.Size, System.Drawing">
+    <value>643, 801</value>
+  </data>
+  <data name="pnlColors.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;pnlColors.Name" xml:space="preserve">
+    <value>pnlColors</value>
+  </data>
+  <data name="&gt;&gt;pnlColors.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlColors.Parent" xml:space="preserve">
+    <value>flpnlSettings</value>
+  </data>
+  <data name="&gt;&gt;pnlColors.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="label3.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label3.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 40pt</value>
+  </data>
+  <data name="label3.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 0</value>
+  </data>
+  <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>427, 76</value>
+  </data>
+  <data name="label3.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Configuration</value>
+  </data>
+  <data name="label3.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;label3.Name" xml:space="preserve">
+    <value>label3</value>
+  </data>
+  <data name="&gt;&gt;label3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label3.Parent" xml:space="preserve">
+    <value>pnlConfig</value>
+  </data>
+  <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lbExportSettings.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbExportSettings.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="lbExportSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbExportSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 94</value>
+  </data>
+  <data name="lbExportSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="lbExportSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>23</value>
+  </data>
+  <data name="lbExportSettings.Text" xml:space="preserve">
+    <value>Export Settings (JSON)</value>
+  </data>
+  <data name="&gt;&gt;lbExportSettings.Name" xml:space="preserve">
+    <value>lbExportSettings</value>
+  </data>
+  <data name="&gt;&gt;lbExportSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbExportSettings.Parent" xml:space="preserve">
+    <value>pnlConfig</value>
+  </data>
+  <data name="&gt;&gt;lbExportSettings.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lbResetDefaultSettings.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbResetDefaultSettings.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="lbResetDefaultSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbResetDefaultSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 246</value>
+  </data>
+  <data name="lbResetDefaultSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="lbResetDefaultSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="lbResetDefaultSettings.Text" xml:space="preserve">
+    <value>Reset Default Settings</value>
+  </data>
+  <data name="&gt;&gt;lbResetDefaultSettings.Name" xml:space="preserve">
+    <value>lbResetDefaultSettings</value>
+  </data>
+  <data name="&gt;&gt;lbResetDefaultSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbResetDefaultSettings.Parent" xml:space="preserve">
+    <value>pnlConfig</value>
+  </data>
+  <data name="&gt;&gt;lbResetDefaultSettings.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lbImportSettings.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbImportSettings.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="lbImportSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbImportSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>52, 170</value>
+  </data>
+  <data name="lbImportSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>451, 65</value>
+  </data>
+  <data name="lbImportSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>24</value>
+  </data>
+  <data name="lbImportSettings.Text" xml:space="preserve">
+    <value>Import Settings (JSON)</value>
+  </data>
+  <data name="&gt;&gt;lbImportSettings.Name" xml:space="preserve">
+    <value>lbImportSettings</value>
+  </data>
+  <data name="&gt;&gt;lbImportSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbImportSettings.Parent" xml:space="preserve">
+    <value>pnlConfig</value>
+  </data>
+  <data name="&gt;&gt;lbImportSettings.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="pnlConfig.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 1068</value>
+  </data>
+  <data name="pnlConfig.Size" type="System.Drawing.Size, System.Drawing">
+    <value>643, 397</value>
+  </data>
+  <data name="pnlConfig.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="&gt;&gt;pnlConfig.Name" xml:space="preserve">
+    <value>pnlConfig</value>
+  </data>
+  <data name="&gt;&gt;pnlConfig.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlConfig.Parent" xml:space="preserve">
+    <value>flpnlSettings</value>
+  </data>
+  <data name="&gt;&gt;pnlConfig.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="flpnlSettings.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="flpnlSettings.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>TopDown</value>
+  </data>
+  <data name="flpnlSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="flpnlSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1495, 562</value>
+  </data>
+  <data name="flpnlSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="flpnlSettings.WrapContents" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;flpnlSettings.Name" xml:space="preserve">
+    <value>flpnlSettings</value>
+  </data>
+  <data name="&gt;&gt;flpnlSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;flpnlSettings.Parent" xml:space="preserve">
+    <value>tabSettings</value>
+  </data>
+  <data name="&gt;&gt;flpnlSettings.ZOrder" xml:space="preserve">
+    <value>0</value>
   </data>
   <data name="tabSettings.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 24</value>
