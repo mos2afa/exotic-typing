@@ -166,6 +166,10 @@ namespace Typing_Test
             this.tabProfile = new System.Windows.Forms.TabPage();
             this.btnShowAllResults = new System.Windows.Forms.Button();
             this.pnlProfileTime = new System.Windows.Forms.GroupBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
             this.lbProfileTime120Acc = new System.Windows.Forms.Label();
             this.lbProfileTime60Acc = new System.Windows.Forms.Label();
             this.lbProfileTime30Acc = new System.Windows.Forms.Label();
@@ -175,6 +179,10 @@ namespace Typing_Test
             this.lbProfileTime30WPM = new System.Windows.Forms.Label();
             this.lbProfileTime15WPM = new System.Windows.Forms.Label();
             this.pnlProfileWords = new System.Windows.Forms.GroupBox();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
             this.lbProfileWords100Acc = new System.Windows.Forms.Label();
             this.lbProfileWords50Acc = new System.Windows.Forms.Label();
             this.lbProfileWords25Acc = new System.Windows.Forms.Label();
@@ -185,7 +193,7 @@ namespace Typing_Test
             this.lbProfileWords10WPM = new System.Windows.Forms.Label();
             this.btnProfile = new System.Windows.Forms.PictureBox();
             this.btnRestart = new System.Windows.Forms.Button();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
@@ -203,7 +211,7 @@ namespace Typing_Test
             this.pnlProfileTime.SuspendLayout();
             this.pnlProfileWords.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
             this.SuspendLayout();
             // 
@@ -582,6 +590,7 @@ namespace Typing_Test
             // 
             // btnBackToProfile
             // 
+            this.btnBackToProfile.BackgroundImage = global::Typing_Test.Properties.Resources.back;
             resources.ApplyResources(this.btnBackToProfile, "btnBackToProfile");
             this.btnBackToProfile.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnBackToProfile.ForeColor = System.Drawing.Color.DodgerBlue;
@@ -1135,10 +1144,15 @@ namespace Typing_Test
             this.btnShowAllResults.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnShowAllResults.ForeColor = System.Drawing.Color.DodgerBlue;
             this.btnShowAllResults.Name = "btnShowAllResults";
+            this.btnShowAllResults.TabStop = false;
             this.btnShowAllResults.Click += new System.EventHandler(this.lbShowResults_Click);
             // 
             // pnlProfileTime
             // 
+            this.pnlProfileTime.Controls.Add(this.label7);
+            this.pnlProfileTime.Controls.Add(this.label6);
+            this.pnlProfileTime.Controls.Add(this.label5);
+            this.pnlProfileTime.Controls.Add(this.label4);
             this.pnlProfileTime.Controls.Add(this.lbProfileTime120Acc);
             this.pnlProfileTime.Controls.Add(this.lbProfileTime60Acc);
             this.pnlProfileTime.Controls.Add(this.lbProfileTime30Acc);
@@ -1151,6 +1165,26 @@ namespace Typing_Test
             resources.ApplyResources(this.pnlProfileTime, "pnlProfileTime");
             this.pnlProfileTime.Name = "pnlProfileTime";
             this.pnlProfileTime.TabStop = false;
+            // 
+            // label7
+            // 
+            resources.ApplyResources(this.label7, "label7");
+            this.label7.Name = "label7";
+            // 
+            // label6
+            // 
+            resources.ApplyResources(this.label6, "label6");
+            this.label6.Name = "label6";
+            // 
+            // label5
+            // 
+            resources.ApplyResources(this.label5, "label5");
+            this.label5.Name = "label5";
+            // 
+            // label4
+            // 
+            resources.ApplyResources(this.label4, "label4");
+            this.label4.Name = "label4";
             // 
             // lbProfileTime120Acc
             // 
@@ -1194,6 +1228,10 @@ namespace Typing_Test
             // 
             // pnlProfileWords
             // 
+            this.pnlProfileWords.Controls.Add(this.label8);
+            this.pnlProfileWords.Controls.Add(this.label9);
+            this.pnlProfileWords.Controls.Add(this.label10);
+            this.pnlProfileWords.Controls.Add(this.label11);
             this.pnlProfileWords.Controls.Add(this.lbProfileWords100Acc);
             this.pnlProfileWords.Controls.Add(this.lbProfileWords50Acc);
             this.pnlProfileWords.Controls.Add(this.lbProfileWords25Acc);
@@ -1206,6 +1244,26 @@ namespace Typing_Test
             resources.ApplyResources(this.pnlProfileWords, "pnlProfileWords");
             this.pnlProfileWords.Name = "pnlProfileWords";
             this.pnlProfileWords.TabStop = false;
+            // 
+            // label8
+            // 
+            resources.ApplyResources(this.label8, "label8");
+            this.label8.Name = "label8";
+            // 
+            // label9
+            // 
+            resources.ApplyResources(this.label9, "label9");
+            this.label9.Name = "label9";
+            // 
+            // label10
+            // 
+            resources.ApplyResources(this.label10, "label10");
+            this.label10.Name = "label10";
+            // 
+            // label11
+            // 
+            resources.ApplyResources(this.label11, "label11");
+            this.label11.Name = "label11";
             // 
             // lbProfileWords100Acc
             // 
@@ -1267,14 +1325,14 @@ namespace Typing_Test
             this.btnRestart.UseVisualStyleBackColor = false;
             this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
             // 
-            // pictureBox2
+            // btnFullScreen
             // 
-            resources.ApplyResources(this.pictureBox2, "pictureBox2");
-            this.pictureBox2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox2.Image = global::Typing_Test.Properties.Resources.fullscreen;
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.TabStop = false;
-            this.pictureBox2.Click += new System.EventHandler(this.pictureBox2_Click);
+            resources.ApplyResources(this.btnFullScreen, "btnFullScreen");
+            this.btnFullScreen.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnFullScreen.Image = global::Typing_Test.Properties.Resources.fullscreen;
+            this.btnFullScreen.Name = "btnFullScreen";
+            this.btnFullScreen.TabStop = false;
+            this.btnFullScreen.Click += new System.EventHandler(this.pictureBox2_Click);
             // 
             // btnSettings
             // 
@@ -1303,7 +1361,7 @@ namespace Typing_Test
             this.Controls.Add(this.btn25);
             this.Controls.Add(this.btn10);
             this.Controls.Add(this.rtbCapsLock);
-            this.Controls.Add(this.pictureBox2);
+            this.Controls.Add(this.btnFullScreen);
             this.Controls.Add(this.btnWords);
             this.Controls.Add(this.btnTime);
             this.Controls.Add(this.tbLiveWPM);
@@ -1343,7 +1401,7 @@ namespace Typing_Test
             this.pnlProfileTime.ResumeLayout(false);
             this.pnlProfileWords.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -1368,7 +1426,7 @@ namespace Typing_Test
         public System.Windows.Forms.TextBox tbLiveWPM;
         private System.Windows.Forms.ColorDialog cdChangeColor;
         private System.Windows.Forms.PictureBox btnSettings;
-        private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.PictureBox btnFullScreen;
         private System.Windows.Forms.RichTextBox rtbCapsLock;
         public System.Windows.Forms.TextBox tbWordsCounter;
         private System.Windows.Forms.Timer tUpdateUI;
@@ -1477,6 +1535,14 @@ namespace Typing_Test
         private Label label2;
         private Panel pnlConfig;
         private Label label3;
+        private Label label5;
+        private Label label4;
+        private Label label7;
+        private Label label6;
+        private Label label8;
+        private Label label9;
+        private Label label10;
+        private Label label11;
     }
 }
 

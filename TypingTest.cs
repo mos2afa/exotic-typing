@@ -93,6 +93,7 @@ namespace Typing_Test
         {
             if (ImportSettingsFromClipBoard())
             {
+                UpdateColorButtons();
                 MessageBox.Show("Settings Loaded Successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             else
@@ -144,6 +145,12 @@ namespace Typing_Test
 
         private void lbExportResultsToExcel_Click(object sender, EventArgs e)
         {
+            if(dgvResults.Rows.Count == 0)
+            {
+                MessageBox.Show("There are no results to export!");
+                return;
+            }
+
             sfdExportResultsToExcel.Filter = "Excel Workbook (*.xlsx)|*.xlsx";
             sfdExportResultsToExcel.FileName = "Typing_Results.xlsx";
 
