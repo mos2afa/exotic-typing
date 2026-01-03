@@ -78,13 +78,10 @@ namespace Typing_Test
             this.cdChangeColor = new System.Windows.Forms.ColorDialog();
             this.rtbCapsLock = new System.Windows.Forms.RichTextBox();
             this.tbWordsCounter = new System.Windows.Forms.TextBox();
-            this.lbExportResultsToExcel = new System.Windows.Forms.Label();
-            this.lbClearResults = new System.Windows.Forms.Label();
+            this.btnExportResultsToExcel = new System.Windows.Forms.Button();
+            this.btnClearResults = new System.Windows.Forms.Button();
             this.tUpdateUI = new System.Windows.Forms.Timer(this.components);
             this.sfdExportResultsToExcel = new System.Windows.Forms.SaveFileDialog();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.btnRestart = new System.Windows.Forms.Button();
-            this.btnSettings = new System.Windows.Forms.PictureBox();
             this.tabResult = new System.Windows.Forms.TabPage();
             this.pbBest = new System.Windows.Forms.PictureBox();
             this.rtbTestType = new System.Windows.Forms.RichTextBox();
@@ -100,21 +97,27 @@ namespace Typing_Test
             this.rtbWPMWord = new System.Windows.Forms.RichTextBox();
             this.rtbFinalWPM = new System.Windows.Forms.RichTextBox();
             this.tabResultsTable = new System.Windows.Forms.TabPage();
+            this.btnBackToProfile = new System.Windows.Forms.Button();
             this.dgvResults = new System.Windows.Forms.DataGridView();
             this.tabSettings = new System.Windows.Forms.TabPage();
-            this.lbShowResults = new System.Windows.Forms.Label();
             this.clrbtnCounters = new Color_Button.ColorButton();
             this.clrbtnTypeBarFont = new Color_Button.ColorButton();
             this.cbLanguage = new System.Windows.Forms.ComboBox();
-            this.lbResetDefaultSettings = new System.Windows.Forms.Label();
-            this.lbImportSettings = new System.Windows.Forms.Label();
+            this.lbResetDefaultSettings = new System.Windows.Forms.Button();
+            this.lbImportSettings = new System.Windows.Forms.Button();
             this.clrbtnWrongWord = new Color_Button.ColorButton();
-            this.lbExportSettings = new System.Windows.Forms.Label();
+            this.lbExportSettings = new System.Windows.Forms.Button();
             this.clrbtnCorrectWord = new Color_Button.ColorButton();
             this.clrbtnCurrentWord = new Color_Button.ColorButton();
             this.clrbtnBack = new Color_Button.ColorButton();
             this.clrbtnFont = new Color_Button.ColorButton();
             this.clrbtnSelect = new Color_Button.ColorButton();
+            this.lbWrongWordColor = new System.Windows.Forms.Label();
+            this.lbCorrectWordColor = new System.Windows.Forms.Label();
+            this.lbCurrentWordColor = new System.Windows.Forms.Label();
+            this.lbFormBackColor = new System.Windows.Forms.Label();
+            this.lbFontColor = new System.Windows.Forms.Label();
+            this.lbChangeSelectColor = new System.Windows.Forms.Label();
             this.tabTyping = new System.Windows.Forms.TabPage();
             this.pnlKeyboard = new System.Windows.Forms.Panel();
             this.lbSlash = new System.Windows.Forms.Label();
@@ -153,8 +156,30 @@ namespace Typing_Test
             this.lbSpace = new System.Windows.Forms.Label();
             this.rtbWords = new System.Windows.Forms.RichTextBox();
             this.tabs = new Typing_Test.TypingTest.BorderlessTabControl();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
+            this.tabProfile = new System.Windows.Forms.TabPage();
+            this.btnShowAllResults = new System.Windows.Forms.Button();
+            this.pnlProfileTime = new System.Windows.Forms.GroupBox();
+            this.lbProfileTime120Acc = new System.Windows.Forms.Label();
+            this.lbProfileTime60Acc = new System.Windows.Forms.Label();
+            this.lbProfileTime30Acc = new System.Windows.Forms.Label();
+            this.lbProfileTime15Acc = new System.Windows.Forms.Label();
+            this.lbProfileTime120WPM = new System.Windows.Forms.Label();
+            this.lbProfileTime60WPM = new System.Windows.Forms.Label();
+            this.lbProfileTime30WPM = new System.Windows.Forms.Label();
+            this.lbProfileTime15WPM = new System.Windows.Forms.Label();
+            this.pnlProfileWords = new System.Windows.Forms.GroupBox();
+            this.lbProfileWords100Acc = new System.Windows.Forms.Label();
+            this.lbProfileWords50Acc = new System.Windows.Forms.Label();
+            this.lbProfileWords25Acc = new System.Windows.Forms.Label();
+            this.lbProfileWords10Acc = new System.Windows.Forms.Label();
+            this.lbProfileWords100WPM = new System.Windows.Forms.Label();
+            this.lbProfileWords50WPM = new System.Windows.Forms.Label();
+            this.lbProfileWords25WPM = new System.Windows.Forms.Label();
+            this.lbProfileWords10WPM = new System.Windows.Forms.Label();
+            this.btnProfile = new System.Windows.Forms.PictureBox();
+            this.btnRestart = new System.Windows.Forms.Button();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.btnSettings = new System.Windows.Forms.PictureBox();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -163,6 +188,12 @@ namespace Typing_Test
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
             this.tabs.SuspendLayout();
+            this.tabProfile.SuspendLayout();
+            this.pnlProfileTime.SuspendLayout();
+            this.pnlProfileWords.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
             this.SuspendLayout();
             // 
             // tbType
@@ -333,55 +364,28 @@ namespace Typing_Test
             this.tbWordsCounter.TabStop = false;
             this.tbWordsCounter.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
-            // lbExportResultsToExcel
+            // btnExportResultsToExcel
             // 
-            resources.ApplyResources(this.lbExportResultsToExcel, "lbExportResultsToExcel");
-            this.lbExportResultsToExcel.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbExportResultsToExcel.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbExportResultsToExcel.Name = "lbExportResultsToExcel";
-            this.lbExportResultsToExcel.Click += new System.EventHandler(this.lbExportResultsToExcel_Click);
+            resources.ApplyResources(this.btnExportResultsToExcel, "btnExportResultsToExcel");
+            this.btnExportResultsToExcel.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnExportResultsToExcel.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.btnExportResultsToExcel.Name = "btnExportResultsToExcel";
+            this.btnExportResultsToExcel.TabStop = false;
+            this.btnExportResultsToExcel.Click += new System.EventHandler(this.lbExportResultsToExcel_Click);
             // 
-            // lbClearResults
+            // btnClearResults
             // 
-            resources.ApplyResources(this.lbClearResults, "lbClearResults");
-            this.lbClearResults.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbClearResults.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbClearResults.Name = "lbClearResults";
-            this.lbClearResults.Click += new System.EventHandler(this.lbClearResults_Click_1);
+            resources.ApplyResources(this.btnClearResults, "btnClearResults");
+            this.btnClearResults.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClearResults.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.btnClearResults.Name = "btnClearResults";
+            this.btnClearResults.TabStop = false;
+            this.btnClearResults.Click += new System.EventHandler(this.lbClearResults_Click_1);
             // 
             // tUpdateUI
             // 
             this.tUpdateUI.Interval = 1000;
             this.tUpdateUI.Tick += new System.EventHandler(this.tUpdateUI_Tick);
-            // 
-            // pictureBox2
-            // 
-            resources.ApplyResources(this.pictureBox2, "pictureBox2");
-            this.pictureBox2.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pictureBox2.Image = global::Typing_Test.Properties.Resources.fullscreen;
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.TabStop = false;
-            this.pictureBox2.Click += new System.EventHandler(this.pictureBox2_Click);
-            // 
-            // btnRestart
-            // 
-            resources.ApplyResources(this.btnRestart, "btnRestart");
-            this.btnRestart.BackColor = System.Drawing.Color.Black;
-            this.btnRestart.BackgroundImage = global::Typing_Test.Properties.Resources.Restart2;
-            this.btnRestart.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnRestart.ForeColor = System.Drawing.Color.Black;
-            this.btnRestart.Name = "btnRestart";
-            this.btnRestart.UseVisualStyleBackColor = false;
-            this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
-            // 
-            // btnSettings
-            // 
-            resources.ApplyResources(this.btnSettings, "btnSettings");
-            this.btnSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnSettings.Image = global::Typing_Test.Properties.Resources.setting;
-            this.btnSettings.Name = "btnSettings";
-            this.btnSettings.TabStop = false;
-            this.btnSettings.Click += new System.EventHandler(this.pictureBox1_Click);
             // 
             // tabResult
             // 
@@ -558,11 +562,20 @@ namespace Typing_Test
             // tabResultsTable
             // 
             this.tabResultsTable.BackColor = System.Drawing.Color.Black;
+            this.tabResultsTable.Controls.Add(this.btnBackToProfile);
             this.tabResultsTable.Controls.Add(this.dgvResults);
-            this.tabResultsTable.Controls.Add(this.lbClearResults);
-            this.tabResultsTable.Controls.Add(this.lbExportResultsToExcel);
+            this.tabResultsTable.Controls.Add(this.btnClearResults);
+            this.tabResultsTable.Controls.Add(this.btnExportResultsToExcel);
             resources.ApplyResources(this.tabResultsTable, "tabResultsTable");
             this.tabResultsTable.Name = "tabResultsTable";
+            // 
+            // btnBackToProfile
+            // 
+            resources.ApplyResources(this.btnBackToProfile, "btnBackToProfile");
+            this.btnBackToProfile.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnBackToProfile.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.btnBackToProfile.Name = "btnBackToProfile";
+            this.btnBackToProfile.Click += new System.EventHandler(this.btnBackToProfile_Click);
             // 
             // dgvResults
             // 
@@ -580,7 +593,6 @@ namespace Typing_Test
             // tabSettings
             // 
             this.tabSettings.BackColor = System.Drawing.Color.Black;
-            this.tabSettings.Controls.Add(this.lbShowResults);
             this.tabSettings.Controls.Add(this.clrbtnCounters);
             this.tabSettings.Controls.Add(this.clrbtnTypeBarFont);
             this.tabSettings.Controls.Add(this.cbLanguage);
@@ -596,18 +608,10 @@ namespace Typing_Test
             resources.ApplyResources(this.tabSettings, "tabSettings");
             this.tabSettings.Name = "tabSettings";
             // 
-            // lbShowResults
-            // 
-            resources.ApplyResources(this.lbShowResults, "lbShowResults");
-            this.lbShowResults.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbShowResults.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbShowResults.Name = "lbShowResults";
-            this.lbShowResults.Click += new System.EventHandler(this.lbShowResults_Click);
-            // 
             // clrbtnCounters
             // 
-            resources.ApplyResources(this.clrbtnCounters, "clrbtnCounters");
             this.clrbtnCounters.Cursor = System.Windows.Forms.Cursors.Hand;
+            resources.ApplyResources(this.clrbtnCounters, "clrbtnCounters");
             this.clrbtnCounters.ForeColor = System.Drawing.Color.White;
             this.clrbtnCounters.Name = "clrbtnCounters";
             this.clrbtnCounters.SelectedColor = System.Drawing.Color.DodgerBlue;
@@ -640,6 +644,7 @@ namespace Typing_Test
             this.lbResetDefaultSettings.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbResetDefaultSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbResetDefaultSettings.Name = "lbResetDefaultSettings";
+            this.lbResetDefaultSettings.TabStop = false;
             this.lbResetDefaultSettings.Click += new System.EventHandler(this.lbResetDefaultSettings_Click);
             // 
             // lbImportSettings
@@ -648,6 +653,7 @@ namespace Typing_Test
             this.lbImportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbImportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbImportSettings.Name = "lbImportSettings";
+            this.lbImportSettings.TabStop = false;
             this.lbImportSettings.Click += new System.EventHandler(this.lbImportSettings_Click);
             // 
             // clrbtnWrongWord
@@ -665,6 +671,7 @@ namespace Typing_Test
             this.lbExportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
             this.lbExportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             this.lbExportSettings.Name = "lbExportSettings";
+            this.lbExportSettings.TabStop = false;
             this.lbExportSettings.Click += new System.EventHandler(this.lbExportSettings_Click);
             // 
             // clrbtnCorrectWord
@@ -711,6 +718,36 @@ namespace Typing_Test
             this.clrbtnSelect.Name = "clrbtnSelect";
             this.clrbtnSelect.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnSelect.Click += new System.EventHandler(this.lbChangeSelectColor_Click);
+            // 
+            // lbWrongWordColor
+            // 
+            resources.ApplyResources(this.lbWrongWordColor, "lbWrongWordColor");
+            this.lbWrongWordColor.Name = "lbWrongWordColor";
+            // 
+            // lbCorrectWordColor
+            // 
+            resources.ApplyResources(this.lbCorrectWordColor, "lbCorrectWordColor");
+            this.lbCorrectWordColor.Name = "lbCorrectWordColor";
+            // 
+            // lbCurrentWordColor
+            // 
+            resources.ApplyResources(this.lbCurrentWordColor, "lbCurrentWordColor");
+            this.lbCurrentWordColor.Name = "lbCurrentWordColor";
+            // 
+            // lbFormBackColor
+            // 
+            resources.ApplyResources(this.lbFormBackColor, "lbFormBackColor");
+            this.lbFormBackColor.Name = "lbFormBackColor";
+            // 
+            // lbFontColor
+            // 
+            resources.ApplyResources(this.lbFontColor, "lbFontColor");
+            this.lbFontColor.Name = "lbFontColor";
+            // 
+            // lbChangeSelectColor
+            // 
+            resources.ApplyResources(this.lbChangeSelectColor, "lbChangeSelectColor");
+            this.lbChangeSelectColor.Name = "lbChangeSelectColor";
             // 
             // tabTyping
             // 
@@ -1018,16 +1055,183 @@ namespace Typing_Test
             this.tabs.Controls.Add(this.tabSettings);
             this.tabs.Controls.Add(this.tabResultsTable);
             this.tabs.Controls.Add(this.tabResult);
+            this.tabs.Controls.Add(this.tabProfile);
             this.tabs.Name = "tabs";
             this.tabs.SelectedIndex = 0;
             this.tabs.TabStop = false;
             this.tabs.SelectedIndexChanged += new System.EventHandler(this.tabs_SelectedIndexChanged);
+            // 
+            // tabProfile
+            // 
+            this.tabProfile.BackColor = System.Drawing.Color.Black;
+            this.tabProfile.Controls.Add(this.btnShowAllResults);
+            this.tabProfile.Controls.Add(this.pnlProfileTime);
+            this.tabProfile.Controls.Add(this.pnlProfileWords);
+            resources.ApplyResources(this.tabProfile, "tabProfile");
+            this.tabProfile.Name = "tabProfile";
+            // 
+            // btnShowAllResults
+            // 
+            resources.ApplyResources(this.btnShowAllResults, "btnShowAllResults");
+            this.btnShowAllResults.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnShowAllResults.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.btnShowAllResults.Name = "btnShowAllResults";
+            this.btnShowAllResults.Click += new System.EventHandler(this.lbShowResults_Click);
+            // 
+            // pnlProfileTime
+            // 
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime120Acc);
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime60Acc);
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime30Acc);
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime15Acc);
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime120WPM);
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime60WPM);
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime30WPM);
+            this.pnlProfileTime.Controls.Add(this.lbProfileTime15WPM);
+            this.pnlProfileTime.ForeColor = System.Drawing.Color.DodgerBlue;
+            resources.ApplyResources(this.pnlProfileTime, "pnlProfileTime");
+            this.pnlProfileTime.Name = "pnlProfileTime";
+            this.pnlProfileTime.TabStop = false;
+            // 
+            // lbProfileTime120Acc
+            // 
+            resources.ApplyResources(this.lbProfileTime120Acc, "lbProfileTime120Acc");
+            this.lbProfileTime120Acc.Name = "lbProfileTime120Acc";
+            // 
+            // lbProfileTime60Acc
+            // 
+            resources.ApplyResources(this.lbProfileTime60Acc, "lbProfileTime60Acc");
+            this.lbProfileTime60Acc.Name = "lbProfileTime60Acc";
+            // 
+            // lbProfileTime30Acc
+            // 
+            resources.ApplyResources(this.lbProfileTime30Acc, "lbProfileTime30Acc");
+            this.lbProfileTime30Acc.Name = "lbProfileTime30Acc";
+            // 
+            // lbProfileTime15Acc
+            // 
+            resources.ApplyResources(this.lbProfileTime15Acc, "lbProfileTime15Acc");
+            this.lbProfileTime15Acc.Name = "lbProfileTime15Acc";
+            // 
+            // lbProfileTime120WPM
+            // 
+            resources.ApplyResources(this.lbProfileTime120WPM, "lbProfileTime120WPM");
+            this.lbProfileTime120WPM.Name = "lbProfileTime120WPM";
+            // 
+            // lbProfileTime60WPM
+            // 
+            resources.ApplyResources(this.lbProfileTime60WPM, "lbProfileTime60WPM");
+            this.lbProfileTime60WPM.Name = "lbProfileTime60WPM";
+            // 
+            // lbProfileTime30WPM
+            // 
+            resources.ApplyResources(this.lbProfileTime30WPM, "lbProfileTime30WPM");
+            this.lbProfileTime30WPM.Name = "lbProfileTime30WPM";
+            // 
+            // lbProfileTime15WPM
+            // 
+            resources.ApplyResources(this.lbProfileTime15WPM, "lbProfileTime15WPM");
+            this.lbProfileTime15WPM.Name = "lbProfileTime15WPM";
+            // 
+            // pnlProfileWords
+            // 
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords100Acc);
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords50Acc);
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords25Acc);
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords10Acc);
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords100WPM);
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords50WPM);
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords25WPM);
+            this.pnlProfileWords.Controls.Add(this.lbProfileWords10WPM);
+            this.pnlProfileWords.ForeColor = System.Drawing.Color.DodgerBlue;
+            resources.ApplyResources(this.pnlProfileWords, "pnlProfileWords");
+            this.pnlProfileWords.Name = "pnlProfileWords";
+            this.pnlProfileWords.TabStop = false;
+            // 
+            // lbProfileWords100Acc
+            // 
+            resources.ApplyResources(this.lbProfileWords100Acc, "lbProfileWords100Acc");
+            this.lbProfileWords100Acc.Name = "lbProfileWords100Acc";
+            // 
+            // lbProfileWords50Acc
+            // 
+            resources.ApplyResources(this.lbProfileWords50Acc, "lbProfileWords50Acc");
+            this.lbProfileWords50Acc.Name = "lbProfileWords50Acc";
+            // 
+            // lbProfileWords25Acc
+            // 
+            resources.ApplyResources(this.lbProfileWords25Acc, "lbProfileWords25Acc");
+            this.lbProfileWords25Acc.Name = "lbProfileWords25Acc";
+            // 
+            // lbProfileWords10Acc
+            // 
+            resources.ApplyResources(this.lbProfileWords10Acc, "lbProfileWords10Acc");
+            this.lbProfileWords10Acc.Name = "lbProfileWords10Acc";
+            // 
+            // lbProfileWords100WPM
+            // 
+            resources.ApplyResources(this.lbProfileWords100WPM, "lbProfileWords100WPM");
+            this.lbProfileWords100WPM.Name = "lbProfileWords100WPM";
+            // 
+            // lbProfileWords50WPM
+            // 
+            resources.ApplyResources(this.lbProfileWords50WPM, "lbProfileWords50WPM");
+            this.lbProfileWords50WPM.Name = "lbProfileWords50WPM";
+            // 
+            // lbProfileWords25WPM
+            // 
+            resources.ApplyResources(this.lbProfileWords25WPM, "lbProfileWords25WPM");
+            this.lbProfileWords25WPM.Name = "lbProfileWords25WPM";
+            // 
+            // lbProfileWords10WPM
+            // 
+            resources.ApplyResources(this.lbProfileWords10WPM, "lbProfileWords10WPM");
+            this.lbProfileWords10WPM.Name = "lbProfileWords10WPM";
+            // 
+            // btnProfile
+            // 
+            resources.ApplyResources(this.btnProfile, "btnProfile");
+            this.btnProfile.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnProfile.Image = global::Typing_Test.Properties.Resources.Profile;
+            this.btnProfile.Name = "btnProfile";
+            this.btnProfile.TabStop = false;
+            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
+            // 
+            // btnRestart
+            // 
+            resources.ApplyResources(this.btnRestart, "btnRestart");
+            this.btnRestart.BackColor = System.Drawing.Color.Black;
+            this.btnRestart.BackgroundImage = global::Typing_Test.Properties.Resources.Restart2;
+            this.btnRestart.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRestart.ForeColor = System.Drawing.Color.Black;
+            this.btnRestart.Name = "btnRestart";
+            this.btnRestart.UseVisualStyleBackColor = false;
+            this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
+            // 
+            // pictureBox2
+            // 
+            resources.ApplyResources(this.pictureBox2, "pictureBox2");
+            this.pictureBox2.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pictureBox2.Image = global::Typing_Test.Properties.Resources.fullscreen;
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.TabStop = false;
+            this.pictureBox2.Click += new System.EventHandler(this.pictureBox2_Click);
+            // 
+            // btnSettings
+            // 
+            resources.ApplyResources(this.btnSettings, "btnSettings");
+            this.btnSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSettings.Image = global::Typing_Test.Properties.Resources.setting;
+            this.btnSettings.Name = "btnSettings";
+            this.btnSettings.TabStop = false;
+            this.btnSettings.Click += new System.EventHandler(this.pictureBox1_Click);
             // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
+            this.Controls.Add(this.btnProfile);
             this.Controls.Add(this.btnRestart);
             this.Controls.Add(this.tbType);
             this.Controls.Add(this.tabs);
@@ -1057,8 +1261,6 @@ namespace Typing_Test
             this.BackColorChanged += new System.EventHandler(this.Form1_BackColorChanged);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.Form1_KeyDown_1);
             this.Resize += new System.EventHandler(this.Form1_Resize);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).EndInit();
             this.tabResult.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).EndInit();
             this.tabResultsTable.ResumeLayout(false);
@@ -1070,6 +1272,13 @@ namespace Typing_Test
             this.pnlKeyboard.ResumeLayout(false);
             this.pnlKeyboard.PerformLayout();
             this.tabs.ResumeLayout(false);
+            this.tabProfile.ResumeLayout(false);
+            this.tabProfile.PerformLayout();
+            this.pnlProfileTime.ResumeLayout(false);
+            this.pnlProfileWords.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1098,8 +1307,8 @@ namespace Typing_Test
         public System.Windows.Forms.TextBox tbWordsCounter;
         private System.Windows.Forms.Timer tUpdateUI;
         private System.Windows.Forms.SaveFileDialog sfdExportResultsToExcel;
-        private System.Windows.Forms.Label lbClearResults;
-        private System.Windows.Forms.Label lbExportResultsToExcel;
+        private System.Windows.Forms.Button btnClearResults;
+        private System.Windows.Forms.Button btnExportResultsToExcel;
         private TabPage tabResult;
         private PictureBox pbBest;
         public RichTextBox rtbTestType;
@@ -1117,11 +1326,16 @@ namespace Typing_Test
         private TabPage tabResultsTable;
         private DataGridView dgvResults;
         private TabPage tabSettings;
-        private Label lbShowResults;
         private ComboBox cbLanguage;
-        private Label lbResetDefaultSettings;
-        private Label lbImportSettings;
-        private Label lbExportSettings;
+        private Button lbResetDefaultSettings;
+        private Button lbImportSettings;
+        private Button lbExportSettings;
+        private Label lbWrongWordColor;
+        private Label lbCorrectWordColor;
+        private Label lbCurrentWordColor;
+        private Label lbFormBackColor;
+        private Label lbFontColor;
+        private Label lbChangeSelectColor;
         private TabPage tabTyping;
         private Panel pnlKeyboard;
         public Label lbCloseBracket;
@@ -1168,6 +1382,28 @@ namespace Typing_Test
         public ColorButton clrbtnBack;
         public ColorButton clrbtnFont;
         public ColorButton clrbtnSelect;
+        private TabPage tabProfile;
+        private GroupBox pnlProfileWords;
+        private Label lbProfileWords100WPM;
+        private Label lbProfileWords50WPM;
+        private Label lbProfileWords25WPM;
+        private Label lbProfileWords10WPM;
+        private Label lbProfileWords100Acc;
+        private Label lbProfileWords50Acc;
+        private Label lbProfileWords25Acc;
+        private Label lbProfileWords10Acc;
+        private PictureBox btnProfile;
+        private GroupBox pnlProfileTime;
+        private Label lbProfileTime120Acc;
+        private Label lbProfileTime60Acc;
+        private Label lbProfileTime30Acc;
+        private Label lbProfileTime15Acc;
+        private Label lbProfileTime120WPM;
+        private Label lbProfileTime60WPM;
+        private Label lbProfileTime30WPM;
+        private Label lbProfileTime15WPM;
+        private Button btnShowAllResults;
+        private Button btnBackToProfile;
     }
 }
 

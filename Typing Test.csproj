@@ -243,6 +243,9 @@
     <None Include="Resources\Restart.png" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\Profile4.png" />
+    <None Include="Resources\Profile3.png" />
+    <None Include="Resources\Profile2.png" />
     <None Include="Resources\blackStar.png" />
     <None Include="Resources\Restart2.png" />
     <None Include="Resources\Star.png" />

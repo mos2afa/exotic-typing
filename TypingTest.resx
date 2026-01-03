@@ -148,7 +148,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbType.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>2</value>
   </data>
   <data name="btn10.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -160,7 +160,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1065, 10</value>
+    <value>1001, 10</value>
   </data>
   <data name="btn10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -184,7 +184,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn10.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>11</value>
   </data>
   <data name="btn25.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -196,7 +196,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn25.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1125, 10</value>
+    <value>1061, 10</value>
   </data>
   <data name="btn25.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -220,7 +220,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn25.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>10</value>
   </data>
   <data name="btn50.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -232,7 +232,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn50.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1185, 10</value>
+    <value>1121, 10</value>
   </data>
   <data name="btn50.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -256,7 +256,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn50.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>9</value>
   </data>
   <data name="btn100.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -268,7 +268,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn100.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1245, 10</value>
+    <value>1181, 10</value>
   </data>
   <data name="btn100.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -292,7 +292,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn100.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>8</value>
   </data>
   <data name="btn15.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -304,7 +304,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn15.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1065, 10</value>
+    <value>1001, 10</value>
   </data>
   <data name="btn15.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -328,7 +328,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn15.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>7</value>
   </data>
   <data name="btn30.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -340,7 +340,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn30.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1125, 10</value>
+    <value>1061, 10</value>
   </data>
   <data name="btn30.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -364,7 +364,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn30.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>6</value>
   </data>
   <data name="btn60.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -376,7 +376,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn60.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1185, 10</value>
+    <value>1121, 10</value>
   </data>
   <data name="btn60.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -400,7 +400,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn60.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>5</value>
   </data>
   <data name="btn120.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -412,7 +412,7 @@
     <value>NoControl</value>
   </data>
   <data name="btn120.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1245, 10</value>
+    <value>1181, 10</value>
   </data>
   <data name="btn120.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -436,7 +436,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btn120.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>4</value>
   </data>
   <data name="tbTimer.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 37.8pt, style=Bold</value>
@@ -463,7 +463,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbTimer.ZOrder" xml:space="preserve">
-    <value>16</value>
+    <value>17</value>
   </data>
   <data name="btnTime.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -475,7 +475,7 @@
     <value>NoControl</value>
   </data>
   <data name="btnTime.Location" type="System.Drawing.Point, System.Drawing">
-    <value>794, 10</value>
+    <value>730, 10</value>
   </data>
   <data name="btnTime.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -499,7 +499,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnTime.ZOrder" xml:space="preserve">
-    <value>14</value>
+    <value>15</value>
   </data>
   <data name="btnWords.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -511,7 +511,7 @@
     <value>NoControl</value>
   </data>
   <data name="btnWords.Location" type="System.Drawing.Point, System.Drawing">
-    <value>916, 10</value>
+    <value>852, 10</value>
   </data>
   <data name="btnWords.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -535,7 +535,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnWords.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>14</value>
   </data>
   <data name="tbLiveWPM.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 37.8pt, style=Bold</value>
@@ -562,7 +562,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbLiveWPM.ZOrder" xml:space="preserve">
-    <value>15</value>
+    <value>16</value>
   </data>
   <metadata name="cdChangeColor.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>144, 8</value>
@@ -574,7 +574,7 @@
     <value>Microsoft Sans Serif, 22.2pt</value>
   </data>
   <data name="rtbCapsLock.Location" type="System.Drawing.Point, System.Drawing">
-    <value>463, 1</value>
+    <value>468, 1</value>
   </data>
   <data name="rtbCapsLock.Size" type="System.Drawing.Size, System.Drawing">
     <value>256, 61</value>
@@ -598,7 +598,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;rtbCapsLock.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>12</value>
   </data>
   <data name="tbWordsCounter.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 37.8pt, style=Bold</value>
@@ -628,73 +628,73 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbWordsCounter.ZOrder" xml:space="preserve">
-    <value>17</value>
+    <value>18</value>
   </data>
-  <data name="lbExportResultsToExcel.AutoSize" type="System.Boolean, mscorlib">
+  <data name="btnExportResultsToExcel.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbExportResultsToExcel.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="btnExportResultsToExcel.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbExportResultsToExcel.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="btnExportResultsToExcel.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbExportResultsToExcel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 3</value>
+  <data name="btnExportResultsToExcel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>278, 6</value>
   </data>
-  <data name="lbExportResultsToExcel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>245, 39</value>
+  <data name="btnExportResultsToExcel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>255, 60</value>
   </data>
-  <data name="lbExportResultsToExcel.TabIndex" type="System.Int32, mscorlib">
+  <data name="btnExportResultsToExcel.TabIndex" type="System.Int32, mscorlib">
     <value>42</value>
   </data>
-  <data name="lbExportResultsToExcel.Text" xml:space="preserve">
+  <data name="btnExportResultsToExcel.Text" xml:space="preserve">
     <value>Export to Excel</value>
   </data>
-  <data name="&gt;&gt;lbExportResultsToExcel.Name" xml:space="preserve">
-    <value>lbExportResultsToExcel</value>
+  <data name="&gt;&gt;btnExportResultsToExcel.Name" xml:space="preserve">
+    <value>btnExportResultsToExcel</value>
   </data>
-  <data name="&gt;&gt;lbExportResultsToExcel.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;btnExportResultsToExcel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;lbExportResultsToExcel.Parent" xml:space="preserve">
+  <data name="&gt;&gt;btnExportResultsToExcel.Parent" xml:space="preserve">
     <value>tabResultsTable</value>
   </data>
-  <data name="&gt;&gt;lbExportResultsToExcel.ZOrder" xml:space="preserve">
-    <value>2</value>
+  <data name="&gt;&gt;btnExportResultsToExcel.ZOrder" xml:space="preserve">
+    <value>3</value>
   </data>
-  <data name="lbClearResults.AutoSize" type="System.Boolean, mscorlib">
+  <data name="btnClearResults.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="lbClearResults.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="btnClearResults.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="lbClearResults.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="btnClearResults.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="lbClearResults.Location" type="System.Drawing.Point, System.Drawing">
-    <value>313, 3</value>
+  <data name="btnClearResults.Location" type="System.Drawing.Point, System.Drawing">
+    <value>759, 6</value>
   </data>
-  <data name="lbClearResults.Size" type="System.Drawing.Size, System.Drawing">
-    <value>222, 39</value>
+  <data name="btnClearResults.Size" type="System.Drawing.Size, System.Drawing">
+    <value>232, 60</value>
   </data>
-  <data name="lbClearResults.TabIndex" type="System.Int32, mscorlib">
+  <data name="btnClearResults.TabIndex" type="System.Int32, mscorlib">
     <value>43</value>
   </data>
-  <data name="lbClearResults.Text" xml:space="preserve">
+  <data name="btnClearResults.Text" xml:space="preserve">
     <value>Clear Results</value>
   </data>
-  <data name="&gt;&gt;lbClearResults.Name" xml:space="preserve">
-    <value>lbClearResults</value>
+  <data name="&gt;&gt;btnClearResults.Name" xml:space="preserve">
+    <value>btnClearResults</value>
   </data>
-  <data name="&gt;&gt;lbClearResults.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="&gt;&gt;btnClearResults.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;lbClearResults.Parent" xml:space="preserve">
+  <data name="&gt;&gt;btnClearResults.Parent" xml:space="preserve">
     <value>tabResultsTable</value>
   </data>
-  <data name="&gt;&gt;lbClearResults.ZOrder" xml:space="preserve">
-    <value>1</value>
+  <data name="&gt;&gt;btnClearResults.ZOrder" xml:space="preserve">
+    <value>2</value>
   </data>
   <metadata name="tUpdateUI.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>28, 7</value>
@@ -702,99 +702,6 @@
   <metadata name="sfdExportResultsToExcel.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>291, 8</value>
   </metadata>
-  <data name="pictureBox2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
-  </data>
-  <data name="pictureBox2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="pictureBox2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1466, 3</value>
-  </data>
-  <data name="pictureBox2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>61, 54</value>
-  </data>
-  <data name="pictureBox2.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
-    <value>Zoom</value>
-  </data>
-  <data name="pictureBox2.TabIndex" type="System.Int32, mscorlib">
-    <value>35</value>
-  </data>
-  <data name="&gt;&gt;pictureBox2.Name" xml:space="preserve">
-    <value>pictureBox2</value>
-  </data>
-  <data name="&gt;&gt;pictureBox2.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;pictureBox2.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;pictureBox2.ZOrder" xml:space="preserve">
-    <value>12</value>
-  </data>
-  <data name="btnRestart.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Bottom</value>
-  </data>
-  <data name="btnRestart.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
-    <value>Zoom</value>
-  </data>
-  <data name="btnRestart.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnRestart.Location" type="System.Drawing.Point, System.Drawing">
-    <value>987, 666</value>
-  </data>
-  <data name="btnRestart.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btnRestart.Size" type="System.Drawing.Size, System.Drawing">
-    <value>75, 62</value>
-  </data>
-  <data name="btnRestart.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;btnRestart.Name" xml:space="preserve">
-    <value>btnRestart</value>
-  </data>
-  <data name="&gt;&gt;btnRestart.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btnRestart.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btnRestart.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="btnSettings.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
-  </data>
-  <data name="btnSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnSettings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1399, 3</value>
-  </data>
-  <data name="btnSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>61, 54</value>
-  </data>
-  <data name="btnSettings.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
-    <value>Zoom</value>
-  </data>
-  <data name="btnSettings.TabIndex" type="System.Int32, mscorlib">
-    <value>27</value>
-  </data>
-  <data name="&gt;&gt;btnSettings.Name" xml:space="preserve">
-    <value>btnSettings</value>
-  </data>
-  <data name="&gt;&gt;btnSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btnSettings.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btnSettings.ZOrder" xml:space="preserve">
-    <value>18</value>
-  </data>
   <data name="pbBest.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
@@ -1212,17 +1119,50 @@
   <data name="&gt;&gt;tabResult.ZOrder" xml:space="preserve">
     <value>3</value>
   </data>
+  <data name="btnBackToProfile.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnBackToProfile.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="btnBackToProfile.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnBackToProfile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 3</value>
+  </data>
+  <data name="btnBackToProfile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 60</value>
+  </data>
+  <data name="btnBackToProfile.TabIndex" type="System.Int32, mscorlib">
+    <value>44</value>
+  </data>
+  <data name="btnBackToProfile.Text" xml:space="preserve">
+    <value>back</value>
+  </data>
+  <data name="&gt;&gt;btnBackToProfile.Name" xml:space="preserve">
+    <value>btnBackToProfile</value>
+  </data>
+  <data name="&gt;&gt;btnBackToProfile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnBackToProfile.Parent" xml:space="preserve">
+    <value>tabResultsTable</value>
+  </data>
+  <data name="&gt;&gt;btnBackToProfile.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
   <data name="dgvResults.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Bottom, Left, Right</value>
   </data>
   <data name="dgvResults.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 45</value>
+    <value>3, 72</value>
   </data>
   <data name="dgvResults.RowHeadersWidth" type="System.Int32, mscorlib">
     <value>51</value>
   </data>
   <data name="dgvResults.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1492, 501</value>
+    <value>1492, 474</value>
   </data>
   <data name="dgvResults.TabIndex" type="System.Int32, mscorlib">
     <value>42</value>
@@ -1237,13 +1177,10 @@
     <value>tabResultsTable</value>
   </data>
   <data name="&gt;&gt;dgvResults.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>1</value>
   </data>
   <data name="tabResultsTable.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 24</value>
-  </data>
-  <data name="tabResultsTable.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
   </data>
   <data name="tabResultsTable.Size" type="System.Drawing.Size, System.Drawing">
     <value>1501, 568</value>
@@ -1252,7 +1189,7 @@
     <value>2</value>
   </data>
   <data name="tabResultsTable.Text" xml:space="preserve">
-    <value>Tests</value>
+    <value>ResultsTable</value>
   </data>
   <data name="&gt;&gt;tabResultsTable.Name" xml:space="preserve">
     <value>tabResultsTable</value>
@@ -1265,42 +1202,6 @@
   </data>
   <data name="&gt;&gt;tabResultsTable.ZOrder" xml:space="preserve">
     <value>2</value>
-  </data>
-  <data name="lbShowResults.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="lbShowResults.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 19.8000011pt</value>
-  </data>
-  <data name="lbShowResults.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="lbShowResults.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1174, 49</value>
-  </data>
-  <data name="lbShowResults.Size" type="System.Drawing.Size, System.Drawing">
-    <value>226, 39</value>
-  </data>
-  <data name="lbShowResults.TabIndex" type="System.Int32, mscorlib">
-    <value>27</value>
-  </data>
-  <data name="lbShowResults.Text" xml:space="preserve">
-    <value>Show Results</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.Name" xml:space="preserve">
-    <value>lbShowResults</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.Parent" xml:space="preserve">
-    <value>tabSettings</value>
-  </data>
-  <data name="&gt;&gt;lbShowResults.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="clrbtnCounters.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
   </data>
   <data name="clrbtnCounters.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
@@ -1336,7 +1237,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCounters.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>0</value>
   </data>
   <data name="clrbtnTypeBarFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1375,7 +1276,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnTypeBarFont.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>1</value>
   </data>
   <data name="cbLanguage.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
@@ -1399,7 +1300,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;cbLanguage.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>2</value>
   </data>
   <data name="lbResetDefaultSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1411,10 +1312,10 @@
     <value>NoControl</value>
   </data>
   <data name="lbResetDefaultSettings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>617, 164</value>
+    <value>617, 194</value>
   </data>
   <data name="lbResetDefaultSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>355, 39</value>
+    <value>411, 65</value>
   </data>
   <data name="lbResetDefaultSettings.TabIndex" type="System.Int32, mscorlib">
     <value>20</value>
@@ -1426,13 +1327,13 @@
     <value>lbResetDefaultSettings</value>
   </data>
   <data name="&gt;&gt;lbResetDefaultSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lbResetDefaultSettings.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;lbResetDefaultSettings.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>3</value>
   </data>
   <data name="lbImportSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1444,10 +1345,10 @@
     <value>NoControl</value>
   </data>
   <data name="lbImportSettings.Location" type="System.Drawing.Point, System.Drawing">
-    <value>617, 106</value>
+    <value>617, 121</value>
   </data>
   <data name="lbImportSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>367, 39</value>
+    <value>411, 65</value>
   </data>
   <data name="lbImportSettings.TabIndex" type="System.Int32, mscorlib">
     <value>24</value>
@@ -1459,13 +1360,13 @@
     <value>lbImportSettings</value>
   </data>
   <data name="&gt;&gt;lbImportSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lbImportSettings.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;lbImportSettings.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>4</value>
   </data>
   <data name="clrbtnWrongWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1504,7 +1405,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnWrongWord.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>5</value>
   </data>
   <data name="lbExportSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1519,7 +1420,7 @@
     <value>617, 48</value>
   </data>
   <data name="lbExportSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>369, 39</value>
+    <value>411, 65</value>
   </data>
   <data name="lbExportSettings.TabIndex" type="System.Int32, mscorlib">
     <value>23</value>
@@ -1531,13 +1432,13 @@
     <value>lbExportSettings</value>
   </data>
   <data name="&gt;&gt;lbExportSettings.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lbExportSettings.Parent" xml:space="preserve">
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;lbExportSettings.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>6</value>
   </data>
   <data name="clrbtnCorrectWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1576,7 +1477,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCorrectWord.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>7</value>
   </data>
   <data name="clrbtnCurrentWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1615,7 +1516,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCurrentWord.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>8</value>
   </data>
   <data name="clrbtnBack.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1654,7 +1555,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>9</value>
   </data>
   <data name="clrbtnFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1693,7 +1594,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>10</value>
   </data>
   <data name="clrbtnSelect.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1732,7 +1633,7 @@
     <value>tabSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnSelect.ZOrder" xml:space="preserve">
-    <value>12</value>
+    <value>11</value>
   </data>
   <data name="tabSettings.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 24</value>
@@ -1760,6 +1661,96 @@
   </data>
   <data name="&gt;&gt;tabSettings.ZOrder" xml:space="preserve">
     <value>1</value>
+  </data>
+  <data name="lbWrongWordColor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="lbWrongWordColor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbWrongWordColor.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lbWrongWordColor.Name" xml:space="preserve">
+    <value>lbWrongWordColor</value>
+  </data>
+  <data name="&gt;&gt;lbWrongWordColor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lbCorrectWordColor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="lbCorrectWordColor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbCorrectWordColor.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lbCorrectWordColor.Name" xml:space="preserve">
+    <value>lbCorrectWordColor</value>
+  </data>
+  <data name="&gt;&gt;lbCorrectWordColor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lbCurrentWordColor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="lbCurrentWordColor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbCurrentWordColor.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lbCurrentWordColor.Name" xml:space="preserve">
+    <value>lbCurrentWordColor</value>
+  </data>
+  <data name="&gt;&gt;lbCurrentWordColor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lbFormBackColor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="lbFormBackColor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbFormBackColor.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lbFormBackColor.Name" xml:space="preserve">
+    <value>lbFormBackColor</value>
+  </data>
+  <data name="&gt;&gt;lbFormBackColor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lbFontColor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="lbFontColor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbFontColor.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lbFontColor.Name" xml:space="preserve">
+    <value>lbFontColor</value>
+  </data>
+  <data name="&gt;&gt;lbFontColor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="lbChangeSelectColor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="lbChangeSelectColor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="lbChangeSelectColor.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lbChangeSelectColor.Name" xml:space="preserve">
+    <value>lbChangeSelectColor</value>
+  </data>
+  <data name="&gt;&gt;lbChangeSelectColor.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="pnlKeyboard.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom</value>
@@ -3078,6 +3069,639 @@
   <data name="tabs.Appearance" type="System.Windows.Forms.TabAppearance, System.Windows.Forms">
     <value>FlatButtons</value>
   </data>
+  <data name="btnShowAllResults.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="btnShowAllResults.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="btnShowAllResults.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnShowAllResults.Location" type="System.Drawing.Point, System.Drawing">
+    <value>850, 17</value>
+  </data>
+  <data name="btnShowAllResults.Size" type="System.Drawing.Size, System.Drawing">
+    <value>276, 68</value>
+  </data>
+  <data name="btnShowAllResults.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="btnShowAllResults.Text" xml:space="preserve">
+    <value>Show All History</value>
+  </data>
+  <data name="&gt;&gt;btnShowAllResults.Name" xml:space="preserve">
+    <value>btnShowAllResults</value>
+  </data>
+  <data name="&gt;&gt;btnShowAllResults.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnShowAllResults.Parent" xml:space="preserve">
+    <value>tabProfile</value>
+  </data>
+  <data name="&gt;&gt;btnShowAllResults.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lbProfileTime120Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileTime120Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime120Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>640, 119</value>
+  </data>
+  <data name="lbProfileTime120Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 39</value>
+  </data>
+  <data name="lbProfileTime120Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lbProfileTime120Acc.Text" xml:space="preserve">
+    <value>Acc120</value>
+  </data>
+  <data name="lbProfileTime120Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120Acc.Name" xml:space="preserve">
+    <value>lbProfileTime120Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120Acc.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120Acc.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lbProfileTime60Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileTime60Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime60Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>446, 119</value>
+  </data>
+  <data name="lbProfileTime60Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 39</value>
+  </data>
+  <data name="lbProfileTime60Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="lbProfileTime60Acc.Text" xml:space="preserve">
+    <value>Acc60</value>
+  </data>
+  <data name="lbProfileTime60Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60Acc.Name" xml:space="preserve">
+    <value>lbProfileTime60Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60Acc.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60Acc.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lbProfileTime30Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileTime30Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime30Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>252, 119</value>
+  </data>
+  <data name="lbProfileTime30Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 39</value>
+  </data>
+  <data name="lbProfileTime30Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lbProfileTime30Acc.Text" xml:space="preserve">
+    <value>Acc30</value>
+  </data>
+  <data name="lbProfileTime30Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30Acc.Name" xml:space="preserve">
+    <value>lbProfileTime30Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30Acc.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30Acc.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lbProfileTime15Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileTime15Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime15Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>58, 119</value>
+  </data>
+  <data name="lbProfileTime15Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 39</value>
+  </data>
+  <data name="lbProfileTime15Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lbProfileTime15Acc.Text" xml:space="preserve">
+    <value>Acc15</value>
+  </data>
+  <data name="lbProfileTime15Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15Acc.Name" xml:space="preserve">
+    <value>lbProfileTime15Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15Acc.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15Acc.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lbProfileTime120WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileTime120WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime120WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>600, 52</value>
+  </data>
+  <data name="lbProfileTime120WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>183, 48</value>
+  </data>
+  <data name="lbProfileTime120WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lbProfileTime120WPM.Text" xml:space="preserve">
+    <value>Time120</value>
+  </data>
+  <data name="lbProfileTime120WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120WPM.Name" xml:space="preserve">
+    <value>lbProfileTime120WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120WPM.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime120WPM.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lbProfileTime60WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileTime60WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime60WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>407, 52</value>
+  </data>
+  <data name="lbProfileTime60WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>160, 48</value>
+  </data>
+  <data name="lbProfileTime60WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lbProfileTime60WPM.Text" xml:space="preserve">
+    <value>Time60</value>
+  </data>
+  <data name="lbProfileTime60WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60WPM.Name" xml:space="preserve">
+    <value>lbProfileTime60WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60WPM.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime60WPM.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lbProfileTime30WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileTime30WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime30WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 52</value>
+  </data>
+  <data name="lbProfileTime30WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>160, 48</value>
+  </data>
+  <data name="lbProfileTime30WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lbProfileTime30WPM.Text" xml:space="preserve">
+    <value>Time30</value>
+  </data>
+  <data name="lbProfileTime30WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30WPM.Name" xml:space="preserve">
+    <value>lbProfileTime30WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30WPM.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime30WPM.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="lbProfileTime15WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileTime15WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTime15WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 52</value>
+  </data>
+  <data name="lbProfileTime15WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>160, 48</value>
+  </data>
+  <data name="lbProfileTime15WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lbProfileTime15WPM.Text" xml:space="preserve">
+    <value>Time15</value>
+  </data>
+  <data name="lbProfileTime15WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15WPM.Name" xml:space="preserve">
+    <value>lbProfileTime15WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15WPM.Parent" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTime15WPM.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="pnlProfileTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 17</value>
+  </data>
+  <data name="pnlProfileTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>817, 209</value>
+  </data>
+  <data name="pnlProfileTime.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="pnlProfileTime.Text" xml:space="preserve">
+    <value>Time </value>
+  </data>
+  <data name="&gt;&gt;pnlProfileTime.Name" xml:space="preserve">
+    <value>pnlProfileTime</value>
+  </data>
+  <data name="&gt;&gt;pnlProfileTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlProfileTime.Parent" xml:space="preserve">
+    <value>tabProfile</value>
+  </data>
+  <data name="&gt;&gt;pnlProfileTime.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lbProfileWords100Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileWords100Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords100Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>651, 119</value>
+  </data>
+  <data name="lbProfileWords100Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 39</value>
+  </data>
+  <data name="lbProfileWords100Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lbProfileWords100Acc.Text" xml:space="preserve">
+    <value>Acc100</value>
+  </data>
+  <data name="lbProfileWords100Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100Acc.Name" xml:space="preserve">
+    <value>lbProfileWords100Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100Acc.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100Acc.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lbProfileWords50Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileWords50Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords50Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>457, 119</value>
+  </data>
+  <data name="lbProfileWords50Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 39</value>
+  </data>
+  <data name="lbProfileWords50Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="lbProfileWords50Acc.Text" xml:space="preserve">
+    <value>Acc50</value>
+  </data>
+  <data name="lbProfileWords50Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50Acc.Name" xml:space="preserve">
+    <value>lbProfileWords50Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50Acc.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50Acc.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lbProfileWords25Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileWords25Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords25Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>263, 119</value>
+  </data>
+  <data name="lbProfileWords25Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 39</value>
+  </data>
+  <data name="lbProfileWords25Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lbProfileWords25Acc.Text" xml:space="preserve">
+    <value>Acc25</value>
+  </data>
+  <data name="lbProfileWords25Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25Acc.Name" xml:space="preserve">
+    <value>lbProfileWords25Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25Acc.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25Acc.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lbProfileWords10Acc.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 20pt</value>
+  </data>
+  <data name="lbProfileWords10Acc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords10Acc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>69, 119</value>
+  </data>
+  <data name="lbProfileWords10Acc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>112, 39</value>
+  </data>
+  <data name="lbProfileWords10Acc.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="lbProfileWords10Acc.Text" xml:space="preserve">
+    <value>Acc10</value>
+  </data>
+  <data name="lbProfileWords10Acc.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10Acc.Name" xml:space="preserve">
+    <value>lbProfileWords10Acc</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10Acc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10Acc.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10Acc.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lbProfileWords100WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileWords100WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords100WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>600, 52</value>
+  </data>
+  <data name="lbProfileWords100WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>210, 48</value>
+  </data>
+  <data name="lbProfileWords100WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lbProfileWords100WPM.Text" xml:space="preserve">
+    <value>Words100</value>
+  </data>
+  <data name="lbProfileWords100WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100WPM.Name" xml:space="preserve">
+    <value>lbProfileWords100WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100WPM.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords100WPM.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lbProfileWords50WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileWords50WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords50WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>407, 52</value>
+  </data>
+  <data name="lbProfileWords50WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>187, 48</value>
+  </data>
+  <data name="lbProfileWords50WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lbProfileWords50WPM.Text" xml:space="preserve">
+    <value>Words50</value>
+  </data>
+  <data name="lbProfileWords50WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50WPM.Name" xml:space="preserve">
+    <value>lbProfileWords50WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50WPM.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords50WPM.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lbProfileWords25WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileWords25WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords25WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 52</value>
+  </data>
+  <data name="lbProfileWords25WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>187, 48</value>
+  </data>
+  <data name="lbProfileWords25WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lbProfileWords25WPM.Text" xml:space="preserve">
+    <value>Words25</value>
+  </data>
+  <data name="lbProfileWords25WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25WPM.Name" xml:space="preserve">
+    <value>lbProfileWords25WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25WPM.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords25WPM.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="lbProfileWords10WPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 25pt</value>
+  </data>
+  <data name="lbProfileWords10WPM.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileWords10WPM.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 52</value>
+  </data>
+  <data name="lbProfileWords10WPM.Size" type="System.Drawing.Size, System.Drawing">
+    <value>187, 48</value>
+  </data>
+  <data name="lbProfileWords10WPM.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lbProfileWords10WPM.Text" xml:space="preserve">
+    <value>Words10</value>
+  </data>
+  <data name="lbProfileWords10WPM.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10WPM.Name" xml:space="preserve">
+    <value>lbProfileWords10WPM</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10WPM.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10WPM.Parent" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;lbProfileWords10WPM.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="pnlProfileWords.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 249</value>
+  </data>
+  <data name="pnlProfileWords.Size" type="System.Drawing.Size, System.Drawing">
+    <value>817, 209</value>
+  </data>
+  <data name="pnlProfileWords.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="pnlProfileWords.Text" xml:space="preserve">
+    <value>Words</value>
+  </data>
+  <data name="&gt;&gt;pnlProfileWords.Name" xml:space="preserve">
+    <value>pnlProfileWords</value>
+  </data>
+  <data name="&gt;&gt;pnlProfileWords.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pnlProfileWords.Parent" xml:space="preserve">
+    <value>tabProfile</value>
+  </data>
+  <data name="&gt;&gt;pnlProfileWords.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="tabProfile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 24</value>
+  </data>
+  <data name="tabProfile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1501, 568</value>
+  </data>
+  <data name="tabProfile.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="tabProfile.Text" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="&gt;&gt;tabProfile.Name" xml:space="preserve">
+    <value>tabProfile</value>
+  </data>
+  <data name="&gt;&gt;tabProfile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;tabProfile.Parent" xml:space="preserve">
+    <value>tabs</value>
+  </data>
+  <data name="&gt;&gt;tabProfile.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
   <data name="tabs.ItemSize" type="System.Drawing.Size, System.Drawing">
     <value>70, 20</value>
   </data>
@@ -3106,7 +3730,130 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tabs.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
+  </data>
+  <data name="btnProfile.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnProfile.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnProfile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1316, 3</value>
+  </data>
+  <data name="btnProfile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 54</value>
+  </data>
+  <data name="btnProfile.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="btnProfile.TabIndex" type="System.Int32, mscorlib">
+    <value>43</value>
+  </data>
+  <data name="&gt;&gt;btnProfile.Name" xml:space="preserve">
+    <value>btnProfile</value>
+  </data>
+  <data name="&gt;&gt;btnProfile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnProfile.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnProfile.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnRestart.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="btnRestart.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="btnRestart.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnRestart.Location" type="System.Drawing.Point, System.Drawing">
+    <value>987, 666</value>
+  </data>
+  <data name="btnRestart.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 2, 3, 2</value>
+  </data>
+  <data name="btnRestart.Size" type="System.Drawing.Size, System.Drawing">
+    <value>75, 62</value>
+  </data>
+  <data name="btnRestart.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;btnRestart.Name" xml:space="preserve">
+    <value>btnRestart</value>
+  </data>
+  <data name="&gt;&gt;btnRestart.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnRestart.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnRestart.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="pictureBox2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="pictureBox2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="pictureBox2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1460, 3</value>
+  </data>
+  <data name="pictureBox2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 54</value>
+  </data>
+  <data name="pictureBox2.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="pictureBox2.TabIndex" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Name" xml:space="preserve">
+    <value>pictureBox2</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;pictureBox2.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="btnSettings.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="btnSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1388, 3</value>
+  </data>
+  <data name="btnSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 54</value>
+  </data>
+  <data name="btnSettings.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
+    <value>Zoom</value>
+  </data>
+  <data name="btnSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;btnSettings.Name" xml:space="preserve">
+    <value>btnSettings</value>
+  </data>
+  <data name="&gt;&gt;btnSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnSettings.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;btnSettings.ZOrder" xml:space="preserve">
+    <value>19</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
