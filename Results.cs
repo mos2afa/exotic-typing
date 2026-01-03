@@ -128,6 +128,37 @@ namespace Typing_Test
             }
         }
 
+        public static (double,double) GetMaxWPMAndHisAccuracy(string LanguageName, enMode Mode)
+        {
+            double WPM = 0, Accuracy = 0;
+
+            string command = @"SELECT IFNULL(WPM,0),IFNULL(Accuracy,0) FROM TypingTests WHERE
+                    Language = @LanguageName AND Mode = @Mode 
+                    ORDER BY WPM DESC
+                    LIMIT 1";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command,conn);
+
+            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+            cmd.Parameters.AddWithValue("@Mode", Mode.ToString());
+
+            conn.Open();
+            using (var reader = cmd.ExecuteReader())
+            {
+                if (reader.Read())
+                {
+                    WPM = (double)reader[0];
+                    Accuracy = (double)reader[1];
+                }
+
+                conn.Close();
+
+                return (WPM, Accuracy);
+            }
+        }
+
+
         public static DataTable GetTypingTests()
         {
             DataTable dt = new DataTable();

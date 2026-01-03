@@ -186,5 +186,60 @@ namespace Typing_Test
             this.BringToFront();
             this.Activate();
         }
+
+        private void btnProfile_Click(object sender, EventArgs e)
+        {
+            if (tabs.SelectedTab != tabProfile)
+                tabs.SelectedTab = tabProfile;
+
+
+            (double Words10WPM,double Words10Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Words10);
+
+            lbProfileWords10WPM.Text = Words10WPM.ToString("F0");
+            lbProfileWords10Acc.Text = Words10Accuracy.ToString("F0") + "%";
+
+            (double Words25WPM, double Words25Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Words25);
+
+            lbProfileWords25WPM.Text = Words25WPM.ToString("F0");
+            lbProfileWords25Acc.Text = Words25Accuracy.ToString("F0") + "%";
+
+            (double Words50WPM, double Words50Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Words50);
+
+            lbProfileWords50WPM.Text = Words50WPM.ToString("F0");
+            lbProfileWords50Acc.Text = Words50Accuracy.ToString("F0") + "%";
+
+            (double Words100WPM, double Words100Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Words100);
+
+            lbProfileWords100WPM.Text = Words100WPM.ToString("F0");
+            lbProfileWords100Acc.Text = Words100Accuracy.ToString("F0") + "%";
+
+
+
+
+            (double Time15WPM, double Time15Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Time15);
+
+            lbProfileTime15WPM.Text = Time15WPM.ToString("F0");
+            lbProfileTime15Acc.Text = Time15Accuracy.ToString("F0") + "%";
+
+            (double Time30WPM, double Time30Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Time30);
+
+            lbProfileTime30WPM.Text = Time30WPM.ToString("F0");
+            lbProfileTime30Acc.Text = Time30Accuracy.ToString("F0") + "%";
+
+            (double Time60WPM, double Time60Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Time60);
+
+            lbProfileTime60WPM.Text = Time60WPM.ToString("F0");
+            lbProfileTime60Acc.Text = Time60Accuracy.ToString("F0") + "%";
+
+            (double Time120WPM, double Time120Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Time120);
+
+            lbProfileTime120WPM.Text = Time15WPM.ToString("F0");
+            lbProfileTime120Acc.Text = Time15Accuracy.ToString("F0") + "%";
+        }
+
+        private void btnBackToProfile_Click(object sender, EventArgs e)
+        {
+            tabs.SelectTab(tabProfile);
+        }
     }
 }
