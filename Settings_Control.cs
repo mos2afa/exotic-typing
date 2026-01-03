@@ -55,6 +55,20 @@ namespace Typing_Test
             CheckCapsLock();
 
             ColorButton.Bind(this);
+
+            UpdateColorButtons();
+        }
+
+        private void UpdateColorButtons()
+        {
+            clrbtnBack.SelectedColor = color(settings.FormBackColor);
+            clrbtnFont.SelectedColor = color(settings.FontColor);
+            clrbtnTypeBarFont.SelectedColor = color(settings.TypeBarColor);
+            clrbtnCurrentWord.SelectedColor = color(settings.CurrentWordColor);
+            clrbtnCorrectWord.SelectedColor = color(settings.CorrectWordColor);
+            clrbtnWrongWord.SelectedColor = color(settings.WrongWordColor);
+            clrbtnCounters.SelectedColor = color(settings.CountersColor);
+            clrbtnSelect.SelectedColor = color(settings.SelectColor);
         }
 
         private void PerformBtnTimeClick()
@@ -142,92 +156,97 @@ namespace Typing_Test
             Clipboard.SetText(jsonString);
         }
 
-        private void lbChangeFormBackColor_Click(object sender, EventArgs e)
+        private Color UpdateColor(Color initialColor)
         {
-            cdChangeColor.Color = this.BackColor;
+            cdChangeColor.Color = initialColor;
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {
-                clrbtnBack.SelectedColor = cdChangeColor.Color;
+                return cdChangeColor.Color;
             }
+            return initialColor;
+        }
+
+        private void lbChangeFormBackColor_Click(object sender, EventArgs e)
+        {
+            this.BackColor = UpdateColor(this.BackColor);
+            settings.FormBackColor = color(this.BackColor);
+            clrbtnBack.SelectedColor = this.BackColor;
+
+            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangertbWordsForeColor_Click(object sender, EventArgs e)
         {
-            cdChangeColor.Color = rtbWords.ForeColor;
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                rtbWords.ForeColor = cdChangeColor.Color;
-                AppSettings.SaveToFile(settings);
-                SetFirstWordColor();
-            }
+            rtbWords.ForeColor = UpdateColor(rtbWords.ForeColor);
+            settings.FontColor = color(rtbWords.ForeColor);
+            clrbtnFont.SelectedColor = rtbWords.ForeColor;
+
+            SetFirstWordColor();
+
+            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
         {
-            cdChangeColor.Color = color(settings.CurrentWordColor);
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                settings.CurrentWordColor = color(cdChangeColor.Color);
-                AppSettings.SaveToFile(settings);
-                SetFirstWordColor();
-            }
+            clrbtnCurrentWord.SelectedColor = UpdateColor(color(settings.CurrentWordColor));
+            settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
+
+            AppSettings.SaveToFile(settings);
+
+            SetFirstWordColor();
         }
 
         private void lbChangeCorrectWordColor_Click(object sender, EventArgs e)
         {
-            cdChangeColor.Color = color(settings.CorrectWordColor);
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                settings.CorrectWordColor = color(cdChangeColor.Color);
-                AppSettings.SaveToFile(settings);
-            }
+            clrbtnCorrectWord.SelectedColor = UpdateColor(color(settings.CorrectWordColor));
+            settings.CorrectWordColor = color(clrbtnCorrectWord.SelectedColor);
+
+            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangeWrongWordColor_Click(object sender, EventArgs e)
         {
-            cdChangeColor.Color = color(settings.WrongWordColor);
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                settings.WrongWordColor = color(cdChangeColor.Color);
-                AppSettings.SaveToFile(settings);
-            }
+            clrbtnWrongWord.SelectedColor = UpdateColor(color(settings.WrongWordColor));
+            settings.WrongWordColor = color(clrbtnWrongWord.SelectedColor);
+
+            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangetbTypeForeColor_Click(object sender, EventArgs e)
         {
-            cdChangeColor.Color = tbType.ForeColor;
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                tbType.ForeColor = cdChangeColor.Color;
-                AppSettings.SaveToFile(settings);
-            }
+            tbType.ForeColor = UpdateColor(tbType.ForeColor);
+            settings.TypeBarColor = color(tbType.ForeColor);
+            clrbtnTypeBarFont.SelectedColor = tbType.ForeColor;
+
+            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangeCountersColor_Click(object sender, EventArgs e)
         {
-            cdChangeColor.Color = tbLiveWPM.ForeColor;
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                ChangeCountersForeColor(cdChangeColor.Color);
-                AppSettings.SaveToFile(settings);
-            }
+            tbLiveWPM.ForeColor = UpdateColor(tbLiveWPM.ForeColor);
+            settings.CountersColor = color(tbLiveWPM.ForeColor);
+            clrbtnCounters.SelectedColor = tbLiveWPM.ForeColor;
+
+            AppSettings.SaveToFile(settings);
+        }
+        private void UpdateSelectionColorButtons()
+        {
+            if (Test.IsTimeMode())
+                btnTime.BackColor = color(settings.SelectColor);
+            else
+                btnWords.BackColor = color(settings.SelectColor);
+
+            CurrentBtn.BackColor = color(settings.SelectColor);
         }
 
         private void lbChangeSelectColor_Click(object sender, EventArgs e)
         {
-            cdChangeColor.Color = color(settings.SelectColor);
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                settings.SelectColor = color(cdChangeColor.Color);
-                AppSettings.SaveToFile(settings);
+            clrbtnSelect.SelectedColor = UpdateColor(clrbtnSelect.SelectedColor);
+            settings.SelectColor = color(clrbtnSelect.SelectedColor);
 
-                CurrentBtn.BackColor = color(settings.SelectColor);
+            UpdateSelectionColorButtons();
 
-                if (Test.IsTimeMode())
-                    btnTime.BackColor = color(settings.SelectColor);
-                else
-                    btnWords.BackColor = color(settings.SelectColor);
-            }
+            AppSettings.SaveToFile(settings);
         }
 
         private void PerformKeyDown(KeyEventArgs e)

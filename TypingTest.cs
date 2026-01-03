@@ -114,6 +114,7 @@ namespace Typing_Test
                 settings = AppSettings.DefaultValues();
                 AppSettings.SaveToFile(settings);
                 LoadSettings(settings);
+                UpdateColorButtons();
                 SetFirstWordColor();
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
@@ -185,6 +186,16 @@ namespace Typing_Test
             this.Show();
             this.BringToFront();
             this.Activate();
+        }
+
+        private void tbLiveWPM_ForeColorChanged(object sender, EventArgs e)
+        {
+            ChangeCountersForeColor(tbLiveWPM.ForeColor);
+        }
+
+        private void tbLiveWPM_BackColorChanged(object sender, EventArgs e)
+        {
+            ChangeCountersBackColor(tbLiveWPM.BackColor);
         }
     }
 }

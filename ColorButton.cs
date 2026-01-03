@@ -16,10 +16,12 @@ namespace Color_Button
         {
             get => _selectedColor;
             set 
-            { 
-                _selectedColor = value;
-                Invalidate();
-                form?.settings.UpdateSettings(form);
+            {
+                if (_selectedColor != value)
+                {
+                    _selectedColor = value;
+                    Invalidate();
+                }
             }
         }
 

@@ -22,7 +22,7 @@ namespace Typing_Test
             rtbWords.ForeColor = color(settings.FontColor);
             tbType.ForeColor = color(settings.TypeBarColor);
 
-            ChangeCountersForeColor(color(settings.CountersColor));   
+            tbLiveWPM.ForeColor = color(settings.CountersColor);
         }
 
         public void ChangeCountersForeColor(Color TargetColor)
@@ -128,7 +128,7 @@ namespace Typing_Test
 
         private void ChangeSomeColorsAccordingToFormBackColor()
         {
-            ChangeCountersBackColor(this.BackColor);
+            tbLiveWPM.BackColor = this.BackColor;
 
             pnlKeyboard.Controls.OfType<Label>().ToList().ForEach(lbl => lbl.BackColor = this.BackColor);
             tabs.TabPages.OfType<TabPage>().ToList().ForEach(p => p.BackColor = this.BackColor);

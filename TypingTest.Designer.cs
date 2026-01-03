@@ -302,6 +302,8 @@ namespace Typing_Test
             this.tbLiveWPM.Name = "tbLiveWPM";
             this.tbLiveWPM.ReadOnly = true;
             this.tbLiveWPM.TabStop = false;
+            this.tbLiveWPM.BackColorChanged += new System.EventHandler(this.tbLiveWPM_BackColorChanged);
+            this.tbLiveWPM.ForeColorChanged += new System.EventHandler(this.tbLiveWPM_ForeColorChanged);
             this.tbLiveWPM.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // cdChangeColor
@@ -606,7 +608,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnCounters, "clrbtnCounters");
             this.clrbtnCounters.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnCounters.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCounters.ForeColor = System.Drawing.Color.White;
             this.clrbtnCounters.Name = "clrbtnCounters";
             this.clrbtnCounters.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnCounters.Click += new System.EventHandler(this.lbChangeCountersColor_Click);
@@ -615,7 +617,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnTypeBarFont, "clrbtnTypeBarFont");
             this.clrbtnTypeBarFont.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnTypeBarFont.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnTypeBarFont.ForeColor = System.Drawing.Color.White;
             this.clrbtnTypeBarFont.Name = "clrbtnTypeBarFont";
             this.clrbtnTypeBarFont.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnTypeBarFont.Click += new System.EventHandler(this.lbChangetbTypeForeColor_Click);
@@ -652,7 +654,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnWrongWord, "clrbtnWrongWord");
             this.clrbtnWrongWord.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnWrongWord.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnWrongWord.ForeColor = System.Drawing.Color.White;
             this.clrbtnWrongWord.Name = "clrbtnWrongWord";
             this.clrbtnWrongWord.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnWrongWord.Click += new System.EventHandler(this.lbChangeWrongWordColor_Click);
@@ -669,7 +671,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnCorrectWord, "clrbtnCorrectWord");
             this.clrbtnCorrectWord.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnCorrectWord.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCorrectWord.ForeColor = System.Drawing.Color.White;
             this.clrbtnCorrectWord.Name = "clrbtnCorrectWord";
             this.clrbtnCorrectWord.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnCorrectWord.Click += new System.EventHandler(this.lbChangeCorrectWordColor_Click);
@@ -678,7 +680,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnCurrentWord, "clrbtnCurrentWord");
             this.clrbtnCurrentWord.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnCurrentWord.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnCurrentWord.ForeColor = System.Drawing.Color.White;
             this.clrbtnCurrentWord.Name = "clrbtnCurrentWord";
             this.clrbtnCurrentWord.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnCurrentWord.Click += new System.EventHandler(this.lbChangeCurrentWordColor_Click);
@@ -687,7 +689,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnBack, "clrbtnBack");
             this.clrbtnBack.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnBack.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnBack.ForeColor = System.Drawing.Color.White;
             this.clrbtnBack.Name = "clrbtnBack";
             this.clrbtnBack.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnBack.Click += new System.EventHandler(this.lbChangeFormBackColor_Click);
@@ -696,7 +698,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnFont, "clrbtnFont");
             this.clrbtnFont.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnFont.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnFont.ForeColor = System.Drawing.Color.White;
             this.clrbtnFont.Name = "clrbtnFont";
             this.clrbtnFont.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnFont.Click += new System.EventHandler(this.lbChangertbWordsForeColor_Click);
@@ -705,7 +707,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.clrbtnSelect, "clrbtnSelect");
             this.clrbtnSelect.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnSelect.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnSelect.ForeColor = System.Drawing.Color.White;
             this.clrbtnSelect.Name = "clrbtnSelect";
             this.clrbtnSelect.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnSelect.Click += new System.EventHandler(this.lbChangeSelectColor_Click);

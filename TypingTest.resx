@@ -574,7 +574,7 @@
     <value>Microsoft Sans Serif, 22.2pt</value>
   </data>
   <data name="rtbCapsLock.Location" type="System.Drawing.Point, System.Drawing">
-    <value>532, 1</value>
+    <value>463, 1</value>
   </data>
   <data name="rtbCapsLock.Size" type="System.Drawing.Size, System.Drawing">
     <value>256, 61</value>
@@ -1309,13 +1309,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnCounters.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 348</value>
+    <value>6, 426</value>
   </data>
   <data name="clrbtnCounters.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnCounters.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>448, 65</value>
   </data>
   <data name="clrbtnCounters.TabIndex" type="System.Int32, mscorlib">
     <value>25</value>
@@ -1348,13 +1348,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnTypeBarFont.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 291</value>
+    <value>6, 146</value>
   </data>
   <data name="clrbtnTypeBarFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnTypeBarFont.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>448, 65</value>
   </data>
   <data name="clrbtnTypeBarFont.TabIndex" type="System.Int32, mscorlib">
     <value>21</value>
@@ -1477,13 +1477,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnWrongWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 234</value>
+    <value>6, 356</value>
   </data>
   <data name="clrbtnWrongWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnWrongWord.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>448, 65</value>
   </data>
   <data name="clrbtnWrongWord.TabIndex" type="System.Int32, mscorlib">
     <value>19</value>
@@ -1549,13 +1549,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnCorrectWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 177</value>
+    <value>6, 286</value>
   </data>
   <data name="clrbtnCorrectWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnCorrectWord.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>448, 65</value>
   </data>
   <data name="clrbtnCorrectWord.TabIndex" type="System.Int32, mscorlib">
     <value>18</value>
@@ -1588,13 +1588,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnCurrentWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 120</value>
+    <value>6, 216</value>
   </data>
   <data name="clrbtnCurrentWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnCurrentWord.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>448, 65</value>
   </data>
   <data name="clrbtnCurrentWord.TabIndex" type="System.Int32, mscorlib">
     <value>17</value>
@@ -1633,7 +1633,7 @@
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnBack.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>448, 65</value>
   </data>
   <data name="clrbtnBack.TabIndex" type="System.Int32, mscorlib">
     <value>15</value>
@@ -1666,13 +1666,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnFont.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 63</value>
+    <value>6, 76</value>
   </data>
   <data name="clrbtnFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnFont.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>448, 65</value>
   </data>
   <data name="clrbtnFont.TabIndex" type="System.Int32, mscorlib">
     <value>16</value>
@@ -1705,13 +1705,13 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnSelect.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 405</value>
+    <value>3, 496</value>
   </data>
   <data name="clrbtnSelect.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnSelect.Size" type="System.Drawing.Size, System.Drawing">
-    <value>448, 49</value>
+    <value>451, 65</value>
   </data>
   <data name="clrbtnSelect.TabIndex" type="System.Int32, mscorlib">
     <value>26</value>

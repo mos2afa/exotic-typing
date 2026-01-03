@@ -84,14 +84,5 @@ namespace Typing_Test
         {
             return JsonSerializer.Serialize(settings);
         }
-
-        public void UpdateSettings(TypingTest typingTestForm)
-        {
-            typingTestForm.BackColor = color(FormBackColor);
-            typingTestForm.ForeColor = color(FontColor);
-            typingTestForm.tbType.ForeColor = color(TypeBarColor);
-
-            SaveToFile(typingTestForm.settings);
-        }
     }
 }
