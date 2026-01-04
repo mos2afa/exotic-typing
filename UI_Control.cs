@@ -80,7 +80,10 @@ namespace Typing_Test
                 btnTime.BackColor = color(settings.SelectColor);
             else
                 btnWords.BackColor = color(settings.SelectColor);
-            
+
+
+            pnlKeyboard.Visible = settings.KeyboardVisible;
+            sbtnKeyboard.SelectedItem =settings.KeyboardVisible?"On":"Off" ;
 
             LoadWindowStateSettings(settings);
 
@@ -138,6 +141,7 @@ namespace Typing_Test
             flpnlSettings.BackColor = this.BackColor;
             pnlColors.BackColor = this.BackColor;
             pnlLanguage.BackColor = this.BackColor;
+            panel1.BackColor = this.BackColor;
             pnlConfig.BackColor = this.BackColor;
             pnlKeyboard.BackColor = this.BackColor;
             rtbWords.BackColor = this.BackColor;

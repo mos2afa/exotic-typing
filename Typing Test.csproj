@@ -187,6 +187,9 @@
       <SubType>Component</SubType>
     </Compile>
     <Compile Include="Logic.cs" />
+    <Compile Include="SegmentedButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Settings_Control.cs">
       <SubType>Form</SubType>
     </Compile>

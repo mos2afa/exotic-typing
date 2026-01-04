@@ -26,6 +26,8 @@ namespace Typing_Test
         public string SelectedLanguage {get;set; }
 
         public bool KeyboardVisible { get; set; }
+        public bool TypeBarVisible { get; set; }
+
 
         public static Color color(string HtmlColor)
         {

@@ -3,7 +3,7 @@ using System;
 using System.ComponentModel;
 using System.Windows.Forms;
 using System.Drawing;
-using Color_Button;
+using CustomControls;
 
 namespace Typing_Test
 {
@@ -106,14 +106,17 @@ namespace Typing_Test
             this.cbLanguage = new System.Windows.Forms.ComboBox();
             this.pnlColors = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.clrbtnBack = new Color_Button.ColorButton();
-            this.clrbtnCounters = new Color_Button.ColorButton();
-            this.clrbtnTypeBarFont = new Color_Button.ColorButton();
-            this.clrbtnWrongWord = new Color_Button.ColorButton();
-            this.clrbtnCorrectWord = new Color_Button.ColorButton();
-            this.clrbtnCurrentWord = new Color_Button.ColorButton();
-            this.clrbtnFont = new Color_Button.ColorButton();
-            this.clrbtnSelect = new Color_Button.ColorButton();
+            this.clrbtnBack = new CustomControls.ColorButton();
+            this.clrbtnCounters = new CustomControls.ColorButton();
+            this.clrbtnTypeBarFont = new CustomControls.ColorButton();
+            this.clrbtnWrongWord = new CustomControls.ColorButton();
+            this.clrbtnCorrectWord = new CustomControls.ColorButton();
+            this.clrbtnCurrentWord = new CustomControls.ColorButton();
+            this.clrbtnFont = new CustomControls.ColorButton();
+            this.clrbtnSelect = new CustomControls.ColorButton();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.label12 = new System.Windows.Forms.Label();
+            this.sbtnKeyboard = new CustomControls.SegmentedButton();
             this.pnlConfig = new System.Windows.Forms.Panel();
             this.label3 = new System.Windows.Forms.Label();
             this.lbExportSettings = new System.Windows.Forms.Button();
@@ -203,6 +206,7 @@ namespace Typing_Test
             this.flpnlSettings.SuspendLayout();
             this.pnlLanguage.SuspendLayout();
             this.pnlColors.SuspendLayout();
+            this.panel1.SuspendLayout();
             this.pnlConfig.SuspendLayout();
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
@@ -623,6 +627,7 @@ namespace Typing_Test
             this.flpnlSettings.BackColor = System.Drawing.Color.Black;
             this.flpnlSettings.Controls.Add(this.pnlLanguage);
             this.flpnlSettings.Controls.Add(this.pnlColors);
+            this.flpnlSettings.Controls.Add(this.panel1);
             this.flpnlSettings.Controls.Add(this.pnlConfig);
             this.flpnlSettings.Name = "flpnlSettings";
             // 
@@ -744,6 +749,29 @@ namespace Typing_Test
             this.clrbtnSelect.Name = "clrbtnSelect";
             this.clrbtnSelect.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnSelect.Click += new System.EventHandler(this.lbChangeSelectColor_Click);
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.Black;
+            this.panel1.Controls.Add(this.label12);
+            this.panel1.Controls.Add(this.sbtnKeyboard);
+            resources.ApplyResources(this.panel1, "panel1");
+            this.panel1.Name = "panel1";
+            // 
+            // label12
+            // 
+            resources.ApplyResources(this.label12, "label12");
+            this.label12.Name = "label12";
+            // 
+            // sbtnKeyboard
+            // 
+            this.sbtnKeyboard.Items = new string[] {
+        "Off",
+        "On"};
+            resources.ApplyResources(this.sbtnKeyboard, "sbtnKeyboard");
+            this.sbtnKeyboard.Name = "sbtnKeyboard";
+            this.sbtnKeyboard.SelectedItem = "Off";
+            this.sbtnKeyboard.SelectedIndexChanged += new System.EventHandler(this.sbtnKeyboard_SelectedIndexChanged);
             // 
             // pnlConfig
             // 
@@ -1390,6 +1418,8 @@ namespace Typing_Test
             this.pnlLanguage.PerformLayout();
             this.pnlColors.ResumeLayout(false);
             this.pnlColors.PerformLayout();
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.pnlConfig.ResumeLayout(false);
             this.pnlConfig.PerformLayout();
             this.tabTyping.ResumeLayout(false);
@@ -1543,6 +1573,9 @@ namespace Typing_Test
         private Label label9;
         private Label label10;
         private Label label11;
+        private Panel panel1;
+        private SegmentedButton sbtnKeyboard;
+        private Label label12;
     }
 }
 

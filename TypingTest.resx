@@ -1099,7 +1099,7 @@
     <value>3, 3, 3, 3</value>
   </data>
   <data name="tabResult.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1501, 568</value>
+    <value>1519, 568</value>
   </data>
   <data name="tabResult.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -1180,7 +1180,7 @@
     <value>4, 24</value>
   </data>
   <data name="tabResultsTable.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1501, 568</value>
+    <value>1519, 568</value>
   </data>
   <data name="tabResultsTable.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -1273,7 +1273,7 @@
     <value>3, 3</value>
   </data>
   <data name="pnlLanguage.Size" type="System.Drawing.Size, System.Drawing">
-    <value>643, 252</value>
+    <value>1441, 302</value>
   </data>
   <data name="pnlLanguage.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -1354,7 +1354,7 @@
     <value>clrbtnBack</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1390,7 +1390,7 @@
     <value>clrbtnCounters</value>
   </data>
   <data name="&gt;&gt;clrbtnCounters.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnCounters.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1429,7 +1429,7 @@
     <value>clrbtnTypeBarFont</value>
   </data>
   <data name="&gt;&gt;clrbtnTypeBarFont.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnTypeBarFont.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1468,7 +1468,7 @@
     <value>clrbtnWrongWord</value>
   </data>
   <data name="&gt;&gt;clrbtnWrongWord.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnWrongWord.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1507,7 +1507,7 @@
     <value>clrbtnCorrectWord</value>
   </data>
   <data name="&gt;&gt;clrbtnCorrectWord.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnCorrectWord.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1546,7 +1546,7 @@
     <value>clrbtnCurrentWord</value>
   </data>
   <data name="&gt;&gt;clrbtnCurrentWord.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnCurrentWord.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1585,7 +1585,7 @@
     <value>clrbtnFont</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1624,7 +1624,7 @@
     <value>clrbtnSelect</value>
   </data>
   <data name="&gt;&gt;clrbtnSelect.Type" xml:space="preserve">
-    <value>Color_Button.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnSelect.Parent" xml:space="preserve">
     <value>pnlColors</value>
@@ -1633,10 +1633,10 @@
     <value>8</value>
   </data>
   <data name="pnlColors.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 261</value>
+    <value>3, 311</value>
   </data>
   <data name="pnlColors.Size" type="System.Drawing.Size, System.Drawing">
-    <value>643, 801</value>
+    <value>1441, 801</value>
   </data>
   <data name="pnlColors.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -1652,6 +1652,84 @@
   </data>
   <data name="&gt;&gt;pnlColors.ZOrder" xml:space="preserve">
     <value>1</value>
+  </data>
+  <data name="label12.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label12.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 28.2pt</value>
+  </data>
+  <data name="label12.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label12.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 26</value>
+  </data>
+  <data name="label12.Size" type="System.Drawing.Size, System.Drawing">
+    <value>224, 54</value>
+  </data>
+  <data name="label12.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="label12.Text" xml:space="preserve">
+    <value>Keyboard</value>
+  </data>
+  <data name="label12.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;label12.Name" xml:space="preserve">
+    <value>label12</value>
+  </data>
+  <data name="&gt;&gt;label12.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label12.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;label12.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="sbtnKeyboard.Location" type="System.Drawing.Point, System.Drawing">
+    <value>406, 26</value>
+  </data>
+  <data name="sbtnKeyboard.Size" type="System.Drawing.Size, System.Drawing">
+    <value>407, 54</value>
+  </data>
+  <data name="sbtnKeyboard.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;sbtnKeyboard.Name" xml:space="preserve">
+    <value>sbtnKeyboard</value>
+  </data>
+  <data name="&gt;&gt;sbtnKeyboard.Type" xml:space="preserve">
+    <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;sbtnKeyboard.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;sbtnKeyboard.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 1118</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1441, 237</value>
+  </data>
+  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>30</value>
+  </data>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>flpnlSettings</value>
+  </data>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>2</value>
   </data>
   <data name="label3.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1789,10 +1867,10 @@
     <value>3</value>
   </data>
   <data name="pnlConfig.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 1068</value>
+    <value>3, 1361</value>
   </data>
   <data name="pnlConfig.Size" type="System.Drawing.Size, System.Drawing">
-    <value>643, 397</value>
+    <value>1441, 397</value>
   </data>
   <data name="pnlConfig.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
@@ -1807,7 +1885,7 @@
     <value>flpnlSettings</value>
   </data>
   <data name="&gt;&gt;pnlConfig.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>3</value>
   </data>
   <data name="flpnlSettings.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
@@ -1819,7 +1897,7 @@
     <value>3, 3</value>
   </data>
   <data name="flpnlSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1495, 562</value>
+    <value>1513, 562</value>
   </data>
   <data name="flpnlSettings.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -1846,7 +1924,7 @@
     <value>3, 3, 3, 3</value>
   </data>
   <data name="tabSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1501, 568</value>
+    <value>1519, 568</value>
   </data>
   <data name="tabSettings.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>

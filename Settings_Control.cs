@@ -5,7 +5,7 @@ using System.IO;
 using DocumentFormat.OpenXml.Presentation;
 using Control = System.Windows.Forms.Control;
 using static Typing_Test.AppSettings;
-using Color_Button;
+using CustomControls;
 
 namespace Typing_Test
 {

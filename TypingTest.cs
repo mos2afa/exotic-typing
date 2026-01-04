@@ -4,6 +4,7 @@ using System;
 using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
+using System.Net.Configuration;
 using System.Windows.Forms;
 
 namespace Typing_Test
@@ -295,6 +296,13 @@ namespace Typing_Test
         private void btnBackToProfile_Click(object sender, EventArgs e)
         {
             tabs.SelectTab(tabProfile);
+        }
+
+        private void sbtnKeyboard_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            settings.KeyboardVisible = sbtnKeyboard.SelectedItem == "On";
+
+            pnlKeyboard.Visible = settings.KeyboardVisible;
         }
     }
 }

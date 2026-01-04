@@ -3,7 +3,8 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Windows.Forms;
 using Typing_Test;
-namespace Color_Button
+
+namespace CustomControls
 {
     public class ColorButton : Button
     {
