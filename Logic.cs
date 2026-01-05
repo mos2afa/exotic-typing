@@ -8,16 +8,21 @@ namespace Typing_Test
     {
         // Pure functions.
 
-        public static double CalcWPM(int CorrectStrokes, double ElapsedMilliseconds)
+
+        /// <summary>
+        /// Pass correct strokes to calculate WPM (words per minute).
+        /// Pass all strokes to calculate raw WPM.
+        /// </summary>
+        public static double CalcWPM(int Strokes, double ElapsedMilliseconds)
         {
-            if (CorrectStrokes == 0 || ElapsedMilliseconds == 0)
+            if (Strokes == 0 || ElapsedMilliseconds == 0)
             {
                 return 0.00;
             }
 
             double TotalSeconds = ElapsedMilliseconds / 1000;
 
-            double Words = CorrectStrokes / 5.0;
+            double Words = Strokes / 5.0;
             double Minutes = TotalSeconds / 60.0;
 
             double WPM = Words / Minutes;

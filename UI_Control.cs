@@ -139,9 +139,12 @@ namespace Typing_Test
             tabs.TabPages.OfType<TabPage>().ToList().ForEach(p => p.BackColor = this.BackColor);
 
             flpnlSettings.BackColor = this.BackColor;
+            flpnlProfile.BackColor = this.BackColor;
             pnlColors.BackColor = this.BackColor;
             pnlLanguage.BackColor = this.BackColor;
             panel1.BackColor = this.BackColor;
+            panel2.BackColor = this.BackColor;
+            panel3.BackColor = this.BackColor;
             pnlConfig.BackColor = this.BackColor;
             pnlKeyboard.BackColor = this.BackColor;
             rtbWords.BackColor = this.BackColor;
@@ -208,11 +211,10 @@ namespace Typing_Test
             dgvResults.RowsDefaultCellStyle.BackColor = BackColor;
             dgvResults.AlternatingRowsDefaultCellStyle.BackColor = Color.FromArgb(1,3,70);
 
-            dgvResults.Font = new Font(this.Font.FontFamily, 18);
+            dgvResults.Font = new Font(this.Font.FontFamily, 16.5f);
 
             dgvResults.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
             dgvResults.RowTemplate.Height = 50;
-
 
             tabs.SelectTab(tabResultsTable);
             dgvResults.ClearSelection();
@@ -331,8 +333,8 @@ namespace Typing_Test
             toolTip.Show(
                 "+" + Diff_WPM.ToString("F2"),
                 pbBest,
-                0,
-                -40
+                +40,
+                0
             );
         }
 
@@ -373,6 +375,16 @@ namespace Typing_Test
                 rtbWordsCounter,
                 0,
                 -70
+            );
+        }
+
+        private void rtbRawWPM_MouseEnter(object sender, EventArgs e)
+        {
+            toolTip.Show(
+                Test.RawWPM.ToString("F2") + " raw WPM",
+                rtbRawWPM,
+                0,
+                -30
             );
         }
 

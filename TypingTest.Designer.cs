@@ -83,6 +83,8 @@ namespace Typing_Test
             this.tUpdateUI = new System.Windows.Forms.Timer(this.components);
             this.sfdExportResultsToExcel = new System.Windows.Forms.SaveFileDialog();
             this.tabResult = new System.Windows.Forms.TabPage();
+            this.rtbRawWPM = new System.Windows.Forms.RichTextBox();
+            this.rtbRawWord = new System.Windows.Forms.RichTextBox();
             this.pbBest = new System.Windows.Forms.PictureBox();
             this.rtbTestType = new System.Windows.Forms.RichTextBox();
             this.rtbTestTypeWord = new System.Windows.Forms.RichTextBox();
@@ -167,6 +169,8 @@ namespace Typing_Test
             this.rtbWords = new System.Windows.Forms.RichTextBox();
             this.tabs = new Typing_Test.TypingTest.BorderlessTabControl();
             this.tabProfile = new System.Windows.Forms.TabPage();
+            this.flpnlProfile = new System.Windows.Forms.FlowLayoutPanel();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.btnShowAllResults = new System.Windows.Forms.Button();
             this.pnlProfileTime = new System.Windows.Forms.GroupBox();
             this.label7 = new System.Windows.Forms.Label();
@@ -194,6 +198,7 @@ namespace Typing_Test
             this.lbProfileWords50WPM = new System.Windows.Forms.Label();
             this.lbProfileWords25WPM = new System.Windows.Forms.Label();
             this.lbProfileWords10WPM = new System.Windows.Forms.Label();
+            this.panel3 = new System.Windows.Forms.Panel();
             this.btnProfile = new System.Windows.Forms.PictureBox();
             this.btnRestart = new System.Windows.Forms.Button();
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
@@ -212,6 +217,8 @@ namespace Typing_Test
             this.pnlKeyboard.SuspendLayout();
             this.tabs.SuspendLayout();
             this.tabProfile.SuspendLayout();
+            this.flpnlProfile.SuspendLayout();
+            this.panel2.SuspendLayout();
             this.pnlProfileTime.SuspendLayout();
             this.pnlProfileWords.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).BeginInit();
@@ -413,6 +420,8 @@ namespace Typing_Test
             // tabResult
             // 
             this.tabResult.BackColor = System.Drawing.Color.Black;
+            this.tabResult.Controls.Add(this.rtbRawWPM);
+            this.tabResult.Controls.Add(this.rtbRawWord);
             this.tabResult.Controls.Add(this.pbBest);
             this.tabResult.Controls.Add(this.rtbTestType);
             this.tabResult.Controls.Add(this.rtbTestTypeWord);
@@ -428,6 +437,30 @@ namespace Typing_Test
             this.tabResult.Controls.Add(this.rtbFinalWPM);
             resources.ApplyResources(this.tabResult, "tabResult");
             this.tabResult.Name = "tabResult";
+            // 
+            // rtbRawWPM
+            // 
+            this.rtbRawWPM.BackColor = System.Drawing.Color.DodgerBlue;
+            this.rtbRawWPM.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.rtbRawWPM.Cursor = System.Windows.Forms.Cursors.Default;
+            resources.ApplyResources(this.rtbRawWPM, "rtbRawWPM");
+            this.rtbRawWPM.ForeColor = System.Drawing.Color.DeepPink;
+            this.rtbRawWPM.Name = "rtbRawWPM";
+            this.rtbRawWPM.ReadOnly = true;
+            this.rtbRawWPM.TabStop = false;
+            this.rtbRawWPM.MouseEnter += new System.EventHandler(this.rtbRawWPM_MouseEnter);
+            this.rtbRawWPM.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            // 
+            // rtbRawWord
+            // 
+            this.rtbRawWord.BackColor = System.Drawing.Color.DodgerBlue;
+            this.rtbRawWord.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.rtbRawWord.Cursor = System.Windows.Forms.Cursors.Default;
+            resources.ApplyResources(this.rtbRawWord, "rtbRawWord");
+            this.rtbRawWord.ForeColor = System.Drawing.Color.DeepPink;
+            this.rtbRawWord.Name = "rtbRawWord";
+            this.rtbRawWord.ReadOnly = true;
+            this.rtbRawWord.TabStop = false;
             // 
             // pbBest
             // 
@@ -1160,11 +1193,26 @@ namespace Typing_Test
             // tabProfile
             // 
             this.tabProfile.BackColor = System.Drawing.Color.Black;
-            this.tabProfile.Controls.Add(this.btnShowAllResults);
-            this.tabProfile.Controls.Add(this.pnlProfileTime);
-            this.tabProfile.Controls.Add(this.pnlProfileWords);
+            this.tabProfile.Controls.Add(this.flpnlProfile);
             resources.ApplyResources(this.tabProfile, "tabProfile");
             this.tabProfile.Name = "tabProfile";
+            // 
+            // flpnlProfile
+            // 
+            resources.ApplyResources(this.flpnlProfile, "flpnlProfile");
+            this.flpnlProfile.BackColor = System.Drawing.Color.Black;
+            this.flpnlProfile.Controls.Add(this.panel2);
+            this.flpnlProfile.Controls.Add(this.panel3);
+            this.flpnlProfile.Name = "flpnlProfile";
+            // 
+            // panel2
+            // 
+            this.panel2.BackColor = System.Drawing.Color.Black;
+            this.panel2.Controls.Add(this.btnShowAllResults);
+            this.panel2.Controls.Add(this.pnlProfileTime);
+            this.panel2.Controls.Add(this.pnlProfileWords);
+            resources.ApplyResources(this.panel2, "panel2");
+            this.panel2.Name = "panel2";
             // 
             // btnShowAllResults
             // 
@@ -1333,6 +1381,12 @@ namespace Typing_Test
             resources.ApplyResources(this.lbProfileWords10WPM, "lbProfileWords10WPM");
             this.lbProfileWords10WPM.Name = "lbProfileWords10WPM";
             // 
+            // panel3
+            // 
+            this.panel3.BackColor = System.Drawing.Color.Black;
+            resources.ApplyResources(this.panel3, "panel3");
+            this.panel3.Name = "panel3";
+            // 
             // btnProfile
             // 
             resources.ApplyResources(this.btnProfile, "btnProfile");
@@ -1427,7 +1481,9 @@ namespace Typing_Test
             this.pnlKeyboard.PerformLayout();
             this.tabs.ResumeLayout(false);
             this.tabProfile.ResumeLayout(false);
-            this.tabProfile.PerformLayout();
+            this.flpnlProfile.ResumeLayout(false);
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
             this.pnlProfileTime.ResumeLayout(false);
             this.pnlProfileWords.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).EndInit();
@@ -1576,6 +1632,11 @@ namespace Typing_Test
         private Panel panel1;
         private SegmentedButton sbtnKeyboard;
         private Label label12;
+        private FlowLayoutPanel flpnlProfile;
+        private Panel panel2;
+        private Panel panel3;
+        public RichTextBox rtbRawWPM;
+        public RichTextBox rtbRawWord;
     }
 }
 

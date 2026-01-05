@@ -14,6 +14,8 @@ namespace Typing_Test
 
         public static enMode Mode { get; set; }
         public static double WPM { get; set; }
+
+        public static double RawWPM { get; set; }
         public static double Accuracy { get; set; } 
         public static double DurationSeconds { get; set; } 
         public static int CorrectWords { get; set; } 
@@ -30,6 +32,7 @@ namespace Typing_Test
 
             Mode = enMode.Time15;
             WPM = 0.0;
+            RawWPM = 0.0;
             Accuracy = 0.0;
             DurationSeconds = 0.0;
             CorrectWords = 0;
@@ -63,6 +66,7 @@ namespace Typing_Test
                 Language TEXT,
                 Mode TEXT,
                 WPM REAL,
+                RawWPM REAL,
                 Accuracy REAL,
                 DurationSeconds REAL,
                 CorrectWords INTEGER,
@@ -84,13 +88,14 @@ namespace Typing_Test
                 var insertCmd = conn.CreateCommand();
                 insertCmd.CommandText = @"
             INSERT INTO TypingTests
-            (Language,Mode, WPM, Accuracy, DurationSeconds, CorrectWords, WrongWords, CorrectStrokes, WrongStrokes, TestDate)
+            (Language,Mode,WPM,RawWPM, Accuracy, DurationSeconds, CorrectWords, WrongWords, CorrectStrokes, WrongStrokes, TestDate)
             VALUES
-            (@Language,@Mode, @WPM, @Accuracy, @DurationSeconds, @CorrectWords, @WrongWords, @CorrectStrokes, @WrongStrokes, @TestDate);";
+            (@Language,@Mode, @WPM,@RawWPM, @Accuracy, @DurationSeconds, @CorrectWords, @WrongWords, @CorrectStrokes, @WrongStrokes, @TestDate);";
 
                 insertCmd.Parameters.AddWithValue("@Language", Language);
                 insertCmd.Parameters.AddWithValue("@Mode",Mode.ToString());
                 insertCmd.Parameters.AddWithValue("@WPM", WPM);
+                insertCmd.Parameters.AddWithValue("@RawWPM", RawWPM);
                 insertCmd.Parameters.AddWithValue("@Accuracy", Accuracy);
                 insertCmd.Parameters.AddWithValue("@DurationSeconds", DurationSeconds);
                 insertCmd.Parameters.AddWithValue("@CorrectWords", CorrectWords);
@@ -100,6 +105,8 @@ namespace Typing_Test
                 insertCmd.Parameters.AddWithValue("@TestDate", TestDate);
 
                 insertCmd.ExecuteNonQuery();
+
+                conn.Close();
 
                 // Keep only the newest 1000 entries
             //    var deleteCmd = conn.CreateCommand();
@@ -152,6 +159,7 @@ namespace Typing_Test
                     Accuracy = (double)reader[1];
                 }
 
+                reader.Close();
                 conn.Close();
 
                 return (WPM, Accuracy);
@@ -181,8 +189,8 @@ namespace Typing_Test
             using (var conn = new SQLiteConnection(Global.ConnectionString))
             {
                 conn.Open();
-                string Query = @"SELECT WPM,Accuracy || '%' AS Accuracy,Mode,Language,
-                            DurationSeconds AS Seconds,CorrectWords || '/' || WrongWords AS Words,
+                string Query = @"SELECT WPM,RawWPM as Raw,Accuracy || '%' AS Accuracy,Mode,Language,
+                            DurationSeconds || 's' AS Seconds,CorrectWords || '/' || WrongWords AS Words,
                             CorrectStrokes || '/'  || WrongStrokes as Strokes,
                             TestDate AS Date FROM TypingTests ORDER BY TestDate DESC";
                 using (var cmd = new SQLiteCommand(Query, conn))

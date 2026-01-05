@@ -39,6 +39,15 @@ namespace Typing_Test
             return ColorTranslator.ToHtml(objectColor);
         }
 
+        public static Color InvertColor(Color originalColor)
+        {
+            int invertedR = 255 - originalColor.R;
+            int invertedG = 255 - originalColor.G;
+            int invertedB = 255 - originalColor.B;
+
+            return Color.FromArgb(originalColor.A, invertedR, invertedG, invertedB);
+        }
+
         public static AppSettings DefaultValues()
         {
             return new AppSettings 

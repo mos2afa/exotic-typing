@@ -201,7 +201,7 @@ namespace Typing_Test
         }
 
 
-        private double CalcWPMForCurrentTest()
+        private double CalcWPMForCurrentTest(bool raw = false)
         {
             double ElapsedMilliseconds = 0.00;
 
@@ -210,8 +210,10 @@ namespace Typing_Test
             else
                 ElapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 
-            
-            return Logic.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
+            if(!raw)
+                return Logic.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
+            else
+                return Logic.CalcWPM(Test.CorrectStrokes + Test.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
         }
 
         private double CalcAccuracyForCurrentTest()
@@ -234,6 +236,7 @@ namespace Typing_Test
             Test.WPM = Math.Round(CalcWPMForCurrentTest(),2);
             Test.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
             Test.DurationSeconds = Math.Round(Test.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
+            Test.RawWPM = Math.Round(CalcWPMForCurrentTest(true), 2);
 
             rtbTestType.Text = $"{Test.Mode}\n{Test.Language}";
             rtbAccuracy.Text = Test.Accuracy.ToString("F0") + "%";
@@ -241,6 +244,7 @@ namespace Typing_Test
             rtbDuration.Text = Test.DurationSeconds.ToString("F0") +"s";
             rtbWordsCounter.Text = $"{Test .CorrectWords}/{Test.WrongWords}";
             rtbCharacters.Text = $"{Test.CorrectStrokes}/{Test.WrongStrokes}";
+            rtbRawWPM.Text = Convert.ToInt16(Test.RawWPM).ToString();
 
             Diff_WPM = Test.WPM - Test.GetMaxWPM(Test.Language,Test.Mode);
 
