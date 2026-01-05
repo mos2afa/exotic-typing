@@ -564,9 +564,6 @@
   <data name="&gt;&gt;tbLiveWPM.ZOrder" xml:space="preserve">
     <value>17</value>
   </data>
-  <metadata name="cdChangeColor.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>144, 8</value>
-  </metadata>
   <data name="rtbCapsLock.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top</value>
   </data>
@@ -700,7 +697,7 @@
     <value>28, 7</value>
   </metadata>
   <metadata name="sfdExportResultsToExcel.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>291, 8</value>
+    <value>147, 8</value>
   </metadata>
   <data name="pbBest.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
@@ -5119,12 +5116,6 @@
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Typing</value>
-  </data>
-  <data name="&gt;&gt;cdChangeColor.Name" xml:space="preserve">
-    <value>cdChangeColor</value>
-  </data>
-  <data name="&gt;&gt;cdChangeColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ColorDialog, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;tUpdateUI.Name" xml:space="preserve">
     <value>tUpdateUI</value>

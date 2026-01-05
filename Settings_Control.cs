@@ -156,35 +156,22 @@ namespace Typing_Test
             Clipboard.SetText(jsonString);
         }
 
-        private Color UpdateColor(Color initialColor)
-        {
-            cdChangeColor.Color = initialColor;
-            if (cdChangeColor.ShowDialog() == DialogResult.OK)
-            {
-                return cdChangeColor.Color;
-            }
-            return initialColor;
-        }
-
         private void lbChangeFormBackColor_Click(object sender, EventArgs e)
         {
-            this.BackColor = UpdateColor(this.BackColor);
-            settings.FormBackColor = color(this.BackColor);
-            clrbtnBack.SelectedColor = this.BackColor;
+            settings.FormBackColor = color(clrbtnBack.SelectedColor);
+            this.BackColor = clrbtnBack.SelectedColor ;
         }
 
         private void lbChangertbWordsForeColor_Click(object sender, EventArgs e)
         {
-            rtbWords.ForeColor = UpdateColor(rtbWords.ForeColor);
+            rtbWords.ForeColor = clrbtnFont.SelectedColor;
             settings.FontColor = color(rtbWords.ForeColor);
-            clrbtnFont.SelectedColor = rtbWords.ForeColor;
 
             SetFirstWordColor();
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
         {
-            clrbtnCurrentWord.SelectedColor = UpdateColor(color(settings.CurrentWordColor));
             settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
 
             SetFirstWordColor();
@@ -192,28 +179,24 @@ namespace Typing_Test
 
         private void lbChangeCorrectWordColor_Click(object sender, EventArgs e)
         {
-            clrbtnCorrectWord.SelectedColor = UpdateColor(color(settings.CorrectWordColor));
             settings.CorrectWordColor = color(clrbtnCorrectWord.SelectedColor);
         }
 
         private void lbChangeWrongWordColor_Click(object sender, EventArgs e)
         {
-            clrbtnWrongWord.SelectedColor = UpdateColor(color(settings.WrongWordColor));
             settings.WrongWordColor = color(clrbtnWrongWord.SelectedColor);
         }
 
         private void lbChangetbTypeForeColor_Click(object sender, EventArgs e)
         {
-            tbType.ForeColor = UpdateColor(tbType.ForeColor);
+            tbType.ForeColor = clrbtnTypeBarFont.SelectedColor;
             settings.TypeBarColor = color(tbType.ForeColor);
-            clrbtnTypeBarFont.SelectedColor = tbType.ForeColor;
         }
 
         private void lbChangeCountersColor_Click(object sender, EventArgs e)
         {
-            tbLiveWPM.ForeColor = UpdateColor(tbLiveWPM.ForeColor);
+            tbLiveWPM.ForeColor = clrbtnCounters.SelectedColor;
             settings.CountersColor = color(tbLiveWPM.ForeColor);
-            clrbtnCounters.SelectedColor = tbLiveWPM.ForeColor;
         }
         private void UpdateSelectionColorButtons()
         {
@@ -227,13 +210,11 @@ namespace Typing_Test
 
         private void clrbtnKeyhighlight_Click(object sender, EventArgs e)
         {
-            clrbtnKeyhighlight.SelectedColor = UpdateColor(color(settings.KeyHighlightColor));
             settings.KeyHighlightColor = color(clrbtnKeyhighlight.SelectedColor);
         }
 
         private void lbChangeSelectColor_Click(object sender, EventArgs e)
         {
-            clrbtnSelect.SelectedColor = UpdateColor(clrbtnSelect.SelectedColor);
             settings.SelectColor = color(clrbtnSelect.SelectedColor);
 
             UpdateSelectionColorButtons();

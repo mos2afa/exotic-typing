@@ -75,7 +75,6 @@ namespace Typing_Test
             this.btnTime = new System.Windows.Forms.Button();
             this.btnWords = new System.Windows.Forms.Button();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
-            this.cdChangeColor = new System.Windows.Forms.ColorDialog();
             this.rtbCapsLock = new System.Windows.Forms.RichTextBox();
             this.tbWordsCounter = new System.Windows.Forms.TextBox();
             this.btnExportResultsToExcel = new System.Windows.Forms.Button();
@@ -373,10 +372,6 @@ namespace Typing_Test
             this.tbLiveWPM.BackColorChanged += new System.EventHandler(this.tbLiveWPM_BackColorChanged);
             this.tbLiveWPM.ForeColorChanged += new System.EventHandler(this.tbLiveWPM_ForeColorChanged);
             this.tbLiveWPM.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
-            // 
-            // cdChangeColor
-            // 
-            this.cdChangeColor.FullOpen = true;
             // 
             // rtbCapsLock
             // 
@@ -1575,7 +1570,6 @@ namespace Typing_Test
         public System.Windows.Forms.Button btnTime;
         public System.Windows.Forms.Button btnWords;
         public System.Windows.Forms.TextBox tbLiveWPM;
-        private System.Windows.Forms.ColorDialog cdChangeColor;
         private System.Windows.Forms.PictureBox btnSettings;
         private System.Windows.Forms.PictureBox btnFullScreen;
         private System.Windows.Forms.RichTextBox rtbCapsLock;

@@ -65,6 +65,26 @@ namespace CustomControls
             UpdatePadding();
         }
 
+        protected override void OnClick(EventArgs e)
+        {
+            SelectedColor = UpdateColor(SelectedColor);
+
+            base.OnClick(e);
+        }
+
+        private Color UpdateColor(Color initialColor)
+        {
+            ColorDialog cdChangeColor = new ColorDialog();
+            cdChangeColor.Color = initialColor;
+
+            if (cdChangeColor.ShowDialog() == DialogResult.OK)
+            {
+                return cdChangeColor.Color;
+            }
+
+            return initialColor;
+        }
+
         protected override void OnPaint(PaintEventArgs pevent)
         {
             base.OnPaint(pevent);
