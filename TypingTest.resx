@@ -126,13 +126,13 @@
     <value>Microsoft Sans Serif, 28.2pt</value>
   </data>
   <data name="tbType.Location" type="System.Drawing.Point, System.Drawing">
-    <value>428, 666</value>
+    <value>447, 666</value>
   </data>
   <data name="tbType.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
   </data>
   <data name="tbType.Size" type="System.Drawing.Size, System.Drawing">
-    <value>553, 61</value>
+    <value>576, 61</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="tbType.TabIndex" type="System.Int32, mscorlib">
@@ -1752,6 +1752,63 @@
   <data name="&gt;&gt;pnlColors.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
+  <data name="sbtnQuickRestart.Location" type="System.Drawing.Point, System.Drawing">
+    <value>406, 236</value>
+  </data>
+  <data name="sbtnQuickRestart.Size" type="System.Drawing.Size, System.Drawing">
+    <value>407, 54</value>
+  </data>
+  <data name="sbtnQuickRestart.TabIndex" type="System.Int32, mscorlib">
+    <value>33</value>
+  </data>
+  <data name="&gt;&gt;sbtnQuickRestart.Name" xml:space="preserve">
+    <value>sbtnQuickRestart</value>
+  </data>
+  <data name="&gt;&gt;sbtnQuickRestart.Type" xml:space="preserve">
+    <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;sbtnQuickRestart.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;sbtnQuickRestart.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label14.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label14.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 28.2pt</value>
+  </data>
+  <data name="label14.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label14.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 236</value>
+  </data>
+  <data name="label14.Size" type="System.Drawing.Size, System.Drawing">
+    <value>290, 54</value>
+  </data>
+  <data name="label14.TabIndex" type="System.Int32, mscorlib">
+    <value>32</value>
+  </data>
+  <data name="label14.Text" xml:space="preserve">
+    <value>Quick restart</value>
+  </data>
+  <data name="label14.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;label14.Name" xml:space="preserve">
+    <value>label14</value>
+  </data>
+  <data name="&gt;&gt;label14.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label14.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;label14.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
   <data name="sbtnLiveWPM.Location" type="System.Drawing.Point, System.Drawing">
     <value>406, 129</value>
   </data>
@@ -1771,7 +1828,7 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;sbtnLiveWPM.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="label13.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1807,7 +1864,7 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;label13.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="label12.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1843,7 +1900,7 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;label12.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="sbtnKeyboard.Location" type="System.Drawing.Point, System.Drawing">
     <value>406, 26</value>
@@ -1864,7 +1921,7 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;sbtnKeyboard.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>5</value>
   </data>
   <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 1118</value>
@@ -4591,7 +4648,7 @@
     <value>NoControl</value>
   </data>
   <data name="btnRestart.Location" type="System.Drawing.Point, System.Drawing">
-    <value>987, 666</value>
+    <value>1029, 666</value>
   </data>
   <data name="btnRestart.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>

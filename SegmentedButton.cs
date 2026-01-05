@@ -125,6 +125,7 @@ namespace CustomControls
                     FlatStyle = FlatStyle.Flat,
                     BackColor = NotSelectedColor,
                     ForeColor = Color.White,
+                    Cursor = Cursors.Hand,
                     Font = new Font("Segoe UI", 10, FontStyle.Bold),
                     Size = new Size(buttonWidth, Height),
                     Location = new Point(i * (buttonWidth + SegmentSpacing), 0),

@@ -82,6 +82,11 @@ namespace Typing_Test
             tbLiveWPM.Visible = settings.LiveWPM;
             sbtnLiveWPM.SelectedItem = settings.LiveWPM? "On" : "Off";
 
+            sbtnQuickRestart.SelectedItem = settings.QuickRestart.ToString();
+
+            if (settings.QuickRestart != QuickRestart.Off)
+                btnRestart.Hide();
+
             LoadWindowStateSettings(settings);
 
             LoadFormBorderStyleSettings(settings);

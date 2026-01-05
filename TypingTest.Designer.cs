@@ -118,6 +118,8 @@ namespace Typing_Test
             this.clrbtnFont = new CustomControls.ColorButton();
             this.clrbtnSelect = new CustomControls.ColorButton();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.sbtnQuickRestart = new CustomControls.SegmentedButton();
+            this.label14 = new System.Windows.Forms.Label();
             this.sbtnLiveWPM = new CustomControls.SegmentedButton();
             this.label13 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
@@ -685,6 +687,7 @@ namespace Typing_Test
             // cbLanguage
             // 
             this.cbLanguage.BackColor = System.Drawing.Color.Black;
+            this.cbLanguage.Cursor = System.Windows.Forms.Cursors.Hand;
             this.cbLanguage.DisplayMember = "0";
             this.cbLanguage.DropDownHeight = 250;
             this.cbLanguage.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
@@ -693,6 +696,7 @@ namespace Typing_Test
             this.cbLanguage.ForeColor = System.Drawing.Color.DodgerBlue;
             this.cbLanguage.FormattingEnabled = true;
             this.cbLanguage.Name = "cbLanguage";
+            this.cbLanguage.Sorted = true;
             this.cbLanguage.TabStop = false;
             this.cbLanguage.SelectedIndexChanged += new System.EventHandler(this.cbLanguage_SelectedIndexChanged);
             // 
@@ -801,12 +805,30 @@ namespace Typing_Test
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.Black;
+            this.panel1.Controls.Add(this.sbtnQuickRestart);
+            this.panel1.Controls.Add(this.label14);
             this.panel1.Controls.Add(this.sbtnLiveWPM);
             this.panel1.Controls.Add(this.label13);
             this.panel1.Controls.Add(this.label12);
             this.panel1.Controls.Add(this.sbtnKeyboard);
             resources.ApplyResources(this.panel1, "panel1");
             this.panel1.Name = "panel1";
+            // 
+            // sbtnQuickRestart
+            // 
+            this.sbtnQuickRestart.Items = new string[] {
+        "Off",
+        "Tab",
+        "Enter"};
+            resources.ApplyResources(this.sbtnQuickRestart, "sbtnQuickRestart");
+            this.sbtnQuickRestart.Name = "sbtnQuickRestart";
+            this.sbtnQuickRestart.SelectedItem = "Off";
+            this.sbtnQuickRestart.SelectedIndexChanged += new System.EventHandler(this.sbtnQuickRestart_SelectedIndexChanged);
+            // 
+            // label14
+            // 
+            resources.ApplyResources(this.label14, "label14");
+            this.label14.Name = "label14";
             // 
             // sbtnLiveWPM
             // 
@@ -1684,6 +1706,8 @@ namespace Typing_Test
         public ColorButton clrbtnKeyhighlight;
         private SegmentedButton sbtnLiveWPM;
         private Label label13;
+        private Label label14;
+        private SegmentedButton sbtnQuickRestart;
     }
 }
 

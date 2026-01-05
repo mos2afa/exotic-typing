@@ -7,6 +7,8 @@ using System.Windows.Forms;
 
 namespace Typing_Test
 {
+    public enum QuickRestart { Off,Tab,Enter}
+
     public class AppSettings
     {
         // these are HTML colors
@@ -28,6 +30,8 @@ namespace Typing_Test
 
         public bool KeyboardVisible { get; set; }
         public bool LiveWPM { get; set; }
+
+        public QuickRestart QuickRestart { get; set; }
 
 
         public static Color color(string HtmlColor)
@@ -69,7 +73,9 @@ namespace Typing_Test
                 FormBorderStyle = FormBorderStyle.Fixed3D,
 
                 KeyboardVisible = true,
-                LiveWPM = true
+                LiveWPM = true,
+
+                QuickRestart = QuickRestart.Off
             };
         }
 

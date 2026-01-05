@@ -6,6 +6,7 @@ using DocumentFormat.OpenXml.Presentation;
 using Control = System.Windows.Forms.Control;
 using static Typing_Test.AppSettings;
 using CustomControls;
+using System.Net.Configuration;
 
 namespace Typing_Test
 {
@@ -238,9 +239,28 @@ namespace Typing_Test
             UpdateSelectionColorButtons();
         }
 
+        // Override to process key commands for quick restart functionality
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+            const int WM_KEYDOWN = 0x100;
+
+            bool isRepeat = ((msg.LParam.ToInt32() >> 30) & 1) == 1;
+
+            bool isValidKey =
+                (settings.QuickRestart == QuickRestart.Tab && keyData == Keys.Tab) ||
+                (settings.QuickRestart == QuickRestart.Enter && keyData == Keys.Enter);
+
+            if (msg.Msg == WM_KEYDOWN && isValidKey && !isRepeat)
+            {
+                PerformBtnRestartClick();
+                return true;
+            }
+
+            return base.ProcessCmdKey(ref msg, keyData);
+        }
+
         private void PerformKeyDown(KeyEventArgs e)
         {
-
             if (e.Control && e.KeyCode == Keys.W)
             {
                 e.SuppressKeyPress = true;

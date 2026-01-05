@@ -212,10 +212,14 @@ namespace Typing_Test
         {
             if(tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
             {
-                btnRestart.Show();
                 tbType.Show();
                 
                 ShowModsButtons();
+
+                if (settings.QuickRestart == QuickRestart.Off)
+                    btnRestart.Show();
+                else
+                    btnRestart.Hide();
             }
             else
             {
@@ -334,6 +338,11 @@ namespace Typing_Test
                 settings.LiveWPM = false;
                 tbLiveWPM.Hide();
             }
+        }
+
+        private void sbtnQuickRestart_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            settings.QuickRestart = (QuickRestart)Enum.Parse(typeof(QuickRestart),sbtnQuickRestart.SelectedItem);
         }
     }
 }
