@@ -41,13 +41,6 @@ namespace CustomControls
             }
         }
 
-        public static TypingTest form;
-
-        public static void Bind(TypingTest typingTestForm )
-        {
-            form = typingTestForm;
-        }
-
         public ColorButton()
         {
             Font = new Font(Font.FontFamily, 18);

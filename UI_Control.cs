@@ -74,16 +74,13 @@ namespace Typing_Test
         {
             LoadColorsSettings(settings);
 
-            CurrentBtn.BackColor = color(settings.SelectColor);
-
-            if(Test.IsTimeMode())
-                btnTime.BackColor = color(settings.SelectColor);
-            else
-                btnWords.BackColor = color(settings.SelectColor);
-
+            UpdateSelectionColorButtons();
 
             pnlKeyboard.Visible = settings.KeyboardVisible;
             sbtnKeyboard.SelectedItem =settings.KeyboardVisible?"On":"Off" ;
+
+            tbLiveWPM.Visible = settings.LiveWPM;
+            sbtnLiveWPM.SelectedItem = settings.LiveWPM? "On" : "Off";
 
             LoadWindowStateSettings(settings);
 
@@ -254,7 +251,7 @@ namespace Typing_Test
 
         public void HighLightCharacter(Label lbl)
         {
-            lbl.BackColor = color(settings.CurrentWordColor);
+            lbl.BackColor = color(settings.KeyHighlightColor);
 
             Timer t = new Timer();
             t.Interval = 100;

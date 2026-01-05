@@ -19,6 +19,7 @@ namespace Typing_Test
         public string SelectColor      {get;set; }
         public string TypeBarColor     {get;set; }
         public string CountersColor    {get;set; }
+        public string KeyHighlightColor    {get;set; }
 
         public FormWindowState WindowState      {get;set; } // Normal, Maximized, Minimized
         public FormBorderStyle FormBorderStyle  {get;set; }
@@ -26,7 +27,7 @@ namespace Typing_Test
         public string SelectedLanguage {get;set; }
 
         public bool KeyboardVisible { get; set; }
-        public bool TypeBarVisible { get; set; }
+        public bool LiveWPM { get; set; }
 
 
         public static Color color(string HtmlColor)
@@ -60,6 +61,7 @@ namespace Typing_Test
                 SelectColor = color(Color.DodgerBlue),
                 TypeBarColor = color(Color.White),
                 CountersColor = color(Color.DodgerBlue),
+                KeyHighlightColor = color(Color.DodgerBlue),
 
                 SelectedLanguage = "English",
 
@@ -67,6 +69,7 @@ namespace Typing_Test
                 FormBorderStyle = FormBorderStyle.Fixed3D,
 
                 KeyboardVisible = true,
+                LiveWPM = true
             };
         }
 

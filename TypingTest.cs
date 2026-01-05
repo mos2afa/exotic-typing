@@ -322,5 +322,18 @@ namespace Typing_Test
 
             CanType();
         }
+        private void sbtnLiveWPM_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (sbtnLiveWPM.SelectedItem == "On")
+            {
+                settings.LiveWPM = true;
+                tbLiveWPM.Show();
+            }
+            else
+            {
+                settings.LiveWPM = false;
+                tbLiveWPM.Hide();
+            }
+        }
     }
 }

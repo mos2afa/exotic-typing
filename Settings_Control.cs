@@ -54,8 +54,6 @@ namespace Typing_Test
 
             CheckCapsLock();
 
-            ColorButton.Bind(this);
-
             UpdateColorButtons();
         }
 
@@ -69,6 +67,7 @@ namespace Typing_Test
             clrbtnWrongWord.SelectedColor = color(settings.WrongWordColor);
             clrbtnCounters.SelectedColor = color(settings.CountersColor);
             clrbtnSelect.SelectedColor = color(settings.SelectColor);
+            clrbtnKeyhighlight.SelectedColor = color(settings.KeyHighlightColor);
         }
 
         private void PerformBtnTimeClick()
@@ -171,8 +170,6 @@ namespace Typing_Test
             this.BackColor = UpdateColor(this.BackColor);
             settings.FormBackColor = color(this.BackColor);
             clrbtnBack.SelectedColor = this.BackColor;
-
-            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangertbWordsForeColor_Click(object sender, EventArgs e)
@@ -182,16 +179,12 @@ namespace Typing_Test
             clrbtnFont.SelectedColor = rtbWords.ForeColor;
 
             SetFirstWordColor();
-
-            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
         {
             clrbtnCurrentWord.SelectedColor = UpdateColor(color(settings.CurrentWordColor));
             settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
-
-            AppSettings.SaveToFile(settings);
 
             SetFirstWordColor();
         }
@@ -200,16 +193,12 @@ namespace Typing_Test
         {
             clrbtnCorrectWord.SelectedColor = UpdateColor(color(settings.CorrectWordColor));
             settings.CorrectWordColor = color(clrbtnCorrectWord.SelectedColor);
-
-            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangeWrongWordColor_Click(object sender, EventArgs e)
         {
             clrbtnWrongWord.SelectedColor = UpdateColor(color(settings.WrongWordColor));
             settings.WrongWordColor = color(clrbtnWrongWord.SelectedColor);
-
-            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangetbTypeForeColor_Click(object sender, EventArgs e)
@@ -217,8 +206,6 @@ namespace Typing_Test
             tbType.ForeColor = UpdateColor(tbType.ForeColor);
             settings.TypeBarColor = color(tbType.ForeColor);
             clrbtnTypeBarFont.SelectedColor = tbType.ForeColor;
-
-            AppSettings.SaveToFile(settings);
         }
 
         private void lbChangeCountersColor_Click(object sender, EventArgs e)
@@ -226,8 +213,6 @@ namespace Typing_Test
             tbLiveWPM.ForeColor = UpdateColor(tbLiveWPM.ForeColor);
             settings.CountersColor = color(tbLiveWPM.ForeColor);
             clrbtnCounters.SelectedColor = tbLiveWPM.ForeColor;
-
-            AppSettings.SaveToFile(settings);
         }
         private void UpdateSelectionColorButtons()
         {
@@ -239,14 +224,18 @@ namespace Typing_Test
             CurrentBtn.BackColor = color(settings.SelectColor);
         }
 
+        private void clrbtnKeyhighlight_Click(object sender, EventArgs e)
+        {
+            clrbtnKeyhighlight.SelectedColor = UpdateColor(color(settings.KeyHighlightColor));
+            settings.KeyHighlightColor = color(clrbtnKeyhighlight.SelectedColor);
+        }
+
         private void lbChangeSelectColor_Click(object sender, EventArgs e)
         {
             clrbtnSelect.SelectedColor = UpdateColor(clrbtnSelect.SelectedColor);
             settings.SelectColor = color(clrbtnSelect.SelectedColor);
 
             UpdateSelectionColorButtons();
-
-            AppSettings.SaveToFile(settings);
         }
 
         private void PerformKeyDown(KeyEventArgs e)

@@ -83,6 +83,7 @@ namespace Typing_Test
             this.tUpdateUI = new System.Windows.Forms.Timer(this.components);
             this.sfdExportResultsToExcel = new System.Windows.Forms.SaveFileDialog();
             this.tabResult = new System.Windows.Forms.TabPage();
+            this.pbBest = new System.Windows.Forms.PictureBox();
             this.rtbRawWPM = new System.Windows.Forms.RichTextBox();
             this.rtbRawWord = new System.Windows.Forms.RichTextBox();
             this.rtbTestType = new System.Windows.Forms.RichTextBox();
@@ -97,7 +98,6 @@ namespace Typing_Test
             this.rtbAccuracy = new System.Windows.Forms.RichTextBox();
             this.rtbWPMWord = new System.Windows.Forms.RichTextBox();
             this.rtbFinalWPM = new System.Windows.Forms.RichTextBox();
-            this.pbBest = new System.Windows.Forms.PictureBox();
             this.tabResultsTable = new System.Windows.Forms.TabPage();
             this.btnBackToProfile = new System.Windows.Forms.Button();
             this.dgvResults = new System.Windows.Forms.DataGridView();
@@ -107,6 +107,7 @@ namespace Typing_Test
             this.label2 = new System.Windows.Forms.Label();
             this.cbLanguage = new System.Windows.Forms.ComboBox();
             this.pnlColors = new System.Windows.Forms.Panel();
+            this.clrbtnKeyhighlight = new CustomControls.ColorButton();
             this.label1 = new System.Windows.Forms.Label();
             this.clrbtnBack = new CustomControls.ColorButton();
             this.clrbtnCounters = new CustomControls.ColorButton();
@@ -117,6 +118,8 @@ namespace Typing_Test
             this.clrbtnFont = new CustomControls.ColorButton();
             this.clrbtnSelect = new CustomControls.ColorButton();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.sbtnLiveWPM = new CustomControls.SegmentedButton();
+            this.label13 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
             this.sbtnKeyboard = new CustomControls.SegmentedButton();
             this.pnlConfig = new System.Windows.Forms.Panel();
@@ -440,6 +443,17 @@ namespace Typing_Test
             resources.ApplyResources(this.tabResult, "tabResult");
             this.tabResult.Name = "tabResult";
             // 
+            // pbBest
+            // 
+            this.pbBest.BackColor = System.Drawing.Color.Black;
+            this.pbBest.Cursor = System.Windows.Forms.Cursors.Default;
+            this.pbBest.Image = global::Typing_Test.Properties.Resources.blackStar;
+            resources.ApplyResources(this.pbBest, "pbBest");
+            this.pbBest.Name = "pbBest";
+            this.pbBest.TabStop = false;
+            this.pbBest.MouseEnter += new System.EventHandler(this.pbBest_MouseEnter);
+            this.pbBest.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            // 
             // rtbRawWPM
             // 
             this.rtbRawWPM.BackColor = System.Drawing.Color.DodgerBlue;
@@ -606,17 +620,6 @@ namespace Typing_Test
             this.rtbFinalWPM.MouseEnter += new System.EventHandler(this.rtbFinalWPM_MouseEnter);
             this.rtbFinalWPM.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
-            // pbBest
-            // 
-            this.pbBest.BackColor = System.Drawing.Color.Black;
-            this.pbBest.Cursor = System.Windows.Forms.Cursors.Default;
-            this.pbBest.Image = global::Typing_Test.Properties.Resources.blackStar;
-            resources.ApplyResources(this.pbBest, "pbBest");
-            this.pbBest.Name = "pbBest";
-            this.pbBest.TabStop = false;
-            this.pbBest.MouseEnter += new System.EventHandler(this.pbBest_MouseEnter);
-            this.pbBest.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
-            // 
             // tabResultsTable
             // 
             this.tabResultsTable.BackColor = System.Drawing.Color.Black;
@@ -696,6 +699,7 @@ namespace Typing_Test
             // pnlColors
             // 
             this.pnlColors.BackColor = System.Drawing.Color.Black;
+            this.pnlColors.Controls.Add(this.clrbtnKeyhighlight);
             this.pnlColors.Controls.Add(this.label1);
             this.pnlColors.Controls.Add(this.clrbtnBack);
             this.pnlColors.Controls.Add(this.clrbtnCounters);
@@ -707,6 +711,15 @@ namespace Typing_Test
             this.pnlColors.Controls.Add(this.clrbtnSelect);
             resources.ApplyResources(this.pnlColors, "pnlColors");
             this.pnlColors.Name = "pnlColors";
+            // 
+            // clrbtnKeyhighlight
+            // 
+            this.clrbtnKeyhighlight.Cursor = System.Windows.Forms.Cursors.Hand;
+            resources.ApplyResources(this.clrbtnKeyhighlight, "clrbtnKeyhighlight");
+            this.clrbtnKeyhighlight.ForeColor = System.Drawing.Color.White;
+            this.clrbtnKeyhighlight.Name = "clrbtnKeyhighlight";
+            this.clrbtnKeyhighlight.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnKeyhighlight.Click += new System.EventHandler(this.clrbtnKeyhighlight_Click);
             // 
             // label1
             // 
@@ -788,10 +801,27 @@ namespace Typing_Test
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.Black;
+            this.panel1.Controls.Add(this.sbtnLiveWPM);
+            this.panel1.Controls.Add(this.label13);
             this.panel1.Controls.Add(this.label12);
             this.panel1.Controls.Add(this.sbtnKeyboard);
             resources.ApplyResources(this.panel1, "panel1");
             this.panel1.Name = "panel1";
+            // 
+            // sbtnLiveWPM
+            // 
+            this.sbtnLiveWPM.Items = new string[] {
+        "Off",
+        "On"};
+            resources.ApplyResources(this.sbtnLiveWPM, "sbtnLiveWPM");
+            this.sbtnLiveWPM.Name = "sbtnLiveWPM";
+            this.sbtnLiveWPM.SelectedItem = "Off";
+            this.sbtnLiveWPM.SelectedIndexChanged += new System.EventHandler(this.sbtnLiveWPM_SelectedIndexChanged);
+            // 
+            // label13
+            // 
+            resources.ApplyResources(this.label13, "label13");
+            this.label13.Name = "label13";
             // 
             // label12
             // 
@@ -1651,6 +1681,9 @@ namespace Typing_Test
         public RichTextBox rtbRawWPM;
         public RichTextBox rtbRawWord;
         private PictureBox btnTyping;
+        public ColorButton clrbtnKeyhighlight;
+        private SegmentedButton sbtnLiveWPM;
+        private Label label13;
     }
 }
 
