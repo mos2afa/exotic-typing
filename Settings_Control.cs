@@ -12,13 +12,13 @@ namespace Typing_Test
 {
     public partial class TypingTest
     {
-        System.Windows.Forms.Button CurrentBtn;
+        int CurrentBtn;
 
         public AppSettings settings;
 
         private void LoadFirstTime()
         {
-            CurrentBtn = btn15;
+            CurrentBtn = 15;
 
             if (!File.Exists(Global.LocalAppDataDbPath))
             {
@@ -46,8 +46,8 @@ namespace Typing_Test
 
             ChangeSomeColorsAccordingToFormBackColor();
 
-            btn15.BackColor = color(settings.SelectColor);
-            btnTime.BackColor = color(settings.SelectColor);
+            sbtnTimeModes.Select("15");
+            sbtnMode.SelectedColor = color(settings.SelectColor);
 
             CustomizeToolTip();
 
@@ -77,8 +77,7 @@ namespace Typing_Test
 
             Test.Mode = enMode.Time15;
 
-            btnTime.BackColor = color(settings.SelectColor);
-            btnWords.BackColor = Color.Black;
+            sbtnMode.Select("time");
 
             tbTimer.Show();
             tbWordsCounter.Hide();
@@ -88,10 +87,10 @@ namespace Typing_Test
 
             ResetTest();
 
-            BringToFrontTimeButtons();
+            sbtnTimeModes.BringToFront();
 
-            CurrentBtn = btn15;
-            ChangeNumberOfSeconds(CurrentBtn);
+            CurrentBtn = 15;
+            ChangeNumberOfSeconds(15);
         }
 
         private void PerformBtnWordsClick()
@@ -100,8 +99,7 @@ namespace Typing_Test
 
             Test.Mode = enMode.Words10;
 
-            btnWords.BackColor = color(settings.SelectColor);
-            btnTime.BackColor = Color.Black;
+            sbtnMode.Select("words");
 
             tbTimer.Hide();
             tbWordsCounter.Show();
@@ -110,10 +108,10 @@ namespace Typing_Test
 
             ResetTest();
 
-            BringToFrontWordButtons();
+            sbtnWordsModes.BringToFront();
 
-            CurrentBtn = btn10;
-            ChangeNumberOfWords(CurrentBtn);
+            CurrentBtn = 10;
+            ChangeNumberOfWords(10);
         }
 
         private void PerformBtnRestartClick()
@@ -201,11 +199,15 @@ namespace Typing_Test
         private void UpdateSelectionColorButtons()
         {
             if (Test.IsTimeMode())
-                btnTime.BackColor = color(settings.SelectColor);
+            {
+                sbtnMode.SelectedColor = color(settings.SelectColor);
+                sbtnTimeModes.SelectedColor = color(settings.SelectColor);
+            }
             else
-                btnWords.BackColor = color(settings.SelectColor);
-
-            CurrentBtn.BackColor = color(settings.SelectColor);
+            {
+                sbtnMode.SelectedColor = color(settings.SelectColor);
+                sbtnWordsModes.SelectedColor = color(settings.SelectColor);
+            }
         }
 
         private void clrbtnKeyhighlight_Click(object sender, EventArgs e)

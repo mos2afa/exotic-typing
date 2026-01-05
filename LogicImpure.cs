@@ -262,9 +262,9 @@ namespace Typing_Test
             tbType.ReadOnly = !rtbWords.Visible;
         }
 
-        private void ChangeNumberOfSeconds(Button btn)
+        private void ChangeNumberOfSeconds(short selected_btn)
         {
-            Test.Mode = (enMode)int.Parse(btn.Text);
+            Test.Mode = (enMode)selected_btn;
 
             ResetCounters();
 
@@ -272,13 +272,11 @@ namespace Typing_Test
 
             IsTestCompleted = false;
 
-            NumberOfSeconds = Convert.ToInt16(btn.Text);
+            NumberOfSeconds = selected_btn;
 
-            btn15.BackColor = btn30.BackColor = btn60.BackColor = btn120.BackColor = Color.Black;
-            btn10.BackColor = btn25.BackColor = btn50.BackColor = btn100.BackColor = Color.Black;
-
-            CurrentBtn = btn;
-            CurrentBtn.BackColor = color(settings.SelectColor);
+            CurrentBtn = selected_btn;
+            sbtnTimeModes.Select(selected_btn.ToString());
+            sbtnTimeModes.SelectedColor = color(settings.SelectColor);
 
             tabs.SelectTab(tabTyping);
 
@@ -287,23 +285,21 @@ namespace Typing_Test
             tbType.Focus();
         }
 
-        private void ChangeNumberOfWords(Button btn)
+        private void ChangeNumberOfWords(short selected_btn)
         {
-            Test.Mode = (enMode)int.Parse(btn.Text);
+            Test.Mode = (enMode)selected_btn;
 
             ResetCounters();
 
-            NumberOfWords = Convert.ToInt16(btn.Text);
+            NumberOfWords = selected_btn;
             CurrentWords = new string[NumberOfWords];
             RestartWords();
 
             IsTestCompleted = false;
 
-            btn15.BackColor = btn30.BackColor = btn60.BackColor = btn120.BackColor = Color.Black;
-            btn10.BackColor = btn25.BackColor = btn50.BackColor = btn100.BackColor = Color.Black;
-
-            CurrentBtn = btn;
-            CurrentBtn.BackColor = color(settings.SelectColor);
+            CurrentBtn = selected_btn;
+            sbtnWordsModes.Select(selected_btn.ToString());
+            sbtnWordsModes.SelectedColor = color(settings.SelectColor);
 
             tabs.SelectTab(tabTyping);
 

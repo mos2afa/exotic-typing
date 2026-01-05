@@ -36,26 +36,6 @@ namespace Typing_Test
             tbTypeTextChanged();
         }
 
-        private void btnChangeNumberOfWords_Click(object sender, EventArgs e)
-        {
-            ChangeNumberOfWords((Button)sender);
-        }
-
-        private void btnChangeNumberOfSeconds_Click(object sender, EventArgs e)
-        {
-            ChangeNumberOfSeconds((Button)sender);
-        }
-
-        private void btnTime_Click(object sender, EventArgs e)
-        {
-            PerformBtnTimeClick();
-        }
-
-        private void btnWords_Click(object sender, EventArgs e)
-        {
-            PerformBtnWordsClick();
-        }
-
         private void tbType_KeyDown(object sender, KeyEventArgs e)
         {
             if (KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
@@ -178,34 +158,18 @@ namespace Typing_Test
 
         private void ShowModsButtons()
         {
-            btnTime.Show();
-            btnWords.Show();
+            sbtnMode.Show();
 
-            btn10.Show();
-            btn25.Show();
-            btn50.Show();
-            btn100.Show();
-
-            btn15.Show();
-            btn30.Show();
-            btn60.Show();
-            btn120.Show();
+            sbtnTimeModes.Show();
+            sbtnWordsModes.Show();
         }
 
         private void HideModsButtons()
         {
-            btnTime.Hide();
-            btnWords.Hide();
+            sbtnMode.Hide();
 
-            btn10.Hide();
-            btn25.Hide();
-            btn50.Hide();
-            btn100.Hide();
-
-            btn15.Hide();
-            btn30.Hide();
-            btn60.Hide();
-            btn120.Hide();
+            sbtnTimeModes.Hide();
+            sbtnWordsModes.Hide();
         }
 
         private void tabs_SelectedIndexChanged(object sender, EventArgs e)
@@ -343,6 +307,24 @@ namespace Typing_Test
         private void sbtnQuickRestart_SelectedIndexChanged(object sender, EventArgs e)
         {
             settings.QuickRestart = (QuickRestart)Enum.Parse(typeof(QuickRestart),sbtnQuickRestart.SelectedItem);
+        }
+
+        private void sbtnTimeModes_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            ChangeNumberOfSeconds(short.Parse(sbtnTimeModes.SelectedItem));
+        }
+
+        private void sbtnWordsModes_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            ChangeNumberOfWords(short.Parse(sbtnWordsModes.SelectedItem));
+        }
+
+        private void sbtnMode_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (sbtnMode.SelectedItem == "time")
+                PerformBtnTimeClick();
+            else
+                PerformBtnWordsClick();
         }
     }
 }

@@ -63,17 +63,7 @@ namespace Typing_Test
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
             this.tbType = new System.Windows.Forms.TextBox();
-            this.btn10 = new System.Windows.Forms.Button();
-            this.btn25 = new System.Windows.Forms.Button();
-            this.btn50 = new System.Windows.Forms.Button();
-            this.btn100 = new System.Windows.Forms.Button();
-            this.btn15 = new System.Windows.Forms.Button();
-            this.btn30 = new System.Windows.Forms.Button();
-            this.btn60 = new System.Windows.Forms.Button();
-            this.btn120 = new System.Windows.Forms.Button();
             this.tbTimer = new System.Windows.Forms.TextBox();
-            this.btnTime = new System.Windows.Forms.Button();
-            this.btnWords = new System.Windows.Forms.Button();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
             this.rtbCapsLock = new System.Windows.Forms.RichTextBox();
             this.tbWordsCounter = new System.Windows.Forms.TextBox();
@@ -208,6 +198,9 @@ namespace Typing_Test
             this.btnRestart = new System.Windows.Forms.Button();
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
+            this.sbtnMode = new CustomControls.SegmentedButton();
+            this.sbtnTimeModes = new CustomControls.SegmentedButton();
+            this.sbtnWordsModes = new CustomControls.SegmentedButton();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -241,90 +234,6 @@ namespace Typing_Test
             this.tbType.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.tbType_KeyDown);
             // 
-            // btn10
-            // 
-            resources.ApplyResources(this.btn10, "btn10");
-            this.btn10.BackColor = System.Drawing.Color.Black;
-            this.btn10.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn10.Name = "btn10";
-            this.btn10.TabStop = false;
-            this.btn10.UseVisualStyleBackColor = false;
-            this.btn10.Click += new System.EventHandler(this.btnChangeNumberOfWords_Click);
-            // 
-            // btn25
-            // 
-            resources.ApplyResources(this.btn25, "btn25");
-            this.btn25.BackColor = System.Drawing.Color.Black;
-            this.btn25.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn25.Name = "btn25";
-            this.btn25.TabStop = false;
-            this.btn25.UseVisualStyleBackColor = false;
-            this.btn25.Click += new System.EventHandler(this.btnChangeNumberOfWords_Click);
-            // 
-            // btn50
-            // 
-            resources.ApplyResources(this.btn50, "btn50");
-            this.btn50.BackColor = System.Drawing.Color.Black;
-            this.btn50.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn50.Name = "btn50";
-            this.btn50.TabStop = false;
-            this.btn50.UseVisualStyleBackColor = false;
-            this.btn50.Click += new System.EventHandler(this.btnChangeNumberOfWords_Click);
-            // 
-            // btn100
-            // 
-            resources.ApplyResources(this.btn100, "btn100");
-            this.btn100.BackColor = System.Drawing.Color.Black;
-            this.btn100.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn100.Name = "btn100";
-            this.btn100.TabStop = false;
-            this.btn100.UseVisualStyleBackColor = false;
-            this.btn100.Click += new System.EventHandler(this.btnChangeNumberOfWords_Click);
-            // 
-            // btn15
-            // 
-            resources.ApplyResources(this.btn15, "btn15");
-            this.btn15.BackColor = System.Drawing.Color.Black;
-            this.btn15.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn15.ForeColor = System.Drawing.Color.White;
-            this.btn15.Name = "btn15";
-            this.btn15.TabStop = false;
-            this.btn15.UseVisualStyleBackColor = false;
-            this.btn15.Click += new System.EventHandler(this.btnChangeNumberOfSeconds_Click);
-            // 
-            // btn30
-            // 
-            resources.ApplyResources(this.btn30, "btn30");
-            this.btn30.BackColor = System.Drawing.Color.Black;
-            this.btn30.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn30.ForeColor = System.Drawing.Color.White;
-            this.btn30.Name = "btn30";
-            this.btn30.TabStop = false;
-            this.btn30.UseVisualStyleBackColor = false;
-            this.btn30.Click += new System.EventHandler(this.btnChangeNumberOfSeconds_Click);
-            // 
-            // btn60
-            // 
-            resources.ApplyResources(this.btn60, "btn60");
-            this.btn60.BackColor = System.Drawing.Color.Black;
-            this.btn60.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn60.ForeColor = System.Drawing.Color.White;
-            this.btn60.Name = "btn60";
-            this.btn60.TabStop = false;
-            this.btn60.UseVisualStyleBackColor = false;
-            this.btn60.Click += new System.EventHandler(this.btnChangeNumberOfSeconds_Click);
-            // 
-            // btn120
-            // 
-            resources.ApplyResources(this.btn120, "btn120");
-            this.btn120.BackColor = System.Drawing.Color.Black;
-            this.btn120.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn120.ForeColor = System.Drawing.Color.White;
-            this.btn120.Name = "btn120";
-            this.btn120.TabStop = false;
-            this.btn120.UseVisualStyleBackColor = false;
-            this.btn120.Click += new System.EventHandler(this.btnChangeNumberOfSeconds_Click);
-            // 
             // tbTimer
             // 
             this.tbTimer.BackColor = System.Drawing.Color.DodgerBlue;
@@ -336,28 +245,6 @@ namespace Typing_Test
             this.tbTimer.ReadOnly = true;
             this.tbTimer.TabStop = false;
             this.tbTimer.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
-            // 
-            // btnTime
-            // 
-            resources.ApplyResources(this.btnTime, "btnTime");
-            this.btnTime.BackColor = System.Drawing.Color.Black;
-            this.btnTime.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnTime.ForeColor = System.Drawing.Color.White;
-            this.btnTime.Name = "btnTime";
-            this.btnTime.TabStop = false;
-            this.btnTime.UseVisualStyleBackColor = false;
-            this.btnTime.Click += new System.EventHandler(this.btnTime_Click);
-            // 
-            // btnWords
-            // 
-            resources.ApplyResources(this.btnWords, "btnWords");
-            this.btnWords.BackColor = System.Drawing.Color.Black;
-            this.btnWords.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnWords.ForeColor = System.Drawing.Color.White;
-            this.btnWords.Name = "btnWords";
-            this.btnWords.TabStop = false;
-            this.btnWords.UseVisualStyleBackColor = false;
-            this.btnWords.Click += new System.EventHandler(this.btnWords_Click);
             // 
             // tbLiveWPM
             // 
@@ -1483,32 +1370,64 @@ namespace Typing_Test
             this.btnSettings.TabStop = false;
             this.btnSettings.Click += new System.EventHandler(this.pictureBox1_Click);
             // 
+            // sbtnMode
+            // 
+            resources.ApplyResources(this.sbtnMode, "sbtnMode");
+            this.sbtnMode.Items = new string[] {
+        "time",
+        "words"};
+            this.sbtnMode.Name = "sbtnMode";
+            this.sbtnMode.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.sbtnMode.SelectedItem = "time";
+            this.sbtnMode.SelectedIndexChanged += new System.EventHandler(this.sbtnMode_SelectedIndexChanged);
+            // 
+            // sbtnTimeModes
+            // 
+            resources.ApplyResources(this.sbtnTimeModes, "sbtnTimeModes");
+            this.sbtnTimeModes.Items = new string[] {
+        "15",
+        "30",
+        "60",
+        "120"};
+            this.sbtnTimeModes.Name = "sbtnTimeModes";
+            this.sbtnTimeModes.SegmentSpacing = 3;
+            this.sbtnTimeModes.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.sbtnTimeModes.SelectedItem = "15";
+            this.sbtnTimeModes.SelectedIndexChanged += new System.EventHandler(this.sbtnTimeModes_SelectedIndexChanged);
+            // 
+            // sbtnWordsModes
+            // 
+            resources.ApplyResources(this.sbtnWordsModes, "sbtnWordsModes");
+            this.sbtnWordsModes.Items = new string[] {
+        "10",
+        "25",
+        "50",
+        "100"};
+            this.sbtnWordsModes.Name = "sbtnWordsModes";
+            this.sbtnWordsModes.SegmentSpacing = 3;
+            this.sbtnWordsModes.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.sbtnWordsModes.SelectedItem = "10";
+            this.sbtnWordsModes.SelectedIndexChanged += new System.EventHandler(this.sbtnWordsModes_SelectedIndexChanged);
+            // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
+            this.Controls.Add(this.rtbCapsLock);
+            this.Controls.Add(this.sbtnMode);
             this.Controls.Add(this.btnTyping);
             this.Controls.Add(this.btnProfile);
             this.Controls.Add(this.btnRestart);
             this.Controls.Add(this.tbType);
             this.Controls.Add(this.tabs);
-            this.Controls.Add(this.btn120);
-            this.Controls.Add(this.btn60);
-            this.Controls.Add(this.btn30);
-            this.Controls.Add(this.btn15);
-            this.Controls.Add(this.btn100);
-            this.Controls.Add(this.btn50);
-            this.Controls.Add(this.btn25);
-            this.Controls.Add(this.btn10);
-            this.Controls.Add(this.rtbCapsLock);
             this.Controls.Add(this.btnFullScreen);
-            this.Controls.Add(this.btnWords);
-            this.Controls.Add(this.btnTime);
             this.Controls.Add(this.tbLiveWPM);
             this.Controls.Add(this.tbTimer);
             this.Controls.Add(this.tbWordsCounter);
             this.Controls.Add(this.btnSettings);
+            this.Controls.Add(this.sbtnTimeModes);
+            this.Controls.Add(this.sbtnWordsModes);
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";
@@ -1558,17 +1477,7 @@ namespace Typing_Test
 
         public System.Windows.Forms.Button btnRestart;
         public System.Windows.Forms.TextBox tbType;
-        public System.Windows.Forms.Button btn10;
-        public System.Windows.Forms.Button btn25;
-        public System.Windows.Forms.Button btn50;
-        public System.Windows.Forms.Button btn100;
-        public System.Windows.Forms.Button btn15;
-        public System.Windows.Forms.Button btn30;
-        public System.Windows.Forms.Button btn60;
-        public System.Windows.Forms.Button btn120;
         public System.Windows.Forms.TextBox tbTimer;
-        public System.Windows.Forms.Button btnTime;
-        public System.Windows.Forms.Button btnWords;
         public System.Windows.Forms.TextBox tbLiveWPM;
         private System.Windows.Forms.PictureBox btnSettings;
         private System.Windows.Forms.PictureBox btnFullScreen;
@@ -1702,6 +1611,9 @@ namespace Typing_Test
         private Label label13;
         private Label label14;
         private SegmentedButton sbtnQuickRestart;
+        private SegmentedButton sbtnMode;
+        private SegmentedButton sbtnTimeModes;
+        private SegmentedButton sbtnWordsModes;
     }
 }
 

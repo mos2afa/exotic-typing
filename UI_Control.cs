@@ -87,6 +87,10 @@ namespace Typing_Test
             if (settings.QuickRestart != QuickRestart.Off)
                 btnRestart.Hide();
 
+            sbtnMode.SelectedColor = color(settings.SelectColor);
+            sbtnWordsModes.SelectedColor = color(settings.SelectColor);
+            sbtnTimeModes.SelectedColor = color(settings.SelectColor);
+
             LoadWindowStateSettings(settings);
 
             LoadFormBorderStyleSettings(settings);
@@ -379,24 +383,6 @@ namespace Typing_Test
         private void Counters_MouseLeave(object sender, EventArgs e)
         {
             toolTip.Hide((Control)sender);
-        }
-
-
-
-        private void BringToFrontWordButtons()
-        {
-            btn10.BringToFront();
-            btn25.BringToFront();
-            btn50.BringToFront();
-            btn100.BringToFront();
-        }
-
-        private void BringToFrontTimeButtons()
-        {
-            btn15.BringToFront();
-            btn30.BringToFront();
-            btn60.BringToFront();
-            btn120.BringToFront();
         }
     }
 }

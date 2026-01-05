@@ -148,294 +148,6 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbType.ZOrder" xml:space="preserve">
-    <value>3</value>
-  </data>
-  <data name="btn10.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn10.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn10.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>746, 11</value>
-  </data>
-  <data name="btn10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn10.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 55</value>
-  </data>
-  <data name="btn10.TabIndex" type="System.Int32, mscorlib">
-    <value>8</value>
-  </data>
-  <data name="btn10.Text" xml:space="preserve">
-    <value>10</value>
-  </data>
-  <data name="&gt;&gt;btn10.Name" xml:space="preserve">
-    <value>btn10</value>
-  </data>
-  <data name="&gt;&gt;btn10.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn10.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn10.ZOrder" xml:space="preserve">
-    <value>12</value>
-  </data>
-  <data name="btn25.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn25.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn25.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn25.Location" type="System.Drawing.Point, System.Drawing">
-    <value>806, 11</value>
-  </data>
-  <data name="btn25.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn25.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 55</value>
-  </data>
-  <data name="btn25.TabIndex" type="System.Int32, mscorlib">
-    <value>9</value>
-  </data>
-  <data name="btn25.Text" xml:space="preserve">
-    <value>25</value>
-  </data>
-  <data name="&gt;&gt;btn25.Name" xml:space="preserve">
-    <value>btn25</value>
-  </data>
-  <data name="&gt;&gt;btn25.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn25.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn25.ZOrder" xml:space="preserve">
-    <value>11</value>
-  </data>
-  <data name="btn50.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn50.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn50.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn50.Location" type="System.Drawing.Point, System.Drawing">
-    <value>866, 11</value>
-  </data>
-  <data name="btn50.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn50.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 55</value>
-  </data>
-  <data name="btn50.TabIndex" type="System.Int32, mscorlib">
-    <value>10</value>
-  </data>
-  <data name="btn50.Text" xml:space="preserve">
-    <value>50</value>
-  </data>
-  <data name="&gt;&gt;btn50.Name" xml:space="preserve">
-    <value>btn50</value>
-  </data>
-  <data name="&gt;&gt;btn50.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn50.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn50.ZOrder" xml:space="preserve">
-    <value>10</value>
-  </data>
-  <data name="btn100.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn100.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn100.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn100.Location" type="System.Drawing.Point, System.Drawing">
-    <value>926, 11</value>
-  </data>
-  <data name="btn100.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn100.Size" type="System.Drawing.Size, System.Drawing">
-    <value>68, 55</value>
-  </data>
-  <data name="btn100.TabIndex" type="System.Int32, mscorlib">
-    <value>11</value>
-  </data>
-  <data name="btn100.Text" xml:space="preserve">
-    <value>100</value>
-  </data>
-  <data name="&gt;&gt;btn100.Name" xml:space="preserve">
-    <value>btn100</value>
-  </data>
-  <data name="&gt;&gt;btn100.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn100.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn100.ZOrder" xml:space="preserve">
-    <value>9</value>
-  </data>
-  <data name="btn15.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn15.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn15.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn15.Location" type="System.Drawing.Point, System.Drawing">
-    <value>746, 11</value>
-  </data>
-  <data name="btn15.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn15.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 55</value>
-  </data>
-  <data name="btn15.TabIndex" type="System.Int32, mscorlib">
-    <value>14</value>
-  </data>
-  <data name="btn15.Text" xml:space="preserve">
-    <value>15</value>
-  </data>
-  <data name="&gt;&gt;btn15.Name" xml:space="preserve">
-    <value>btn15</value>
-  </data>
-  <data name="&gt;&gt;btn15.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn15.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn15.ZOrder" xml:space="preserve">
-    <value>8</value>
-  </data>
-  <data name="btn30.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn30.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn30.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn30.Location" type="System.Drawing.Point, System.Drawing">
-    <value>806, 11</value>
-  </data>
-  <data name="btn30.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn30.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 55</value>
-  </data>
-  <data name="btn30.TabIndex" type="System.Int32, mscorlib">
-    <value>15</value>
-  </data>
-  <data name="btn30.Text" xml:space="preserve">
-    <value>30</value>
-  </data>
-  <data name="&gt;&gt;btn30.Name" xml:space="preserve">
-    <value>btn30</value>
-  </data>
-  <data name="&gt;&gt;btn30.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn30.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn30.ZOrder" xml:space="preserve">
-    <value>7</value>
-  </data>
-  <data name="btn60.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn60.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn60.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn60.Location" type="System.Drawing.Point, System.Drawing">
-    <value>866, 11</value>
-  </data>
-  <data name="btn60.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn60.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 55</value>
-  </data>
-  <data name="btn60.TabIndex" type="System.Int32, mscorlib">
-    <value>16</value>
-  </data>
-  <data name="btn60.Text" xml:space="preserve">
-    <value>60</value>
-  </data>
-  <data name="&gt;&gt;btn60.Name" xml:space="preserve">
-    <value>btn60</value>
-  </data>
-  <data name="&gt;&gt;btn60.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn60.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn60.ZOrder" xml:space="preserve">
-    <value>6</value>
-  </data>
-  <data name="btn120.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btn120.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 13.8pt</value>
-  </data>
-  <data name="btn120.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btn120.Location" type="System.Drawing.Point, System.Drawing">
-    <value>926, 11</value>
-  </data>
-  <data name="btn120.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btn120.Size" type="System.Drawing.Size, System.Drawing">
-    <value>68, 55</value>
-  </data>
-  <data name="btn120.TabIndex" type="System.Int32, mscorlib">
-    <value>17</value>
-  </data>
-  <data name="btn120.Text" xml:space="preserve">
-    <value>120</value>
-  </data>
-  <data name="&gt;&gt;btn120.Name" xml:space="preserve">
-    <value>btn120</value>
-  </data>
-  <data name="&gt;&gt;btn120.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btn120.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btn120.ZOrder" xml:space="preserve">
     <value>5</value>
   </data>
   <data name="tbTimer.Font" type="System.Drawing.Font, System.Drawing">
@@ -463,79 +175,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbTimer.ZOrder" xml:space="preserve">
-    <value>18</value>
-  </data>
-  <data name="btnTime.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btnTime.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 18pt</value>
-  </data>
-  <data name="btnTime.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnTime.Location" type="System.Drawing.Point, System.Drawing">
-    <value>489, 11</value>
-  </data>
-  <data name="btnTime.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btnTime.Size" type="System.Drawing.Size, System.Drawing">
-    <value>116, 55</value>
-  </data>
-  <data name="btnTime.TabIndex" type="System.Int32, mscorlib">
-    <value>24</value>
-  </data>
-  <data name="btnTime.Text" xml:space="preserve">
-    <value>time</value>
-  </data>
-  <data name="&gt;&gt;btnTime.Name" xml:space="preserve">
-    <value>btnTime</value>
-  </data>
-  <data name="&gt;&gt;btnTime.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btnTime.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btnTime.ZOrder" xml:space="preserve">
-    <value>16</value>
-  </data>
-  <data name="btnWords.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btnWords.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 18pt</value>
-  </data>
-  <data name="btnWords.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnWords.Location" type="System.Drawing.Point, System.Drawing">
-    <value>607, 11</value>
-  </data>
-  <data name="btnWords.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
-  </data>
-  <data name="btnWords.Size" type="System.Drawing.Size, System.Drawing">
-    <value>116, 55</value>
-  </data>
-  <data name="btnWords.TabIndex" type="System.Int32, mscorlib">
-    <value>25</value>
-  </data>
-  <data name="btnWords.Text" xml:space="preserve">
-    <value>words</value>
-  </data>
-  <data name="&gt;&gt;btnWords.Name" xml:space="preserve">
-    <value>btnWords</value>
-  </data>
-  <data name="&gt;&gt;btnWords.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btnWords.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;btnWords.ZOrder" xml:space="preserve">
-    <value>15</value>
+    <value>9</value>
   </data>
   <data name="tbLiveWPM.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 37.8pt, style=Bold</value>
@@ -562,19 +202,19 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbLiveWPM.ZOrder" xml:space="preserve">
-    <value>17</value>
+    <value>8</value>
   </data>
   <data name="rtbCapsLock.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top</value>
   </data>
   <data name="rtbCapsLock.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 22.2pt</value>
+    <value>Microsoft Sans Serif, 19.8pt</value>
   </data>
   <data name="rtbCapsLock.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1000, 5</value>
+    <value>1037, 5</value>
   </data>
   <data name="rtbCapsLock.Size" type="System.Drawing.Size, System.Drawing">
-    <value>230, 61</value>
+    <value>193, 60</value>
   </data>
   <data name="rtbCapsLock.TabIndex" type="System.Int32, mscorlib">
     <value>36</value>
@@ -595,7 +235,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;rtbCapsLock.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>0</value>
   </data>
   <data name="tbWordsCounter.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 37.8pt, style=Bold</value>
@@ -625,7 +265,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tbWordsCounter.ZOrder" xml:space="preserve">
-    <value>19</value>
+    <value>10</value>
   </data>
   <data name="btnExportResultsToExcel.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -4573,7 +4213,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;tabs.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="btnTyping.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -4603,7 +4243,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnTyping.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="btnProfile.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -4633,7 +4273,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnProfile.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="btnRestart.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom</value>
@@ -4666,7 +4306,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnRestart.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="btnFullScreen.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -4696,7 +4336,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnFullScreen.ZOrder" xml:space="preserve">
-    <value>14</value>
+    <value>7</value>
   </data>
   <data name="btnSettings.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Right</value>
@@ -4726,7 +4366,88 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;btnSettings.ZOrder" xml:space="preserve">
-    <value>20</value>
+    <value>11</value>
+  </data>
+  <data name="sbtnMode.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="sbtnMode.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 13.8pt</value>
+  </data>
+  <data name="sbtnMode.Location" type="System.Drawing.Point, System.Drawing">
+    <value>447, 8</value>
+  </data>
+  <data name="sbtnMode.Size" type="System.Drawing.Size, System.Drawing">
+    <value>284, 58</value>
+  </data>
+  <data name="sbtnMode.TabIndex" type="System.Int32, mscorlib">
+    <value>46</value>
+  </data>
+  <data name="&gt;&gt;sbtnMode.Name" xml:space="preserve">
+    <value>sbtnMode</value>
+  </data>
+  <data name="&gt;&gt;sbtnMode.Type" xml:space="preserve">
+    <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;sbtnMode.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;sbtnMode.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="sbtnTimeModes.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="sbtnTimeModes.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
+  </data>
+  <data name="sbtnTimeModes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>745, 7</value>
+  </data>
+  <data name="sbtnTimeModes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 58</value>
+  </data>
+  <data name="sbtnTimeModes.TabIndex" type="System.Int32, mscorlib">
+    <value>47</value>
+  </data>
+  <data name="&gt;&gt;sbtnTimeModes.Name" xml:space="preserve">
+    <value>sbtnTimeModes</value>
+  </data>
+  <data name="&gt;&gt;sbtnTimeModes.Type" xml:space="preserve">
+    <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;sbtnTimeModes.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;sbtnTimeModes.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="sbtnWordsModes.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="sbtnWordsModes.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
+  </data>
+  <data name="sbtnWordsModes.Location" type="System.Drawing.Point, System.Drawing">
+    <value>745, 7</value>
+  </data>
+  <data name="sbtnWordsModes.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 58</value>
+  </data>
+  <data name="sbtnWordsModes.TabIndex" type="System.Int32, mscorlib">
+    <value>48</value>
+  </data>
+  <data name="&gt;&gt;sbtnWordsModes.Name" xml:space="preserve">
+    <value>sbtnWordsModes</value>
+  </data>
+  <data name="&gt;&gt;sbtnWordsModes.Type" xml:space="preserve">
+    <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;sbtnWordsModes.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;sbtnWordsModes.ZOrder" xml:space="preserve">
+    <value>13</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
