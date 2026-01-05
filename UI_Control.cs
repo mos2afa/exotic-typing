@@ -87,6 +87,12 @@ namespace Typing_Test
             if (settings.QuickRestart != QuickRestart.Off)
                 btnRestart.Hide();
 
+            sbtnTypeBarVisible.SelectedItem = settings.TypeBarVisible ? "On" : "Off";
+            if (settings.TypeBarVisible)
+                tbType.Location = new Point(btnRestart.Location.X-tbType.Size.Width-5, btnRestart.Location.Y);
+            else
+                tbType.Location = new Point(-1000, -1000);
+
             sbtnMode.SelectedColor = color(settings.SelectColor);
             sbtnWordsModes.SelectedColor = color(settings.SelectColor);
             sbtnTimeModes.SelectedColor = color(settings.SelectColor);

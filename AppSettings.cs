@@ -28,6 +28,7 @@ namespace Typing_Test
 
         public string SelectedLanguage {get;set; }
 
+        public bool TypeBarVisible { get; set; }
         public bool KeyboardVisible { get; set; }
         public bool LiveWPM { get; set; }
 
@@ -72,6 +73,7 @@ namespace Typing_Test
                 WindowState = FormWindowState.Maximized,
                 FormBorderStyle = FormBorderStyle.Fixed3D,
 
+                TypeBarVisible = true,
                 KeyboardVisible = true,
                 LiveWPM = true,
 

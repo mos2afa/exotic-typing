@@ -946,7 +946,7 @@
     <value>False</value>
   </data>
   <data name="cbLanguage.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 109</value>
+    <value>72, 108</value>
   </data>
   <data name="cbLanguage.Size" type="System.Drawing.Size, System.Drawing">
     <value>451, 62</value>
@@ -970,7 +970,7 @@
     <value>3, 3</value>
   </data>
   <data name="pnlLanguage.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1441, 302</value>
+    <value>1441, 246</value>
   </data>
   <data name="pnlLanguage.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -994,7 +994,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnKeyhighlight.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 698</value>
+    <value>72, 698</value>
   </data>
   <data name="clrbtnKeyhighlight.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1069,7 +1069,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnBack.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 90</value>
+    <value>72, 90</value>
   </data>
   <data name="clrbtnBack.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1105,7 +1105,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnCounters.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 622</value>
+    <value>72, 622</value>
   </data>
   <data name="clrbtnCounters.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1144,7 +1144,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnTypeBarFont.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 242</value>
+    <value>72, 242</value>
   </data>
   <data name="clrbtnTypeBarFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1183,7 +1183,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnWrongWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 470</value>
+    <value>72, 470</value>
   </data>
   <data name="clrbtnWrongWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1222,7 +1222,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnCorrectWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 394</value>
+    <value>72, 394</value>
   </data>
   <data name="clrbtnCorrectWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1261,7 +1261,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnCurrentWord.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 318</value>
+    <value>72, 318</value>
   </data>
   <data name="clrbtnCurrentWord.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1300,7 +1300,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnFont.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 166</value>
+    <value>72, 166</value>
   </data>
   <data name="clrbtnFont.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1339,7 +1339,7 @@
     <value>NoControl</value>
   </data>
   <data name="clrbtnSelect.Location" type="System.Drawing.Point, System.Drawing">
-    <value>52, 546</value>
+    <value>72, 546</value>
   </data>
   <data name="clrbtnSelect.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 112, 0</value>
@@ -1369,10 +1369,10 @@
     <value>9</value>
   </data>
   <data name="pnlColors.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 311</value>
+    <value>3, 255</value>
   </data>
   <data name="pnlColors.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1441, 801</value>
+    <value>1441, 860</value>
   </data>
   <data name="pnlColors.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -1389,8 +1389,101 @@
   <data name="&gt;&gt;pnlColors.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
+  <data name="label16.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label16.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 40pt</value>
+  </data>
+  <data name="label16.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label16.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 10</value>
+  </data>
+  <data name="label16.Size" type="System.Drawing.Size, System.Drawing">
+    <value>280, 76</value>
+  </data>
+  <data name="label16.TabIndex" type="System.Int32, mscorlib">
+    <value>36</value>
+  </data>
+  <data name="label16.Text" xml:space="preserve">
+    <value>Controls</value>
+  </data>
+  <data name="label16.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;label16.Name" xml:space="preserve">
+    <value>label16</value>
+  </data>
+  <data name="&gt;&gt;label16.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label16.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;label16.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label15.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label15.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 28.2pt</value>
+  </data>
+  <data name="label15.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label15.Location" type="System.Drawing.Point, System.Drawing">
+    <value>63, 202</value>
+  </data>
+  <data name="label15.Size" type="System.Drawing.Size, System.Drawing">
+    <value>208, 54</value>
+  </data>
+  <data name="label15.TabIndex" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="label15.Text" xml:space="preserve">
+    <value>Type bar</value>
+  </data>
+  <data name="label15.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopCenter</value>
+  </data>
+  <data name="&gt;&gt;label15.Name" xml:space="preserve">
+    <value>label15</value>
+  </data>
+  <data name="&gt;&gt;label15.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label15.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;label15.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="sbtnTypeBarVisible.Location" type="System.Drawing.Point, System.Drawing">
+    <value>451, 202</value>
+  </data>
+  <data name="sbtnTypeBarVisible.Size" type="System.Drawing.Size, System.Drawing">
+    <value>407, 54</value>
+  </data>
+  <data name="sbtnTypeBarVisible.TabIndex" type="System.Int32, mscorlib">
+    <value>34</value>
+  </data>
+  <data name="&gt;&gt;sbtnTypeBarVisible.Name" xml:space="preserve">
+    <value>sbtnTypeBarVisible</value>
+  </data>
+  <data name="&gt;&gt;sbtnTypeBarVisible.Type" xml:space="preserve">
+    <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;sbtnTypeBarVisible.Parent" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;sbtnTypeBarVisible.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
   <data name="sbtnQuickRestart.Location" type="System.Drawing.Point, System.Drawing">
-    <value>406, 236</value>
+    <value>451, 396</value>
   </data>
   <data name="sbtnQuickRestart.Size" type="System.Drawing.Size, System.Drawing">
     <value>407, 54</value>
@@ -1408,7 +1501,7 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;sbtnQuickRestart.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>3</value>
   </data>
   <data name="label14.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1420,7 +1513,7 @@
     <value>NoControl</value>
   </data>
   <data name="label14.Location" type="System.Drawing.Point, System.Drawing">
-    <value>18, 236</value>
+    <value>63, 396</value>
   </data>
   <data name="label14.Size" type="System.Drawing.Size, System.Drawing">
     <value>290, 54</value>
@@ -1444,10 +1537,10 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;label14.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>4</value>
   </data>
   <data name="sbtnLiveWPM.Location" type="System.Drawing.Point, System.Drawing">
-    <value>406, 129</value>
+    <value>451, 299</value>
   </data>
   <data name="sbtnLiveWPM.Size" type="System.Drawing.Size, System.Drawing">
     <value>407, 54</value>
@@ -1465,7 +1558,7 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;sbtnLiveWPM.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>5</value>
   </data>
   <data name="label13.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1477,7 +1570,7 @@
     <value>NoControl</value>
   </data>
   <data name="label13.Location" type="System.Drawing.Point, System.Drawing">
-    <value>18, 129</value>
+    <value>63, 299</value>
   </data>
   <data name="label13.Size" type="System.Drawing.Size, System.Drawing">
     <value>235, 54</value>
@@ -1501,7 +1594,7 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;label13.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>6</value>
   </data>
   <data name="label12.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1513,7 +1606,7 @@
     <value>NoControl</value>
   </data>
   <data name="label12.Location" type="System.Drawing.Point, System.Drawing">
-    <value>18, 26</value>
+    <value>63, 105</value>
   </data>
   <data name="label12.Size" type="System.Drawing.Size, System.Drawing">
     <value>224, 54</value>
@@ -1537,10 +1630,10 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;label12.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>7</value>
   </data>
   <data name="sbtnKeyboard.Location" type="System.Drawing.Point, System.Drawing">
-    <value>406, 26</value>
+    <value>451, 105</value>
   </data>
   <data name="sbtnKeyboard.Size" type="System.Drawing.Size, System.Drawing">
     <value>407, 54</value>
@@ -1558,13 +1651,13 @@
     <value>panel1</value>
   </data>
   <data name="&gt;&gt;sbtnKeyboard.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>8</value>
   </data>
   <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 1118</value>
+    <value>3, 1121</value>
   </data>
   <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1441, 355</value>
+    <value>1441, 571</value>
   </data>
   <data name="panel1.TabIndex" type="System.Int32, mscorlib">
     <value>30</value>
@@ -1717,10 +1810,10 @@
     <value>3</value>
   </data>
   <data name="pnlConfig.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 1479</value>
+    <value>3, 1698</value>
   </data>
   <data name="pnlConfig.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1441, 397</value>
+    <value>1441, 321</value>
   </data>
   <data name="pnlConfig.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>

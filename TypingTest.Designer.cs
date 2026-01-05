@@ -107,6 +107,9 @@ namespace Typing_Test
             this.clrbtnFont = new CustomControls.ColorButton();
             this.clrbtnSelect = new CustomControls.ColorButton();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.label16 = new System.Windows.Forms.Label();
+            this.label15 = new System.Windows.Forms.Label();
+            this.sbtnTypeBarVisible = new CustomControls.SegmentedButton();
             this.sbtnQuickRestart = new CustomControls.SegmentedButton();
             this.label14 = new System.Windows.Forms.Label();
             this.sbtnLiveWPM = new CustomControls.SegmentedButton();
@@ -687,6 +690,9 @@ namespace Typing_Test
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.Black;
+            this.panel1.Controls.Add(this.label16);
+            this.panel1.Controls.Add(this.label15);
+            this.panel1.Controls.Add(this.sbtnTypeBarVisible);
             this.panel1.Controls.Add(this.sbtnQuickRestart);
             this.panel1.Controls.Add(this.label14);
             this.panel1.Controls.Add(this.sbtnLiveWPM);
@@ -695,6 +701,26 @@ namespace Typing_Test
             this.panel1.Controls.Add(this.sbtnKeyboard);
             resources.ApplyResources(this.panel1, "panel1");
             this.panel1.Name = "panel1";
+            // 
+            // label16
+            // 
+            resources.ApplyResources(this.label16, "label16");
+            this.label16.Name = "label16";
+            // 
+            // label15
+            // 
+            resources.ApplyResources(this.label15, "label15");
+            this.label15.Name = "label15";
+            // 
+            // sbtnTypeBarVisible
+            // 
+            this.sbtnTypeBarVisible.Items = new string[] {
+        "Off",
+        "On"};
+            resources.ApplyResources(this.sbtnTypeBarVisible, "sbtnTypeBarVisible");
+            this.sbtnTypeBarVisible.Name = "sbtnTypeBarVisible";
+            this.sbtnTypeBarVisible.SelectedItem = "Off";
+            this.sbtnTypeBarVisible.SelectedIndexChanged += new System.EventHandler(this.sbtnTypeBarVisible_SelectedIndexChanged);
             // 
             // sbtnQuickRestart
             // 
@@ -1614,6 +1640,9 @@ namespace Typing_Test
         private SegmentedButton sbtnMode;
         private SegmentedButton sbtnTimeModes;
         private SegmentedButton sbtnWordsModes;
+        private Label label15;
+        private SegmentedButton sbtnTypeBarVisible;
+        private Label label16;
     }
 }
 
