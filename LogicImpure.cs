@@ -59,14 +59,15 @@ namespace Typing_Test
             rtbWords.SelectionColor = color(settings.CurrentWordColor);
         }
 
-        private void Restart()
+        private void ResetTest()
         {
-            if (tabs.SelectedTab == tabSettings) return;
+            if (tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
+            {
+                RestartWords();
+                ResetCounters();
 
-            RestartWords();
-            ResetTest();
-
-            tbType.ReadOnly = false;
+                tbType.ReadOnly = false;
+            }
         }
 
         private bool AreAllWordsTyped()
@@ -147,9 +148,7 @@ namespace Typing_Test
                     IsTestCompleted = true;
                     tbType.ReadOnly = true;
                     ShowResults();
-                    ResetTest();
-
-                    tbLiveWPM.Text = "";
+                    ResetCounters();
                 }
             }
         }
@@ -269,7 +268,7 @@ namespace Typing_Test
         {
             Test.Mode = (enMode)int.Parse(btn.Text);
 
-            ResetTest();
+            ResetCounters();
 
             RestartWords();
 
@@ -294,7 +293,7 @@ namespace Typing_Test
         {
             Test.Mode = (enMode)int.Parse(btn.Text);
 
-            ResetTest();
+            ResetCounters();
 
             NumberOfWords = Convert.ToInt16(btn.Text);
             CurrentWords = new string[NumberOfWords];
@@ -333,7 +332,7 @@ namespace Typing_Test
                 tbLiveWPM.Text = "0";
         }
 
-        private void ResetTest()
+        private void ResetCounters()
         {
             tUpdateUI.Stop();
 
@@ -359,7 +358,7 @@ namespace Typing_Test
                     IsTestCompleted = true;
                     tbType.ReadOnly = true;
                     ShowResults();
-                    ResetTest();
+                    ResetCounters();
                     return;
                 }
             }

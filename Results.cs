@@ -54,7 +54,7 @@ namespace Typing_Test
             return !IsTimeMode();
         }
 
-        private static void CreateTableIfNotExists()
+        public static void CreateTableIfNotExists()
         {
             using (var conn = new SQLiteConnection(Global.ConnectionString))
             {

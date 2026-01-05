@@ -246,6 +246,7 @@
     <None Include="Resources\Restart.png" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\keyboard.png" />
     <None Include="Resources\back.png" />
     <None Include="Resources\Profile4.png" />
     <None Include="Resources\Profile3.png" />

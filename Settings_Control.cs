@@ -86,7 +86,7 @@ namespace Typing_Test
             NumberOfWords = 1000;
             CurrentWords = new string[NumberOfWords];
 
-            Restart();
+            ResetTest();
 
             BringToFrontTimeButtons();
 
@@ -108,7 +108,7 @@ namespace Typing_Test
 
             NumberOfSeconds = short.MaxValue;
 
-            Restart();
+            ResetTest();
 
             BringToFrontWordButtons();
 
@@ -121,7 +121,7 @@ namespace Typing_Test
             IsTestCompleted = false;
             tabs.SelectTab(tabTyping);
 
-            Restart();
+            ResetTest();
         }
 
 
@@ -266,7 +266,7 @@ namespace Typing_Test
 
             if (e.KeyCode == Keys.Escape)
             {
-                ToggleSettingsVisibility();
+                OpenSettingsIfNotOpened();
             }
 
             CheckCapsLock();

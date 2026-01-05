@@ -77,7 +77,7 @@ namespace Typing_Test
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
-            ToggleSettingsVisibility();
+            OpenSettingsIfNotOpened();
         }
 
         private void pictureBox2_Click(object sender, EventArgs e)
@@ -245,8 +245,10 @@ namespace Typing_Test
 
         private void btnProfile_Click(object sender, EventArgs e)
         {
-            if (tabs.SelectedTab != tabProfile)
-                tabs.SelectedTab = tabProfile;
+            ResetTest();
+
+            tabs.SelectedTab = tabProfile;
+
 
 
             (double Words10WPM,double Words10Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Words10);
@@ -268,7 +270,6 @@ namespace Typing_Test
 
             lbProfileWords100WPM.Text = Words100WPM.ToString("F0");
             lbProfileWords100Acc.Text = Words100Accuracy.ToString("F0") + "%";
-
 
 
 
@@ -303,6 +304,23 @@ namespace Typing_Test
             settings.KeyboardVisible = sbtnKeyboard.SelectedItem == "On";
 
             pnlKeyboard.Visible = settings.KeyboardVisible;
+        }
+
+        private void btnTyping_Click(object sender, EventArgs e)
+        {
+            if(tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
+                return;
+
+
+            if (IsTestCompleted)
+                tabs.SelectTab(tabResult);
+            else
+                tabs.SelectTab(tabTyping);
+
+
+            tbType.Focus();
+
+            CanType();
         }
     }
 }

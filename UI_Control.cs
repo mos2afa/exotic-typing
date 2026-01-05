@@ -105,30 +105,16 @@ namespace Typing_Test
             settings.SelectedLanguage = cbLanguage.SelectedItem.ToString();
         }
 
-        private void ToggleSettingsVisibility()
+        private void OpenSettingsIfNotOpened()
         {
-            Restart();
+            if (tabs.SelectedTab == tabSettings)
+                return;
 
-            if (!(tabs.SelectedTab == tabSettings)) // to open
-            {
-                tabs.SelectTab(tabSettings);
-            }
-            else// to close
-            {
-                if(IsTestCompleted)
-                {
-                    tabs.SelectTab(tabResult);
-                }
-                else
-                {
-                    tabs.SelectTab(tabTyping);
-                }
-                tbType.Focus();
+            ResetTest();
 
-                flpnlSettings.AutoScrollPosition = new Point(0, 0);
-            }
+            tabs.SelectTab(tabSettings);
 
-            CanType();
+            flpnlSettings.AutoScrollPosition = new Point(0, 0);
         }
 
         private void ChangeSomeColorsAccordingToFormBackColor()
