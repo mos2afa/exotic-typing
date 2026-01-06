@@ -20,6 +20,8 @@ namespace Typing_Test
         {
             CurrentBtn = 15;
 
+            InitializeKeyboardDictionary();
+
             if (!File.Exists(Global.LocalAppDataDbPath))
             {
                 File.Copy(Global.Clean_DB_Path, Global.LocalAppDataDbPath);
@@ -38,20 +40,17 @@ namespace Typing_Test
 
             LoadSettings(settings);
 
-            tbType.Select();
-
-            RestartWords();
 
             tabs.SelectTab(tabTyping);
 
             ChangeSomeColorsAccordingToFormBackColor();
 
+            ResetTest();
+
             sbtnTimeModes.Select("15");
             sbtnMode.SelectedColor = color(settings.SelectColor);
 
             CustomizeToolTip();
-
-            InitializeKeyboardDictionary();
 
             CheckCapsLock();
 

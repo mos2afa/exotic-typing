@@ -1461,6 +1461,9 @@
   <data name="&gt;&gt;label15.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
+  <data name="sbtnTypeBarVisible.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
+  </data>
   <data name="sbtnTypeBarVisible.Location" type="System.Drawing.Point, System.Drawing">
     <value>451, 202</value>
   </data>
@@ -1481,6 +1484,9 @@
   </data>
   <data name="&gt;&gt;sbtnTypeBarVisible.ZOrder" xml:space="preserve">
     <value>2</value>
+  </data>
+  <data name="sbtnQuickRestart.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
   </data>
   <data name="sbtnQuickRestart.Location" type="System.Drawing.Point, System.Drawing">
     <value>451, 396</value>
@@ -1538,6 +1544,9 @@
   </data>
   <data name="&gt;&gt;label14.ZOrder" xml:space="preserve">
     <value>4</value>
+  </data>
+  <data name="sbtnLiveWPM.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
   </data>
   <data name="sbtnLiveWPM.Location" type="System.Drawing.Point, System.Drawing">
     <value>451, 299</value>
@@ -1631,6 +1640,9 @@
   </data>
   <data name="&gt;&gt;label12.ZOrder" xml:space="preserve">
     <value>7</value>
+  </data>
+  <data name="sbtnKeyboard.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 12pt</value>
   </data>
   <data name="sbtnKeyboard.Location" type="System.Drawing.Point, System.Drawing">
     <value>451, 105</value>
@@ -4495,7 +4507,7 @@
     <value>Microsoft Sans Serif, 12pt</value>
   </data>
   <data name="sbtnTimeModes.Location" type="System.Drawing.Point, System.Drawing">
-    <value>745, 7</value>
+    <value>745, 8</value>
   </data>
   <data name="sbtnTimeModes.Size" type="System.Drawing.Size, System.Drawing">
     <value>286, 58</value>

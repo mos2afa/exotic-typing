@@ -38,11 +38,10 @@ namespace Typing_Test
 
         private void tbType_KeyDown(object sender, KeyEventArgs e)
         {
-            if (KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
+            if (settings.Keyboard == Keyboard.React && KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
             {
-                HighLightCharacter(label);
+                HighLightReactCharacter(label);
             }
-
 
             if (e.Control && e.KeyCode == Keys.Back)
             {
@@ -274,9 +273,9 @@ namespace Typing_Test
 
         private void sbtnKeyboard_SelectedIndexChanged(object sender, EventArgs e)
         {
-            settings.KeyboardVisible = sbtnKeyboard.SelectedItem == "On";
+            settings.Keyboard = (Keyboard)Enum.Parse(typeof(Keyboard),sbtnKeyboard.SelectedItem);
 
-            pnlKeyboard.Visible = settings.KeyboardVisible;
+            pnlKeyboard.Visible = settings.Keyboard != Keyboard.Off;
         }
 
         private void btnTyping_Click(object sender, EventArgs e)
@@ -290,6 +289,7 @@ namespace Typing_Test
             else
                 tabs.SelectTab(tabTyping);
 
+            ResetTest();
 
             tbType.Focus();
 

@@ -19,7 +19,23 @@ namespace Typing_Test
 
         public bool IsTestCompleted = false;
 
-        
+        Keys NextKey
+        {
+            get
+            {
+                if(AreAllWordsTyped()) return Keys.None;
+
+                if (tbType.Text.Length >= CurrentWord.Length)
+                    return Keys.Space;
+
+                return (Keys)char.ToUpper(CurrentWord[tbType.Text.Length]);
+            }
+        }
+
+        Keys CurrentKey
+        {
+            get; set;
+        } = Keys.None;
 
         private bool IsCurrentWordTypedCorrectly()
         {
@@ -65,7 +81,18 @@ namespace Typing_Test
                 ResetCounters();
 
                 tbType.ReadOnly = false;
+
+                if (settings.Keyboard == Keyboard.Next)
+                    HighLightNextCharacter();
+                else
+                    ResetKeyboard();
             }
+        }
+
+        private void ResetKeyboard()
+        {
+            foreach (Label label in pnlKeyboard.Controls)
+                label.BackColor = this.BackColor;
         }
 
         private bool AreAllWordsTyped()
@@ -94,8 +121,15 @@ namespace Typing_Test
             }
         }
 
+
+
         private void tbTypeTextChanged()
         {
+            if(settings.Keyboard == Keyboard.Next)
+            {
+                HighLightNextCharacter();
+            }
+
             if (tbType.Text.Trim() == "")
             {
                 rtbWords.SelectionBackColor = rtbWords.BackColor;

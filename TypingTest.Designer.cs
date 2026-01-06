@@ -714,21 +714,21 @@ namespace Typing_Test
             // 
             // sbtnTypeBarVisible
             // 
+            resources.ApplyResources(this.sbtnTypeBarVisible, "sbtnTypeBarVisible");
             this.sbtnTypeBarVisible.Items = new string[] {
         "Off",
         "On"};
-            resources.ApplyResources(this.sbtnTypeBarVisible, "sbtnTypeBarVisible");
             this.sbtnTypeBarVisible.Name = "sbtnTypeBarVisible";
             this.sbtnTypeBarVisible.SelectedItem = "Off";
             this.sbtnTypeBarVisible.SelectedIndexChanged += new System.EventHandler(this.sbtnTypeBarVisible_SelectedIndexChanged);
             // 
             // sbtnQuickRestart
             // 
+            resources.ApplyResources(this.sbtnQuickRestart, "sbtnQuickRestart");
             this.sbtnQuickRestart.Items = new string[] {
         "Off",
         "Tab",
         "Enter"};
-            resources.ApplyResources(this.sbtnQuickRestart, "sbtnQuickRestart");
             this.sbtnQuickRestart.Name = "sbtnQuickRestart";
             this.sbtnQuickRestart.SelectedItem = "Off";
             this.sbtnQuickRestart.SelectedIndexChanged += new System.EventHandler(this.sbtnQuickRestart_SelectedIndexChanged);
@@ -740,10 +740,10 @@ namespace Typing_Test
             // 
             // sbtnLiveWPM
             // 
+            resources.ApplyResources(this.sbtnLiveWPM, "sbtnLiveWPM");
             this.sbtnLiveWPM.Items = new string[] {
         "Off",
         "On"};
-            resources.ApplyResources(this.sbtnLiveWPM, "sbtnLiveWPM");
             this.sbtnLiveWPM.Name = "sbtnLiveWPM";
             this.sbtnLiveWPM.SelectedItem = "Off";
             this.sbtnLiveWPM.SelectedIndexChanged += new System.EventHandler(this.sbtnLiveWPM_SelectedIndexChanged);
@@ -760,10 +760,12 @@ namespace Typing_Test
             // 
             // sbtnKeyboard
             // 
+            resources.ApplyResources(this.sbtnKeyboard, "sbtnKeyboard");
             this.sbtnKeyboard.Items = new string[] {
         "Off",
-        "On"};
-            resources.ApplyResources(this.sbtnKeyboard, "sbtnKeyboard");
+        "Static",
+        "React",
+        "Next"};
             this.sbtnKeyboard.Name = "sbtnKeyboard";
             this.sbtnKeyboard.SelectedItem = "Off";
             this.sbtnKeyboard.SelectedIndexChanged += new System.EventHandler(this.sbtnKeyboard_SelectedIndexChanged);

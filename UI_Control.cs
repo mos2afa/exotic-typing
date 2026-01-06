@@ -76,18 +76,19 @@ namespace Typing_Test
 
             UpdateSelectionColorButtons();
 
-            pnlKeyboard.Visible = settings.KeyboardVisible;
-            sbtnKeyboard.SelectedItem =settings.KeyboardVisible?"On":"Off" ;
+            pnlKeyboard.Visible = settings.Keyboard != Keyboard.Off;
+            sbtnKeyboard.Select(settings.Keyboard.ToString());
 
             tbLiveWPM.Visible = settings.LiveWPM;
-            sbtnLiveWPM.SelectedItem = settings.LiveWPM? "On" : "Off";
+            sbtnLiveWPM.Select(settings.LiveWPM? "On" : "Off");
 
-            sbtnQuickRestart.SelectedItem = settings.QuickRestart.ToString();
+            sbtnQuickRestart.Select(settings.QuickRestart.ToString());
 
             if (settings.QuickRestart != QuickRestart.Off)
                 btnRestart.Hide();
 
-            sbtnTypeBarVisible.SelectedItem = settings.TypeBarVisible ? "On" : "Off";
+            sbtnTypeBarVisible.Select(settings.TypeBarVisible ? "On" : "Off");
+
             if (settings.TypeBarVisible)
                 tbType.Location = new Point(btnRestart.Location.X-tbType.Size.Width-5, btnRestart.Location.Y);
             else
@@ -264,20 +265,35 @@ namespace Typing_Test
 
         }
 
-        public void HighLightCharacter(Label lbl)
+        public void HighLightNextCharacter()
+        {
+            if (NextKey != Keys.None && KeyboardDictionary.ContainsKey(NextKey))
+            {
+                KeyboardDictionary[NextKey].BackColor = color(settings.KeyHighlightColor);
+            }
+
+            if (KeyboardDictionary.TryGetValue(CurrentKey, out Label l) && NextKey != CurrentKey)
+            {
+                l.BackColor = this.BackColor;
+            }
+
+            CurrentKey = NextKey;
+        }
+
+        public void HighLightReactCharacter(Label lbl)
         {
             lbl.BackColor = color(settings.KeyHighlightColor);
-
+            
             Timer t = new Timer();
             t.Interval = 100;
             t.Tick += (s, args) =>
             {
                 lbl.BackColor = this.BackColor;
-
+            
                 t.Stop();
                 t.Dispose();
             };
-
+            
             t.Start();
         }
 

@@ -9,6 +9,8 @@ namespace Typing_Test
 {
     public enum QuickRestart { Off,Tab,Enter}
 
+    public enum Keyboard { Off,Static,React,Next}
+
     public class AppSettings
     {
         // these are HTML colors
@@ -29,9 +31,10 @@ namespace Typing_Test
         public string SelectedLanguage {get;set; }
 
         public bool TypeBarVisible { get; set; }
-        public bool KeyboardVisible { get; set; }
         public bool LiveWPM { get; set; }
 
+        
+        public Keyboard Keyboard { get; set; }
         public QuickRestart QuickRestart { get; set; }
 
 
@@ -73,8 +76,8 @@ namespace Typing_Test
                 WindowState = FormWindowState.Maximized,
                 FormBorderStyle = FormBorderStyle.Fixed3D,
 
+                Keyboard = Keyboard.Next,
                 TypeBarVisible = true,
-                KeyboardVisible = true,
                 LiveWPM = true,
 
                 QuickRestart = QuickRestart.Off
