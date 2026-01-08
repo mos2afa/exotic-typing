@@ -9,7 +9,7 @@
 *.user
 *.userosscache
 *.sln.docstates
-
+DB.Browser.for.SQLite-v3.13.1-win32.msi
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 

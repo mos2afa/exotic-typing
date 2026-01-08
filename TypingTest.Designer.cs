@@ -234,8 +234,8 @@ namespace Typing_Test
             this.tbType.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(25)))), ((int)(((byte)(24)))));
             this.tbType.ForeColor = System.Drawing.Color.White;
             this.tbType.Name = "tbType";
-            this.tbType.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
-            this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.tbType_KeyDown);
+            this.tbType.TextChanged += new System.EventHandler(this.TypeBar_TextChanged);
+            this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TypeBar_KeyDown);
             // 
             // tbTimer
             // 
@@ -1387,7 +1387,7 @@ namespace Typing_Test
             this.btnFullScreen.Image = global::Typing_Test.Properties.Resources.fullscreen;
             this.btnFullScreen.Name = "btnFullScreen";
             this.btnFullScreen.TabStop = false;
-            this.btnFullScreen.Click += new System.EventHandler(this.pictureBox2_Click);
+            this.btnFullScreen.Click += new System.EventHandler(this.btnFullScreen_Click);
             // 
             // btnSettings
             // 
@@ -1396,7 +1396,7 @@ namespace Typing_Test
             this.btnSettings.Image = global::Typing_Test.Properties.Resources.setting;
             this.btnSettings.Name = "btnSettings";
             this.btnSettings.TabStop = false;
-            this.btnSettings.Click += new System.EventHandler(this.pictureBox1_Click);
+            this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
             // 
             // sbtnMode
             // 
@@ -1464,7 +1464,7 @@ namespace Typing_Test
             this.Load += new System.EventHandler(this.Form1_Load);
             this.Shown += new System.EventHandler(this.Form1_Shown);
             this.BackColorChanged += new System.EventHandler(this.Form1_BackColorChanged);
-            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.Form1_KeyDown_1);
+            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.Form1_KeyDown);
             this.Resize += new System.EventHandler(this.Form1_Resize);
             this.tabResult.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).EndInit();

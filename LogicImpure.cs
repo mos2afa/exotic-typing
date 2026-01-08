@@ -9,39 +9,10 @@ namespace Typing_Test
 {
     public partial class TypingTest
     {
-        static short NumberOfSeconds = 15;
-
-        static short NumberOfWords = 1000;
-
-        string[] AllLanguageWords;
-
-        string[] CurrentWords = new string[NumberOfWords];
-
-        public bool IsTestCompleted = false;
-
-        Keys NextKey
-        {
-            get
-            {
-                if(AreAllWordsTyped()) return Keys.None;
-
-                if (tbType.Text.Length >= CurrentWord.Length)
-                    return Keys.Space;
-
-                return (Keys)char.ToUpper(CurrentWord[tbType.Text.Length]);
-            }
-        }
-
-        Keys CurrentKey
-        {
-            get; set;
-        } = Keys.None;
-
         private bool IsCurrentWordTypedCorrectly()
         {
-            return tbType.Text == CurrentWord;
+            return tbType.Text.Equals(CurrentWord);
         }
-
 
         private void RestartWords()
         {
@@ -121,8 +92,6 @@ namespace Typing_Test
             }
         }
 
-
-
         private void tbTypeTextChanged()
         {
             if(settings.Keyboard == Keyboard.Next)
@@ -185,8 +154,6 @@ namespace Typing_Test
             }
         }
 
-        int IndexOfFirstCharOfCurrentWord = 0;
-
         private void SetPrevWordColor(Color color)
         {
             rtbWords.Select(IndexOfFirstCharOfCurrentWord, CurrentWord.Length);
@@ -207,30 +174,6 @@ namespace Typing_Test
                 rtbWords.SelectionColor = color(settings.CurrentWordColor);
             }
         }        
-
-        private void ChangeCurrentLanguage(string Name)
-        {
-            string SelectedLanguage = Languages.GetLanguageWords(Name);
-            AllLanguageWords = SelectedLanguage.Split(' ');
-            RestartWords();
-        }
-
-        TimeSpan SecondsCounter = TimeSpan.Zero;
-        Stopwatch stopwatch = new Stopwatch();
-        private string CurrentWord
-        {
-            get
-            {
-                if (Test.CurrentWordCounter >= NumberOfWords) return "";
-                return CurrentWords[Test.CurrentWordCounter];
-            }
-        }
-
-        private int CorrectStrokesInCurrentWord
-        {
-            get { return Logic.NumberOfCorrectStrokes(tbType.Text, CurrentWord); }
-        }
-
 
         private double CalcWPMForCurrentTest(bool raw = false)
         {
@@ -254,10 +197,6 @@ namespace Typing_Test
             else
                 return Logic.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
         }
-
-
-
-        double Diff_WPM = -1;
 
         private void ShowResults()
         {
@@ -308,7 +247,6 @@ namespace Typing_Test
 
             NumberOfSeconds = selected_btn;
 
-            CurrentBtn = selected_btn;
             sbtnTimeModes.Select(selected_btn.ToString());
             sbtnTimeModes.SelectedColor = color(settings.SelectColor);
 
@@ -331,7 +269,6 @@ namespace Typing_Test
 
             IsTestCompleted = false;
 
-            CurrentBtn = selected_btn;
             sbtnWordsModes.Select(selected_btn.ToString());
             sbtnWordsModes.SelectedColor = color(settings.SelectColor);
 
@@ -371,7 +308,6 @@ namespace Typing_Test
             tbLiveWPM.Text = "";
             tbWordsCounter.Text = "";
         }
-
 
         private void UpdateTestTimer()
         {

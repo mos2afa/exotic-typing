@@ -12,49 +12,100 @@ namespace Typing_Test
 {
     public partial class TypingTest
     {
-        int CurrentBtn;
-
-        public AppSettings settings;
-
-        private void LoadFirstTime()
+        private void LoadSettings(AppSettings settings)
         {
-            CurrentBtn = 15;
+            LoadColorsSettings(settings);
 
-            InitializeKeyboardDictionary();
+            UpdateSelectionColorButtons();
 
-            if (!File.Exists(Global.LocalAppDataDbPath))
+            pnlKeyboard.Visible = settings.Keyboard != Keyboard.Off;
+            sbtnKeyboard.Select(settings.Keyboard.ToString());
+
+            tbLiveWPM.Visible = settings.LiveWPM;
+            sbtnLiveWPM.Select(settings.LiveWPM ? "On" : "Off");
+
+            sbtnQuickRestart.Select(settings.QuickRestart.ToString());
+
+            if (settings.QuickRestart != QuickRestart.Off)
+                btnRestart.Hide();
+
+            sbtnTypeBarVisible.Select(settings.TypeBarVisible ? "On" : "Off");
+
+            if (settings.TypeBarVisible)
+                tbType.Location = new Point(btnRestart.Location.X - tbType.Size.Width - 5, btnRestart.Location.Y);
+            else
+                tbType.Location = new Point(-1000, -1000);
+            
+            sbtnMode.SelectedColor = color(settings.SelectColor);
+            sbtnWordsModes.SelectedColor = color(settings.SelectColor);
+            sbtnTimeModes.SelectedColor = color(settings.SelectColor);
+
+            LoadWindowStateSettings(settings);
+
+            LoadFormBorderStyleSettings(settings);
+
+            cbLanguage.SelectedItem = settings.SelectedLanguage;
+        }
+
+        private void UpdateSettingsObject(AppSettings settings)
+        {
+            settings.FormBackColor = color(this.BackColor);
+            settings.FontColor = color(rtbWords.ForeColor);
+            settings.TypeBarColor = color(tbType.ForeColor);
+            settings.CountersColor = color(tbTimer.ForeColor);
+
+            settings.WindowState = this.WindowState; // Normal, Maximized, Minimized
+            settings.FormBorderStyle = this.FormBorderStyle; // None, Fixed3D
+
+            settings.SelectedLanguage = cbLanguage.SelectedItem.ToString();
+        }
+
+        private void LoadColorsSettings(AppSettings settings)
+        {
+            this.BackColor = color(settings.FormBackColor);
+            rtbWords.ForeColor = color(settings.FontColor);
+            tbType.ForeColor = color(settings.TypeBarColor);
+
+            tbLiveWPM.ForeColor = color(settings.CountersColor);
+        }
+
+        private void LoadWindowStateSettings(AppSettings settings)
+        {
+            this.WindowState = settings.WindowState;
+        }
+
+        private void LoadFormBorderStyleSettings(AppSettings settings)
+        {
+            if (settings.FormBorderStyle == FormBorderStyle.Fixed3D)
             {
-                File.Copy(Global.Clean_DB_Path, Global.LocalAppDataDbPath);
+                this.FormBorderStyle = FormBorderStyle.Fixed3D;
             }
-
-            Languages.GetAllLanguageNames().ForEach(L => cbLanguage.Items.Add(L));
-
-            if (!File.Exists(Global.JsonSettingsPath))
+            else if (settings.FormBorderStyle == FormBorderStyle.None)
             {
-                settings = AppSettings.DefaultValues();
-                using (File.Create(Global.JsonSettingsPath)) { };
-                AppSettings.SaveToFile(settings);
+                this.WindowState = FormWindowState.Normal; // If this line be removed, there would be a glitch.
+                this.FormBorderStyle = FormBorderStyle.None;
+                this.WindowState = FormWindowState.Maximized;
+                rtbWords.ZoomFactor += 0.25f;
             }
+        }
 
-            settings = AppSettings.LoadFromFile();
+        private void ChangeCurrentLanguage(string Name)
+        {
+            string SelectedLanguage = Languages.GetLanguageWords(Name);
+            AllLanguageWords = SelectedLanguage.Split(' ');
+            RestartWords();
+        }
 
-            LoadSettings(settings);
-
-
-            tabs.SelectTab(tabTyping);
-
-            ChangeSomeColorsAccordingToFormBackColor();
+        private void OpenSettingsIfNotOpened()
+        {
+            if (tabs.SelectedTab == tabSettings)
+                return;
 
             ResetTest();
 
-            sbtnTimeModes.Select("15");
-            sbtnMode.SelectedColor = color(settings.SelectColor);
+            tabs.SelectTab(tabSettings);
 
-            CustomizeToolTip();
-
-            CheckCapsLock();
-
-            UpdateColorButtons();
+            flpnlSettings.AutoScrollPosition = new Point(0, 0);
         }
 
         private void UpdateColorButtons()
@@ -88,7 +139,6 @@ namespace Typing_Test
 
             sbtnTimeModes.BringToFront();
 
-            CurrentBtn = 15;
             ChangeNumberOfSeconds(15);
         }
 
@@ -109,7 +159,6 @@ namespace Typing_Test
 
             sbtnWordsModes.BringToFront();
 
-            CurrentBtn = 10;
             ChangeNumberOfWords(10);
         }
 
@@ -120,7 +169,6 @@ namespace Typing_Test
 
             ResetTest();
         }
-
 
         private bool ImportSettingsFromClipBoard()
         {
@@ -153,77 +201,10 @@ namespace Typing_Test
             Clipboard.SetText(jsonString);
         }
 
-        private void lbChangeFormBackColor_Click(object sender, EventArgs e)
-        {
-            settings.FormBackColor = color(clrbtnBack.SelectedColor);
-            this.BackColor = clrbtnBack.SelectedColor ;
-        }
-
-        private void lbChangertbWordsForeColor_Click(object sender, EventArgs e)
-        {
-            rtbWords.ForeColor = clrbtnFont.SelectedColor;
-            settings.FontColor = color(rtbWords.ForeColor);
-
-            SetFirstWordColor();
-        }
-
-        private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
-        {
-            settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
-
-            SetFirstWordColor();
-        }
-
-        private void lbChangeCorrectWordColor_Click(object sender, EventArgs e)
-        {
-            settings.CorrectWordColor = color(clrbtnCorrectWord.SelectedColor);
-        }
-
-        private void lbChangeWrongWordColor_Click(object sender, EventArgs e)
-        {
-            settings.WrongWordColor = color(clrbtnWrongWord.SelectedColor);
-        }
-
-        private void lbChangetbTypeForeColor_Click(object sender, EventArgs e)
-        {
-            tbType.ForeColor = clrbtnTypeBarFont.SelectedColor;
-            settings.TypeBarColor = color(tbType.ForeColor);
-        }
-
-        private void lbChangeCountersColor_Click(object sender, EventArgs e)
-        {
-            tbLiveWPM.ForeColor = clrbtnCounters.SelectedColor;
-            settings.CountersColor = color(tbLiveWPM.ForeColor);
-        }
-        private void UpdateSelectionColorButtons()
-        {
-            if (Test.IsTimeMode())
-            {
-                sbtnMode.SelectedColor = color(settings.SelectColor);
-                sbtnTimeModes.SelectedColor = color(settings.SelectColor);
-            }
-            else
-            {
-                sbtnMode.SelectedColor = color(settings.SelectColor);
-                sbtnWordsModes.SelectedColor = color(settings.SelectColor);
-            }
-        }
-
-        private void clrbtnKeyhighlight_Click(object sender, EventArgs e)
-        {
-            settings.KeyHighlightColor = color(clrbtnKeyhighlight.SelectedColor);
-        }
-
-        private void lbChangeSelectColor_Click(object sender, EventArgs e)
-        {
-            settings.SelectColor = color(clrbtnSelect.SelectedColor);
-
-            UpdateSelectionColorButtons();
-        }
-
-        // Override to process key commands for quick restart functionality
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
         {
+            // Override to process key commands for quick restart functionality
+
             const int WM_KEYDOWN = 0x100;
 
             bool isRepeat = ((msg.LParam.ToInt32() >> 30) & 1) == 1;
@@ -269,6 +250,49 @@ namespace Typing_Test
                 rtbCapsLock.Show();
             else
                 rtbCapsLock.Hide();
+        }
+
+        private void InitializeKeyboardDictionary()
+        {
+            KeyboardDictionary.Add(Keys.Space, lbSpace);
+
+            KeyboardDictionary.Add(Keys.A, lbA);
+            KeyboardDictionary.Add(Keys.B, lbB);
+            KeyboardDictionary.Add(Keys.C, lbC);
+            KeyboardDictionary.Add(Keys.D, lbD);
+            KeyboardDictionary.Add(Keys.E, lbE);
+            KeyboardDictionary.Add(Keys.F, lbF);
+            KeyboardDictionary.Add(Keys.G, lbG);
+            KeyboardDictionary.Add(Keys.H, lbH);
+            KeyboardDictionary.Add(Keys.I, lbI);
+            KeyboardDictionary.Add(Keys.J, lbJ);
+            KeyboardDictionary.Add(Keys.K, lbK);
+            KeyboardDictionary.Add(Keys.L, lbL);
+            KeyboardDictionary.Add(Keys.M, lbM);
+            KeyboardDictionary.Add(Keys.N, lbN);
+            KeyboardDictionary.Add(Keys.O, lbO);
+            KeyboardDictionary.Add(Keys.P, lbP);
+            KeyboardDictionary.Add(Keys.Q, lbQ);
+            KeyboardDictionary.Add(Keys.R, lbR);
+            KeyboardDictionary.Add(Keys.S, lbS);
+            KeyboardDictionary.Add(Keys.T, lbT);
+            KeyboardDictionary.Add(Keys.U, lbU);
+            KeyboardDictionary.Add(Keys.V, lbV);
+            KeyboardDictionary.Add(Keys.W, lbW);
+            KeyboardDictionary.Add(Keys.X, lbX);
+            KeyboardDictionary.Add(Keys.Y, lbY);
+            KeyboardDictionary.Add(Keys.Z, lbZ);
+
+            KeyboardDictionary.Add(Keys.Oemcomma, lbComma);
+            KeyboardDictionary.Add(Keys.OemPeriod, lbPeriod);
+            KeyboardDictionary.Add(Keys.OemQuestion, lbSlash);
+
+            KeyboardDictionary.Add(Keys.OemSemicolon, lbSemiColon);
+            KeyboardDictionary.Add(Keys.OemQuotes, lbQuote);
+
+            KeyboardDictionary.Add(Keys.OemOpenBrackets, lbOpenBracket);
+            KeyboardDictionary.Add(Keys.OemCloseBrackets, lbCloseBracket);
+
         }
     }
 }
