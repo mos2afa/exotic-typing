@@ -8,8 +8,7 @@ using System.Windows.Forms;
 namespace Typing_Test
 {
     public enum QuickRestart { Off,Tab,Enter}
-
-    public enum Keyboard { Off,Static,React,Next}
+    public enum KeyboardState { Off,Static,React,Next}
 
     public class AppSettings
     {
@@ -34,19 +33,16 @@ namespace Typing_Test
         public bool LiveWPM { get; set; }
 
         
-        public Keyboard Keyboard { get; set; }
+        public KeyboardState KeyboardState { get; set; }
         public QuickRestart QuickRestart { get; set; }
 
 
         public static Color color(string HtmlColor)
-        {
-            return ColorTranslator.FromHtml(HtmlColor);
-        }
-
+        => ColorTranslator.FromHtml(HtmlColor);
+        
         public static string color(Color objectColor)
-        {
-            return ColorTranslator.ToHtml(objectColor);
-        }
+        => ColorTranslator.ToHtml(objectColor);
+        
 
         public static Color InvertColor(Color originalColor)
         {
@@ -67,7 +63,7 @@ namespace Typing_Test
                 CorrectWordColor = color(Color.Green),
                 WrongWordColor = color(Color.Red),
                 SelectColor = color(Color.DodgerBlue),
-                TypeBarColor = color(Color.White),
+                TypeBarColor = color(Color.DodgerBlue),
                 CountersColor = color(Color.DodgerBlue),
                 KeyHighlightColor = color(Color.DodgerBlue),
 
@@ -76,7 +72,7 @@ namespace Typing_Test
                 WindowState = FormWindowState.Maximized,
                 FormBorderStyle = FormBorderStyle.Fixed3D,
 
-                Keyboard = Keyboard.Next,
+                KeyboardState = KeyboardState.Next,
                 TypeBarVisible = true,
                 LiveWPM = true,
 

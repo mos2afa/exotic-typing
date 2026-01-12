@@ -62,7 +62,7 @@ namespace Typing_Test
 
         private void TypeBar_KeyDown(object sender, KeyEventArgs e)
         {
-            if (settings.Keyboard == Keyboard.React && KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
+            if (settings.KeyboardState == KeyboardState.React && KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
             {
                 HighLightReactCharacter(label);
             }
@@ -260,9 +260,9 @@ namespace Typing_Test
         }
         private void sbtnKeyboard_SelectedIndexChanged(object sender, EventArgs e)
         {
-            settings.Keyboard = (Keyboard)Enum.Parse(typeof(Keyboard), sbtnKeyboard.SelectedItem);
+            settings.KeyboardState = (KeyboardState)Enum.Parse(typeof(KeyboardState), sbtnKeyboard.SelectedItem);
 
-            pnlKeyboard.Visible = settings.Keyboard != Keyboard.Off;
+            pnlKeyboard.Visible = settings.KeyboardState != KeyboardState.Off;
         }
 
         #endregion

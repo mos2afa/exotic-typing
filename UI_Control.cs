@@ -1,16 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Data;
-using System.Drawing;
-using System.IO;
-using System.Text.Json;
-using System.Windows;
+﻿using System.Drawing;
 using System.Windows.Forms;
 using Size = System.Drawing.Size;
 using Point = System.Drawing.Point;
 using System.Linq;
 using static Typing_Test.AppSettings;
-using System.Net.Configuration;
 
 namespace Typing_Test
 {

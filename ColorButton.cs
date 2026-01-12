@@ -8,6 +8,8 @@ namespace CustomControls
 {
     public class ColorButton : Button
     {
+        static ColorDialog cdChangeColor = new ColorDialog();
+
         private Color _selectedColor = Color.DodgerBlue;
         private float _colorBoxRatio = 0.25f;
 
@@ -74,8 +76,8 @@ namespace CustomControls
 
         private Color UpdateColor(Color initialColor)
         {
-            ColorDialog cdChangeColor = new ColorDialog();
             cdChangeColor.Color = initialColor;
+            cdChangeColor.FullOpen = true;
 
             if (cdChangeColor.ShowDialog() == DialogResult.OK)
             {

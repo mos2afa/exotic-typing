@@ -939,14 +939,23 @@
   <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="cbLanguage.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Popup</value>
+  </data>
   <data name="cbLanguage.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 28.2pt</value>
   </data>
   <data name="cbLanguage.IntegralHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
+  <data name="cbLanguage.ItemHeight" type="System.Int32, mscorlib">
+    <value>54</value>
+  </data>
   <data name="cbLanguage.Location" type="System.Drawing.Point, System.Drawing">
     <value>72, 108</value>
+  </data>
+  <data name="cbLanguage.MaxDropDownItems" type="System.Int32, mscorlib">
+    <value>10</value>
   </data>
   <data name="cbLanguage.Size" type="System.Drawing.Size, System.Drawing">
     <value>451, 62</value>
@@ -986,6 +995,9 @@
   </data>
   <data name="&gt;&gt;pnlLanguage.ZOrder" xml:space="preserve">
     <value>0</value>
+  </data>
+  <data name="clrbtnKeyhighlight.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <data name="clrbtnKeyhighlight.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
@@ -1062,6 +1074,9 @@
   <data name="clrbtnBack.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="clrbtnBack.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="clrbtnBack.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
@@ -1075,7 +1090,7 @@
     <value>0, 0, 112, 0</value>
   </data>
   <data name="clrbtnBack.Size" type="System.Drawing.Size, System.Drawing">
-    <value>451, 65</value>
+    <value>451, 69</value>
   </data>
   <data name="clrbtnBack.TabIndex" type="System.Int32, mscorlib">
     <value>15</value>
@@ -1097,6 +1112,9 @@
   </data>
   <data name="&gt;&gt;clrbtnBack.ZOrder" xml:space="preserve">
     <value>2</value>
+  </data>
+  <data name="clrbtnCounters.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <data name="clrbtnCounters.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
@@ -1137,6 +1155,9 @@
   <data name="clrbtnTypeBarFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="clrbtnTypeBarFont.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="clrbtnTypeBarFont.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
@@ -1175,6 +1196,9 @@
   </data>
   <data name="clrbtnWrongWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
+  </data>
+  <data name="clrbtnWrongWord.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <data name="clrbtnWrongWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
@@ -1215,6 +1239,9 @@
   <data name="clrbtnCorrectWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="clrbtnCorrectWord.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="clrbtnCorrectWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
@@ -1253,6 +1280,9 @@
   </data>
   <data name="clrbtnCurrentWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
+  </data>
+  <data name="clrbtnCurrentWord.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <data name="clrbtnCurrentWord.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
@@ -1293,6 +1323,9 @@
   <data name="clrbtnFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="clrbtnFont.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="clrbtnFont.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
@@ -1331,6 +1364,9 @@
   </data>
   <data name="clrbtnSelect.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
+  </data>
+  <data name="clrbtnSelect.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <data name="clrbtnSelect.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
@@ -1725,6 +1761,9 @@
   <data name="lbExportSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="lbExportSettings.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="lbExportSettings.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
@@ -1758,6 +1797,9 @@
   <data name="lbResetDefaultSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="lbResetDefaultSettings.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
   <data name="lbResetDefaultSettings.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
@@ -1790,6 +1832,9 @@
   </data>
   <data name="lbImportSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
+  </data>
+  <data name="lbImportSettings.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
   </data>
   <data name="lbImportSettings.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>

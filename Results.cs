@@ -14,7 +14,6 @@ namespace Typing_Test
 
         public static enMode Mode { get; set; }
         public static double WPM { get; set; }
-
         public static double RawWPM { get; set; }
         public static double Accuracy { get; set; } 
         public static double DurationSeconds { get; set; } 
@@ -24,13 +23,13 @@ namespace Typing_Test
         public static int WrongStrokes { get; set; }
         public static DateTime TestDate { get; set; }
 
-        public static int CurrentWordCounter { get; set; }
 
         static Test()
         {
             Language = "English";
 
             Mode = enMode.Time15;
+
             WPM = 0.0;
             RawWPM = 0.0;
             Accuracy = 0.0;
@@ -39,9 +38,8 @@ namespace Typing_Test
             WrongStrokes = 0;
             CorrectStrokes = 0;
             WrongWords = 0;
-            TestDate = DateTime.Now;
 
-            CurrentWordCounter = 0;
+            TestDate = DateTime.Now;
         }
 
         public static bool IsTimeMode()

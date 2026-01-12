@@ -18,8 +18,8 @@ namespace Typing_Test
 
             UpdateSelectionColorButtons();
 
-            pnlKeyboard.Visible = settings.Keyboard != Keyboard.Off;
-            sbtnKeyboard.Select(settings.Keyboard.ToString());
+            pnlKeyboard.Visible = settings.KeyboardState != KeyboardState.Off;
+            sbtnKeyboard.Select(settings.KeyboardState.ToString());
 
             tbLiveWPM.Visible = settings.LiveWPM;
             sbtnLiveWPM.Select(settings.LiveWPM ? "On" : "Off");

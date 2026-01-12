@@ -24,9 +24,11 @@ namespace Typing_Test
 
         string[] CurrentWords = new string[NumberOfWords];
 
-        public bool IsTestCompleted = false;
+        bool IsTestCompleted = false;
 
-        int IndexOfFirstCharOfCurrentWord = 0;
+        int Index_CurrentWord = 0;
+
+        int Index_FirstCharOfCurrentWord = 0;
 
         TimeSpan SecondsCounter = TimeSpan.Zero;
         Stopwatch stopwatch = new Stopwatch();
@@ -41,12 +43,12 @@ namespace Typing_Test
         {
             get
             {
-                if (Test.CurrentWordCounter >= NumberOfWords) return "";
-                return CurrentWords[Test.CurrentWordCounter];
+                if (Index_CurrentWord >= NumberOfWords) return "";
+                return CurrentWords[Index_CurrentWord];
             }
         }
         private int CorrectStrokesInCurrentWord
-        => Logic.NumberOfCorrectStrokes(tbType.Text, CurrentWord); 
+        => Logic.NumberOfCorrectStrokes(tbType.Text, CurrentWord);
 
         Keys NextKey
         {
@@ -79,8 +81,7 @@ namespace Typing_Test
             if (!File.Exists(Global.JsonSettingsPath))
             {
                 settings = AppSettings.DefaultValues();
-                using (File.Create(Global.JsonSettingsPath)) { }
-                ;
+                using (File.Create(Global.JsonSettingsPath)) { };
                 AppSettings.SaveToFile(settings);
             }
 
