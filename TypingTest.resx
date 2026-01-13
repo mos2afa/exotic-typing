@@ -2434,7 +2434,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbCloseBracket.Location" type="System.Drawing.Point, System.Drawing">
-    <value>563, 6</value>
+    <value>573, 6</value>
   </data>
   <data name="lbCloseBracket.Size" type="System.Drawing.Size, System.Drawing">
     <value>23, 36</value>
@@ -2470,7 +2470,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbOpenBracket.Location" type="System.Drawing.Point, System.Drawing">
-    <value>524, 6</value>
+    <value>534, 6</value>
   </data>
   <data name="lbOpenBracket.Size" type="System.Drawing.Size, System.Drawing">
     <value>23, 36</value>
@@ -2506,7 +2506,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>469, 6</value>
+    <value>479, 6</value>
   </data>
   <data name="lbP.Size" type="System.Drawing.Size, System.Drawing">
     <value>39, 42</value>
@@ -2542,7 +2542,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbO.Location" type="System.Drawing.Point, System.Drawing">
-    <value>414, 6</value>
+    <value>424, 6</value>
   </data>
   <data name="lbO.Size" type="System.Drawing.Size, System.Drawing">
     <value>39, 42</value>
@@ -2578,7 +2578,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbI.Location" type="System.Drawing.Point, System.Drawing">
-    <value>372, 6</value>
+    <value>382, 6</value>
   </data>
   <data name="lbI.Size" type="System.Drawing.Size, System.Drawing">
     <value>26, 42</value>
@@ -2614,7 +2614,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbU.Location" type="System.Drawing.Point, System.Drawing">
-    <value>317, 6</value>
+    <value>327, 6</value>
   </data>
   <data name="lbU.Size" type="System.Drawing.Size, System.Drawing">
     <value>39, 42</value>
@@ -2650,7 +2650,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbY.Location" type="System.Drawing.Point, System.Drawing">
-    <value>264, 6</value>
+    <value>274, 6</value>
   </data>
   <data name="lbY.Size" type="System.Drawing.Size, System.Drawing">
     <value>37, 42</value>
@@ -2686,7 +2686,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbT.Location" type="System.Drawing.Point, System.Drawing">
-    <value>220, 6</value>
+    <value>230, 6</value>
   </data>
   <data name="lbT.Size" type="System.Drawing.Size, System.Drawing">
     <value>28, 42</value>
@@ -2722,7 +2722,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbR.Location" type="System.Drawing.Point, System.Drawing">
-    <value>174, 6</value>
+    <value>184, 6</value>
   </data>
   <data name="lbR.Size" type="System.Drawing.Size, System.Drawing">
     <value>30, 42</value>
@@ -2758,7 +2758,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbE.Location" type="System.Drawing.Point, System.Drawing">
-    <value>119, 6</value>
+    <value>129, 6</value>
   </data>
   <data name="lbE.Size" type="System.Drawing.Size, System.Drawing">
     <value>39, 42</value>
@@ -2794,7 +2794,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbW.Location" type="System.Drawing.Point, System.Drawing">
-    <value>58, 6</value>
+    <value>68, 6</value>
   </data>
   <data name="lbW.Size" type="System.Drawing.Size, System.Drawing">
     <value>45, 42</value>
@@ -2830,7 +2830,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbQ.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 6</value>
+    <value>13, 6</value>
   </data>
   <data name="lbQ.Size" type="System.Drawing.Size, System.Drawing">
     <value>39, 42</value>
