@@ -1,5 +1,4 @@
 ﻿using ClosedXML.Excel;
-using DocumentFormat.OpenXml.Math;
 using System;
 using System.Data;
 using System.Data.SQLite;
@@ -7,78 +6,9 @@ using System.IO;
 
 namespace Typing_Test
 {
-    public enum enMode { Words10 = 10, Words25 = 25, Words50 = 50, Words100 = 100, Time15 = 15,Time30 = 30,Time60 = 60,Time120 = 120};
-
-    public static class Test
+    public static class TestRepository
     {
-        public static string Language { get; set; }
-
-        public static enMode Mode { get; set; }
-        public static double WPM { get; set; }
-        public static double RawWPM { get; set; }
-        public static double Accuracy { get; set; } 
-        public static double DurationSeconds { get; set; } 
-        public static int CorrectWords { get; set; } 
-        public static int WrongWords { get; set; }
-        public static int CorrectStrokes { get; set; }
-        public static int WrongStrokes { get; set; }
-        public static DateTime TestDate { get; set; }
-
-
-        static Test()
-        {
-            Language = "English";
-
-            Mode = enMode.Time15;
-
-            WPM = 0.0;
-            RawWPM = 0.0;
-            Accuracy = 0.0;
-            DurationSeconds = 0.0;
-            CorrectWords = 0;
-            WrongStrokes = 0;
-            CorrectStrokes = 0;
-            WrongWords = 0;
-
-            TestDate = DateTime.Now;
-        }
-
-        public static bool IsTimeMode()
-        {
-            return Mode.ToString().Contains("Time");
-        }
-
-        public static bool IsWordsMode()
-        {
-            return !IsTimeMode();
-        }
-
-        public static void CreateTableIfNotExists()
-        {
-            using (var conn = new SQLiteConnection(Global.ConnectionString))
-            {
-                conn.Open();
-                var cmd = conn.CreateCommand();
-                cmd.CommandText = @"
-            CREATE TABLE IF NOT EXISTS TypingTests (
-                Id INTEGER PRIMARY KEY AUTOINCREMENT,
-                Language TEXT,
-                Mode TEXT,
-                WPM REAL,
-                RawWPM REAL,
-                Accuracy REAL,
-                DurationSeconds REAL,
-                CorrectWords INTEGER,
-                WrongWords INTEGER,
-                CorrectStrokes INTEGER,
-                WrongStrokes INTEGER,
-                TestDate DATETIME
-            );";
-                cmd.ExecuteNonQuery();
-            }
-        }
-
-        public static void AddResult()
+        public static void AddTest(TestInfo Test)
         {
             using (var conn = new SQLiteConnection(Global.ConnectionString))
             {
@@ -86,22 +16,22 @@ namespace Typing_Test
 
                 var insertCmd = conn.CreateCommand();
                 insertCmd.CommandText = @"
-            INSERT INTO TypingTests
-            (Language,Mode,WPM,RawWPM, Accuracy, DurationSeconds, CorrectWords, WrongWords, CorrectStrokes, WrongStrokes, TestDate)
-            VALUES
-            (@Language,@Mode, @WPM,@RawWPM, @Accuracy, @DurationSeconds, @CorrectWords, @WrongWords, @CorrectStrokes, @WrongStrokes, @TestDate);";
+                INSERT INTO TypingTests
+                (Language,Mode,WPM,RawWPM, Accuracy, DurationSeconds, CorrectWords, WrongWords, CorrectStrokes, WrongStrokes, TestDate)
+                VALUES
+                (@Language,@Mode, @WPM,@RawWPM, @Accuracy, @DurationSeconds, @CorrectWords, @WrongWords, @CorrectStrokes, @WrongStrokes, @TestDate);";
 
-                insertCmd.Parameters.AddWithValue("@Language", Language);
-                insertCmd.Parameters.AddWithValue("@Mode",Mode.ToString());
-                insertCmd.Parameters.AddWithValue("@WPM", WPM);
-                insertCmd.Parameters.AddWithValue("@RawWPM", RawWPM);
-                insertCmd.Parameters.AddWithValue("@Accuracy", Accuracy);
-                insertCmd.Parameters.AddWithValue("@DurationSeconds", DurationSeconds);
-                insertCmd.Parameters.AddWithValue("@CorrectWords", CorrectWords);
-                insertCmd.Parameters.AddWithValue("@WrongWords", WrongWords);
-                insertCmd.Parameters.AddWithValue("@CorrectStrokes", CorrectStrokes);
-                insertCmd.Parameters.AddWithValue("@WrongStrokes", WrongStrokes);
-                insertCmd.Parameters.AddWithValue("@TestDate", TestDate);
+                insertCmd.Parameters.AddWithValue("@Language", Test.Language);
+                insertCmd.Parameters.AddWithValue("@Mode", Test.Mode.ToString());
+                insertCmd.Parameters.AddWithValue("@WPM", Test.WPM);
+                insertCmd.Parameters.AddWithValue("@RawWPM", Test.RawWPM);
+                insertCmd.Parameters.AddWithValue("@Accuracy", Test.Accuracy);
+                insertCmd.Parameters.AddWithValue("@DurationSeconds", Test.DurationSeconds);
+                insertCmd.Parameters.AddWithValue("@CorrectWords", Test.CorrectWords);
+                insertCmd.Parameters.AddWithValue("@WrongWords", Test.WrongWords);
+                insertCmd.Parameters.AddWithValue("@CorrectStrokes", Test.CorrectStrokes);
+                insertCmd.Parameters.AddWithValue("@WrongStrokes", Test.WrongStrokes);
+                insertCmd.Parameters.AddWithValue("@TestDate", Test.TestDate);
 
                 insertCmd.ExecuteNonQuery();
 
@@ -109,7 +39,7 @@ namespace Typing_Test
             }
         }
 
-        public static double GetMaxWPM(string LanguageName,enMode Mode)
+        public static double GetMaxWPM(string LanguageName, enMode Mode)
         {
             using (var conn = new SQLiteConnection(Global.ConnectionString))
             {
@@ -123,7 +53,7 @@ namespace Typing_Test
             }
         }
 
-        public static (double,double) GetMaxWPMAndHisAccuracy(string LanguageName, enMode Mode)
+        public static (double, double) GetMaxWPMAndHisAccuracy(string LanguageName, enMode Mode)
         {
             double WPM = 0, Accuracy = 0;
 
@@ -133,7 +63,7 @@ namespace Typing_Test
                     LIMIT 1";
 
             var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command,conn);
+            var cmd = new SQLiteCommand(command, conn);
 
             cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
             cmd.Parameters.AddWithValue("@Mode", Mode.ToString());
@@ -158,7 +88,7 @@ namespace Typing_Test
         /// Limit = Number of last tests to include,<br/>
         /// -1 for overall.
         /// </summary>
-        public static double GetAverageWPM(string LanguageName,int Limit = -1)
+        public static double GetAverageWPM(string LanguageName, int Limit = -1)
         {
             double AvgWPM = 0.0;
 
@@ -311,6 +241,31 @@ namespace Typing_Test
         {
             DropTypingTestsResultsTable();
             CreateTableIfNotExists();
+        }
+
+        public static void CreateTableIfNotExists()
+        {
+            using (var conn = new SQLiteConnection(Global.ConnectionString))
+            {
+                conn.Open();
+                var cmd = conn.CreateCommand();
+                cmd.CommandText = @"
+            CREATE TABLE IF NOT EXISTS TypingTests (
+                Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                Language TEXT,
+                Mode TEXT,
+                WPM REAL,
+                RawWPM REAL,
+                Accuracy REAL,
+                DurationSeconds REAL,
+                CorrectWords INTEGER,
+                WrongWords INTEGER,
+                CorrectStrokes INTEGER,
+                WrongStrokes INTEGER,
+                TestDate DATETIME
+            );";
+                cmd.ExecuteNonQuery();
+            }
         }
 
         private static void DropTypingTestsResultsTable()

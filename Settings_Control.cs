@@ -93,7 +93,7 @@ namespace Typing_Test
         {
             string SelectedLanguage = Languages.GetLanguageWords(Name);
             AllLanguageWords = SelectedLanguage.Split(' ');
-            RestartWords();
+            ResetTest();
         }
 
         private void OpenSettingsIfNotOpened()
@@ -110,64 +110,15 @@ namespace Typing_Test
 
         private void UpdateColorButtons()
         {
-            clrbtnBack.SelectedColor = color(settings.FormBackColor);
-            clrbtnFont.SelectedColor = color(settings.FontColor);
-            clrbtnTypeBarFont.SelectedColor = color(settings.TypeBarColor);
-            clrbtnCurrentWord.SelectedColor = color(settings.CurrentWordColor);
-            clrbtnCorrectWord.SelectedColor = color(settings.CorrectWordColor);
-            clrbtnWrongWord.SelectedColor = color(settings.WrongWordColor);
-            clrbtnCounters.SelectedColor = color(settings.CountersColor);
-            clrbtnSelect.SelectedColor = color(settings.SelectColor);
-            clrbtnKeyhighlight.SelectedColor = color(settings.KeyHighlightColor);
-        }
-
-        private void PerformBtnTimeClick()
-        {
-            if (Test.IsTimeMode()) return;
-
-            Test.Mode = enMode.Time15;
-
-            sbtnMode.Select("time");
-
-            tbTimer.Show();
-            tbWordsCounter.Hide();
-
-            NumberOfWords = 1000;
-            CurrentWords = new string[NumberOfWords];
-
-            ResetTest();
-
-            sbtnTimeModes.BringToFront();
-
-            ChangeNumberOfSeconds(15);
-        }
-
-        private void PerformBtnWordsClick()
-        {
-            if (Test.IsWordsMode()) return;
-
-            Test.Mode = enMode.Words10;
-
-            sbtnMode.Select("words");
-
-            tbTimer.Hide();
-            tbWordsCounter.Show();
-
-            NumberOfSeconds = short.MaxValue;
-
-            ResetTest();
-
-            sbtnWordsModes.BringToFront();
-
-            ChangeNumberOfWords(10);
-        }
-
-        private void PerformBtnRestartClick()
-        {
-            IsTestCompleted = false;
-            tabs.SelectTab(tabTyping);
-
-            ResetTest();
+            clrbtnBack.SelectedColor = color(Settings.FormBackColor);
+            clrbtnFont.SelectedColor = color(Settings.FontColor);
+            clrbtnTypeBarFont.SelectedColor = color(Settings.TypeBarColor);
+            clrbtnCurrentWord.SelectedColor = color(Settings.CurrentWordColor);
+            clrbtnCorrectWord.SelectedColor = color(Settings.CorrectWordColor);
+            clrbtnWrongWord.SelectedColor = color(Settings.WrongWordColor);
+            clrbtnCounters.SelectedColor = color(Settings.CountersColor);
+            clrbtnSelect.SelectedColor = color(Settings.SelectColor);
+            clrbtnKeyhighlight.SelectedColor = color(Settings.KeyHighlightColor);
         }
 
         private bool ImportSettingsFromClipBoard()
@@ -176,11 +127,11 @@ namespace Typing_Test
 
             try
             {
-                settings = AppSettings.Deserialize(jsonString);
+                Settings = AppSettings.Deserialize(jsonString);
 
-                AppSettings.SaveToFile(settings);
+                AppSettings.SaveToFile(Settings);
 
-                LoadSettings(settings);
+                LoadSettings(Settings);
 
                 SetFirstWordColor();
 
@@ -194,9 +145,9 @@ namespace Typing_Test
 
         private void ExportSettingsFromClipBoard()
         {
-            UpdateSettingsObject(settings);
+            UpdateSettingsObject(Settings);
 
-            string jsonString = AppSettings.Serialize(settings);
+            string jsonString = AppSettings.Serialize(Settings);
 
             Clipboard.SetText(jsonString);
         }
@@ -210,8 +161,8 @@ namespace Typing_Test
             bool isRepeat = ((msg.LParam.ToInt32() >> 30) & 1) == 1;
 
             bool isValidKey =
-                (settings.QuickRestart == QuickRestart.Tab && keyData == Keys.Tab) ||
-                (settings.QuickRestart == QuickRestart.Enter && keyData == Keys.Enter);
+                (Settings.QuickRestart == QuickRestart.Tab && keyData == Keys.Tab) ||
+                (Settings.QuickRestart == QuickRestart.Enter && keyData == Keys.Enter);
 
             if (msg.Msg == WM_KEYDOWN && isValidKey && !isRepeat)
             {

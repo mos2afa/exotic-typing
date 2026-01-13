@@ -6,6 +6,9 @@ using Typing_Test;
 
 namespace CustomControls
 {
+    /// <summary>
+    /// Some functions are created using AI.
+    /// </summary>
     public class ColorButton : Button
     {
         static ColorDialog cdChangeColor = new ColorDialog();

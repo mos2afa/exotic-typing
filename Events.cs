@@ -42,8 +42,8 @@ namespace Typing_Test
 
         private void Form1_FormClosing(object sender, FormClosingEventArgs e)
         {
-            UpdateSettingsObject(settings);
-            AppSettings.SaveToFile(settings);
+            UpdateSettingsObject(Settings);
+            AppSettings.SaveToFile(Settings);
         }
 
         private void Form1_Shown(object sender, EventArgs e)
@@ -62,7 +62,7 @@ namespace Typing_Test
 
         private void TypeBar_KeyDown(object sender, KeyEventArgs e)
         {
-            if (settings.KeyboardState == KeyboardState.React && KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
+            if (Settings.KeyboardState == KeyboardState.React && KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
             {
                 HighLightReactCharacter(label);
             }
@@ -143,9 +143,9 @@ namespace Typing_Test
         {
             if (MessageBox.Show("Are you sure you want to reset settings to default?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
-                settings = AppSettings.DefaultValues();
-                AppSettings.SaveToFile(settings);
-                LoadSettings(settings);
+                Settings = AppSettings.DefaultValues();
+                AppSettings.SaveToFile(Settings);
+                LoadSettings(Settings);
                 UpdateColorButtons();
                 SetFirstWordColor();
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -158,7 +158,7 @@ namespace Typing_Test
         {
             if (MessageBox.Show("Are you sure you want to clear results?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
-                Test.ClearTypingTestsResultsTable();
+                TestRepository.ClearTypingTestsResultsTable();
                 dgvResults.DataSource = null;
                 MessageBox.Show("Results Are Clear Now.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
@@ -178,7 +178,7 @@ namespace Typing_Test
             if (sfdExportResultsToExcel.ShowDialog() == DialogResult.OK)
             {
                 Cursor = Cursors.WaitCursor;
-                Test.ExportTypingTestsToExcel(sfdExportResultsToExcel.FileName);
+                TestRepository.ExportTypingTestsToExcel(sfdExportResultsToExcel.FileName);
                 Cursor = Cursors.Default;
                 MessageBox.Show("Results exported to Excel successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
@@ -239,30 +239,30 @@ namespace Typing_Test
         {
             if (sbtnLiveWPM.SelectedItem == "On")
             {
-                settings.LiveWPM = true;
+                Settings.LiveWPM = true;
                 tbLiveWPM.Show();
             }
             else
             {
-                settings.LiveWPM = false;
+                Settings.LiveWPM = false;
                 tbLiveWPM.Hide();
             }
         }
 
         private void sbtnQuickRestart_SelectedIndexChanged(object sender, EventArgs e)
         {
-            settings.QuickRestart = (QuickRestart)Enum.Parse(typeof(QuickRestart), sbtnQuickRestart.SelectedItem);
+            Settings.QuickRestart = (QuickRestart)Enum.Parse(typeof(QuickRestart), sbtnQuickRestart.SelectedItem);
         }
 
         private void sbtnTypeBarVisible_SelectedIndexChanged(object sender, EventArgs e)
         {
-            settings.TypeBarVisible = sbtnTypeBarVisible.SelectedItem == "On";
+            Settings.TypeBarVisible = sbtnTypeBarVisible.SelectedItem == "On";
         }
         private void sbtnKeyboard_SelectedIndexChanged(object sender, EventArgs e)
         {
-            settings.KeyboardState = (KeyboardState)Enum.Parse(typeof(KeyboardState), sbtnKeyboard.SelectedItem);
+            Settings.KeyboardState = (KeyboardState)Enum.Parse(typeof(KeyboardState), sbtnKeyboard.SelectedItem);
 
-            pnlKeyboard.Visible = settings.KeyboardState != KeyboardState.Off;
+            pnlKeyboard.Visible = Settings.KeyboardState != KeyboardState.Off;
         }
 
         #endregion
@@ -271,7 +271,7 @@ namespace Typing_Test
         private void rtbFinalWPM_MouseEnter(object sender, EventArgs e)
         {
             toolTip.Show(
-                Test.WPM.ToString("F2") + " WPM",
+                TestInfo.WPM.ToString("F2") + " WPM",
                 rtbFinalWPM,
                 0,
                 -30
@@ -291,7 +291,7 @@ namespace Typing_Test
         private void rtbDuration_MouseEnter(object sender, EventArgs e)
         {
             toolTip.Show(
-                Test.DurationSeconds.ToString("F2") + "s",
+                TestInfo.DurationSeconds.ToString("F2") + "s",
                 rtbDuration,
                 0,
                 -30
@@ -301,7 +301,7 @@ namespace Typing_Test
         private void rtbAccuracy_MouseEnter(object sender, EventArgs e)
         {
             toolTip.Show(
-                Test.Accuracy.ToString("F2") + "%",
+                TestInfo.Accuracy.ToString("F2") + "%",
                 rtbAccuracy,
                 0,
                 -30
@@ -331,7 +331,7 @@ namespace Typing_Test
         private void rtbRawWPM_MouseEnter(object sender, EventArgs e)
         {
             toolTip.Show(
-                Test.RawWPM.ToString("F2") + " raw WPM",
+                TestInfo.RawWPM.ToString("F2") + " raw WPM",
                 rtbRawWPM,
                 0,
                 -30
@@ -347,55 +347,55 @@ namespace Typing_Test
         #region ChangingColors
         private void lbChangeFormBackColor_Click(object sender, EventArgs e)
         {
-            settings.FormBackColor = color(clrbtnBack.SelectedColor);
+            Settings.FormBackColor = color(clrbtnBack.SelectedColor);
             this.BackColor = clrbtnBack.SelectedColor;
         }
 
         private void lbChangertbWordsForeColor_Click(object sender, EventArgs e)
         {
             rtbWords.ForeColor = clrbtnFont.SelectedColor;
-            settings.FontColor = color(rtbWords.ForeColor);
+            Settings.FontColor = color(rtbWords.ForeColor);
 
             SetFirstWordColor();
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
         {
-            settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
+            Settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
 
             SetFirstWordColor();
         }
 
         private void lbChangeCorrectWordColor_Click(object sender, EventArgs e)
         {
-            settings.CorrectWordColor = color(clrbtnCorrectWord.SelectedColor);
+            Settings.CorrectWordColor = color(clrbtnCorrectWord.SelectedColor);
         }
 
         private void lbChangeWrongWordColor_Click(object sender, EventArgs e)
         {
-            settings.WrongWordColor = color(clrbtnWrongWord.SelectedColor);
+            Settings.WrongWordColor = color(clrbtnWrongWord.SelectedColor);
         }
 
         private void lbChangetbTypeForeColor_Click(object sender, EventArgs e)
         {
             tbType.ForeColor = clrbtnTypeBarFont.SelectedColor;
-            settings.TypeBarColor = color(tbType.ForeColor);
+            Settings.TypeBarColor = color(tbType.ForeColor);
         }
 
         private void lbChangeCountersColor_Click(object sender, EventArgs e)
         {
             tbLiveWPM.ForeColor = clrbtnCounters.SelectedColor;
-            settings.CountersColor = color(tbLiveWPM.ForeColor);
+            Settings.CountersColor = color(tbLiveWPM.ForeColor);
         }
 
         private void clrbtnKeyhighlight_Click(object sender, EventArgs e)
         {
-            settings.KeyHighlightColor = color(clrbtnKeyhighlight.SelectedColor);
+            Settings.KeyHighlightColor = color(clrbtnKeyhighlight.SelectedColor);
         }
 
         private void lbChangeSelectColor_Click(object sender, EventArgs e)
         {
-            settings.SelectColor = color(clrbtnSelect.SelectedColor);
+            Settings.SelectColor = color(clrbtnSelect.SelectedColor);
 
             UpdateSelectionColorButtons();
         }
@@ -408,8 +408,8 @@ namespace Typing_Test
 
         private void cbLanguage_SelectedIndexChanged(object sender, EventArgs e)
         {
-            Test.Language = cbLanguage.SelectedItem.ToString();
-            ChangeCurrentLanguage(Test.Language);
+            TestInfo.Language = cbLanguage.SelectedItem.ToString();
+            ChangeCurrentLanguage(TestInfo.Language);
         }
 
         private void tabs_SelectedIndexChanged(object sender, EventArgs e)
@@ -420,12 +420,12 @@ namespace Typing_Test
 
                 ShowModsButtons();
 
-                if (settings.QuickRestart == QuickRestart.Off)
+                if (Settings.QuickRestart == QuickRestart.Off)
                     btnRestart.Show();
                 else
                     btnRestart.Hide();
 
-                if (settings.TypeBarVisible)
+                if (Settings.TypeBarVisible)
                     ShowTypeBar();
                 else
                     HideTypeBar();

@@ -14,7 +14,9 @@ namespace Typing_Test
             InitializeComponent();
         }
 
-        public AppSettings settings;
+        public AppSettings Settings;
+
+        public TestInfo TestInfo;
 
         static short NumberOfSeconds = 15;
 
@@ -80,16 +82,17 @@ namespace Typing_Test
 
             if (!File.Exists(Global.JsonSettingsPath))
             {
-                settings = AppSettings.DefaultValues();
+                Settings = AppSettings.DefaultValues();
                 using (File.Create(Global.JsonSettingsPath)) { }
                 ;
-                AppSettings.SaveToFile(settings);
+                AppSettings.SaveToFile(Settings);
             }
 
-            settings = AppSettings.LoadFromFile();
+            Settings = AppSettings.LoadFromFile();
 
-            LoadSettings(settings);
+            TestInfo = new TestInfo(Settings.SelectedLanguage, enMode.Time15);
 
+            LoadSettings(Settings);
 
             tabs.SelectTab(tabTyping);
 
@@ -98,7 +101,7 @@ namespace Typing_Test
             ResetTest();
 
             sbtnTimeModes.Select("15");
-            sbtnMode.SelectedColor = color(settings.SelectColor);
+            sbtnMode.SelectedColor = color(Settings.SelectColor);
 
             CustomizeToolTip();
 

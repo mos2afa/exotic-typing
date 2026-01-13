@@ -22,15 +22,6 @@ namespace Typing_Test
             CurrentWords = Logic.FillRandomWords(AllLanguageWords,NumberOfWords);
             rtbWords.Text = Logic.ConvertStringArrayToString(CurrentWords);
 
-            tbType.Text = "";
-            tbType.Focus();
-
-            Index_CurrentWord = 0;
-            Test.CorrectWords = 0;
-            Test.WrongWords = 0;
-            Test.CorrectStrokes = 0;
-            Test.WrongStrokes = 0;
-
             SetFirstWordColor();
 
             rtbWords.Select(0, 1);
@@ -41,29 +32,30 @@ namespace Typing_Test
         {
             Index_FirstCharOfCurrentWord = 0;
             rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWords[0].Length);
-            rtbWords.SelectionColor = color(settings.CurrentWordColor);
+            rtbWords.SelectionColor = color(Settings.CurrentWordColor);
         }
 
         private void ResetTest()
         {
             if (tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
             {
+                string Language = cbLanguage.SelectedText;
+
+                TestInfo = new TestInfo(Language, TestInfo.Mode);
+
                 RestartWords();
                 ResetCounters();
 
                 tbType.ReadOnly = false;
 
-                if (settings.KeyboardState == KeyboardState.Next)
+                if (Settings.KeyboardState == KeyboardState.Next)
                     HighLightNextCharacter();
                 else
                     ResetKeyboard();
-            }
-        }
 
-        private void ResetKeyboard()
-        {
-            foreach (Label label in pnlKeyboard.Controls)
-                label.BackColor = this.BackColor;
+                tbType.Text = "";
+                tbType.Focus();
+            }
         }
 
         private bool AreAllWordsTyped()
@@ -80,24 +72,18 @@ namespace Typing_Test
         {
             if (AreAllWordsTyped()) return;
 
-            rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWords[Index_CurrentWord].Length);
+            rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWord.Length);
 
             if (Logic.CheckEachChar(tbType.Text, CurrentWord))
-            {
                 rtbWords.SelectionBackColor = rtbWords.BackColor;
-            }
             else
-            {
-                rtbWords.SelectionBackColor = color(settings.WrongWordColor);
-            }
+                rtbWords.SelectionBackColor = color(Settings.WrongWordColor);
         }
 
         private void tbTypeTextChanged()
         {
-            if(settings.KeyboardState == KeyboardState.Next)
-            {
+            if(Settings.KeyboardState == KeyboardState.Next)
                 HighLightNextCharacter();
-            }
 
             if (tbType.Text.Trim() == "")
             {
@@ -118,17 +104,17 @@ namespace Typing_Test
 
                 if(TypedCorrectly)
                 {
-                    Test.CorrectWords++;
-                    Test.CorrectStrokes += CurrentWord.Length + 1;
+                    TestInfo.CorrectWords++;
+                    TestInfo.CorrectStrokes += CurrentWord.Length + 1;
 
-                    SetPrevWordColor(color(settings.CorrectWordColor));
+                    SetPrevWordColor(color(Settings.CorrectWordColor));
                 }
                 else
                 {
-                    Test.WrongWords++;
-                    Test.WrongStrokes += CurrentWord.Length;
+                    TestInfo.WrongWords++;
+                    TestInfo.WrongStrokes += CurrentWord.Length;
 
-                    SetPrevWordColor(color(settings.WrongWordColor));
+                    SetPrevWordColor(color(Settings.WrongWordColor));
                 }
 
                 rtbWords.SelectionBackColor = rtbWords.BackColor;
@@ -163,15 +149,15 @@ namespace Typing_Test
 
         private void UpdateIndexOfFirstCharOfCurrentWord()
         {
-            Index_FirstCharOfCurrentWord += 1 + CurrentWords[Index_CurrentWord].Length;
+            Index_FirstCharOfCurrentWord += CurrentWord.Length + 1;
         }
 
         private void SetCurrentWordColor()
         {
             if (!AreAllWordsTyped())
             {
-                rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWords[Index_CurrentWord].Length);
-                rtbWords.SelectionColor = color(settings.CurrentWordColor);
+                rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWord.Length);
+                rtbWords.SelectionColor = color(Settings.CurrentWordColor);
             }
         }        
 
@@ -179,15 +165,15 @@ namespace Typing_Test
         {
             double ElapsedMilliseconds = 0.00;
 
-            if(Test.IsTimeMode())
+            if(TestInfo.IsTimeMode())
                 ElapsedMilliseconds = SecondsCounter.TotalSeconds*1000;
             else
                 ElapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 
             if(!raw)
-                return Logic.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
+                return Logic.CalcWPM(TestInfo.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
             else
-                return Logic.CalcWPM(Test.CorrectStrokes + Test.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
+                return Logic.CalcWPM(TestInfo.CorrectStrokes + TestInfo.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
         }
 
         private double CalcAccuracyForCurrentTest()
@@ -195,37 +181,37 @@ namespace Typing_Test
             if (Index_CurrentWord == 0)
                 return 0.0;
             else
-                return Logic.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
+                return Logic.CalcAccuracy(TestInfo.CorrectStrokes, TestInfo.WrongStrokes);
         }
 
         private void ShowResults()
         {
             tabs.SelectTab(tabResult);
 
-            Test.Language = cbLanguage.SelectedItem.ToString();
-            Test.WPM = Math.Round(CalcWPMForCurrentTest(),2);
-            Test.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
-            Test.DurationSeconds = Math.Round(Test.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
-            Test.RawWPM = Math.Round(CalcWPMForCurrentTest(true), 2);
+            TestInfo.Language = cbLanguage.SelectedItem.ToString();
+            TestInfo.WPM = Math.Round(CalcWPMForCurrentTest(),2);
+            TestInfo.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
+            TestInfo.DurationSeconds = Math.Round(TestInfo.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
+            TestInfo.RawWPM = Math.Round(CalcWPMForCurrentTest(true), 2);
 
-            rtbTestType.Text = $"{Test.Mode}\n{Test.Language}";
-            rtbAccuracy.Text = Test.Accuracy.ToString("F0") + "%";
-            rtbFinalWPM.Text = Convert.ToInt16(Test.WPM).ToString();
-            rtbDuration.Text = Test.DurationSeconds.ToString("F0") +"s";
-            rtbWordsCounter.Text = $"{Test .CorrectWords}/{Test.WrongWords}";
-            rtbCharacters.Text = $"{Test.CorrectStrokes}/{Test.WrongStrokes}";
-            rtbRawWPM.Text = Convert.ToInt16(Test.RawWPM).ToString();
+            rtbTestType.Text = $"{TestInfo.Mode}\n{TestInfo.Language}";
+            rtbAccuracy.Text = TestInfo.Accuracy.ToString("F0") + "%";
+            rtbFinalWPM.Text = Convert.ToInt16(TestInfo.WPM).ToString();
+            rtbDuration.Text = TestInfo.DurationSeconds.ToString("F0") +"s";
+            rtbWordsCounter.Text = $"{TestInfo .CorrectWords}/{TestInfo.WrongWords}";
+            rtbCharacters.Text = $"{TestInfo.CorrectStrokes}/{TestInfo.WrongStrokes}";
+            rtbRawWPM.Text = Convert.ToInt16(TestInfo.RawWPM).ToString();
 
-            Diff_WPM = Test.WPM - Test.GetMaxWPM(Test.Language,Test.Mode);
+            Diff_WPM = TestInfo.WPM - TestRepository.GetMaxWPM(TestInfo.Language,TestInfo.Mode);
 
             if (Diff_WPM >0)
                 pbBest.Show();
             else
                 pbBest.Hide();
 
-            Test.TestDate = DateTime.Now;
+            TestInfo.TestDate = DateTime.Now;
 
-            Test.AddResult();
+            TestRepository.AddTest(TestInfo);
 
             tbType.Focus();
         }
@@ -237,18 +223,16 @@ namespace Typing_Test
 
         private void ChangeNumberOfSeconds(short selected_btn)
         {
-            Test.Mode = (enMode)selected_btn;
+            TestInfo.Mode = (enMode)selected_btn;
 
-            ResetCounters();
-
-            RestartWords();
+            ResetTest();
 
             IsTestCompleted = false;
 
             NumberOfSeconds = selected_btn;
 
             sbtnTimeModes.Select(selected_btn.ToString());
-            sbtnTimeModes.SelectedColor = color(settings.SelectColor);
+            sbtnTimeModes.SelectedColor = color(Settings.SelectColor);
 
             tabs.SelectTab(tabTyping);
 
@@ -259,18 +243,17 @@ namespace Typing_Test
 
         private void ChangeNumberOfWords(short selected_btn)
         {
-            Test.Mode = (enMode)selected_btn;
-
-            ResetCounters();
+            TestInfo.Mode = (enMode)selected_btn;
 
             NumberOfWords = selected_btn;
             CurrentWords = new string[NumberOfWords];
-            RestartWords();
+
+            ResetTest();
 
             IsTestCompleted = false;
 
             sbtnWordsModes.Select(selected_btn.ToString());
-            sbtnWordsModes.SelectedColor = color(settings.SelectColor);
+            sbtnWordsModes.SelectedColor = color(Settings.SelectColor);
 
             tabs.SelectTab(tabTyping);
 
@@ -283,7 +266,7 @@ namespace Typing_Test
         {
             tUpdateUI.Start();
 
-            if(Test.IsTimeMode())
+            if(TestInfo.IsTimeMode())
             {
                 tbTimer.Text = SecondsCounter.ToString(@"mm\:ss");
             }
@@ -304,6 +287,8 @@ namespace Typing_Test
             stopwatch = new Stopwatch();
             SecondsCounter = TimeSpan.Zero;
 
+            Index_CurrentWord = 0;
+
             tbTimer.Text = "";
             tbLiveWPM.Text = "";
             tbWordsCounter.Text = "";
@@ -311,7 +296,7 @@ namespace Typing_Test
 
         private void UpdateTestTimer()
         {
-            if (Test.IsTimeMode())
+            if (TestInfo.IsTimeMode())
             {
                 SecondsCounter = SecondsCounter.Add(TimeSpan.FromSeconds(1));
 

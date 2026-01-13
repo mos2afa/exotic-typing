@@ -6,6 +6,9 @@ using System.Windows.Forms;
 
 namespace CustomControls
 {
+    /// <summary>
+    /// Some functions are created using AI.
+    /// </summary>
     public class SegmentedButton : Panel
     {
         [Category("Misc")]
