@@ -168,6 +168,17 @@ namespace Typing_Test
             this.tabProfile = new System.Windows.Forms.TabPage();
             this.flpnlProfile = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.panel4 = new System.Windows.Forms.GroupBox();
+            this.lbProfileTestsCompleted = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.lbProfileAverageAccuracyLast10Tests = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.lbProfileAverageAccuracy = new System.Windows.Forms.Label();
+            this.label22 = new System.Windows.Forms.Label();
+            this.lbProfileAverageWPMLast10Tests = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
+            this.lbProfileAverageWPM = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
             this.btnShowAllResults = new System.Windows.Forms.Button();
             this.pnlProfileTime = new System.Windows.Forms.GroupBox();
             this.label7 = new System.Windows.Forms.Label();
@@ -220,6 +231,7 @@ namespace Typing_Test
             this.tabProfile.SuspendLayout();
             this.flpnlProfile.SuspendLayout();
             this.panel2.SuspendLayout();
+            this.panel4.SuspendLayout();
             this.pnlProfileTime.SuspendLayout();
             this.pnlProfileWords.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.btnTyping)).BeginInit();
@@ -290,6 +302,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.btnExportResultsToExcel, "btnExportResultsToExcel");
             this.btnExportResultsToExcel.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnExportResultsToExcel.FlatAppearance.BorderColor = System.Drawing.Color.DodgerBlue;
             this.btnExportResultsToExcel.ForeColor = System.Drawing.Color.DodgerBlue;
             this.btnExportResultsToExcel.Name = "btnExportResultsToExcel";
             this.btnExportResultsToExcel.TabStop = false;
@@ -299,6 +312,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.btnClearResults, "btnClearResults");
             this.btnClearResults.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClearResults.FlatAppearance.BorderColor = System.Drawing.Color.DodgerBlue;
             this.btnClearResults.ForeColor = System.Drawing.Color.DodgerBlue;
             this.btnClearResults.Name = "btnClearResults";
             this.btnClearResults.TabStop = false;
@@ -522,6 +536,7 @@ namespace Typing_Test
             this.btnBackToProfile.BackgroundImage = global::Typing_Test.Properties.Resources.back;
             resources.ApplyResources(this.btnBackToProfile, "btnBackToProfile");
             this.btnBackToProfile.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnBackToProfile.FlatAppearance.BorderColor = System.Drawing.Color.DodgerBlue;
             this.btnBackToProfile.ForeColor = System.Drawing.Color.DodgerBlue;
             this.btnBackToProfile.Name = "btnBackToProfile";
             this.btnBackToProfile.Click += new System.EventHandler(this.btnBackToProfile_Click);
@@ -1203,16 +1218,85 @@ namespace Typing_Test
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.Black;
+            this.panel2.Controls.Add(this.panel4);
             this.panel2.Controls.Add(this.btnShowAllResults);
             this.panel2.Controls.Add(this.pnlProfileTime);
             this.panel2.Controls.Add(this.pnlProfileWords);
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
             // 
+            // panel4
+            // 
+            this.panel4.Controls.Add(this.lbProfileTestsCompleted);
+            this.panel4.Controls.Add(this.label19);
+            this.panel4.Controls.Add(this.lbProfileAverageAccuracyLast10Tests);
+            this.panel4.Controls.Add(this.label20);
+            this.panel4.Controls.Add(this.lbProfileAverageAccuracy);
+            this.panel4.Controls.Add(this.label22);
+            this.panel4.Controls.Add(this.lbProfileAverageWPMLast10Tests);
+            this.panel4.Controls.Add(this.label18);
+            this.panel4.Controls.Add(this.lbProfileAverageWPM);
+            this.panel4.Controls.Add(this.label17);
+            this.panel4.ForeColor = System.Drawing.Color.DodgerBlue;
+            resources.ApplyResources(this.panel4, "panel4");
+            this.panel4.Name = "panel4";
+            this.panel4.TabStop = false;
+            // 
+            // lbProfileTestsCompleted
+            // 
+            resources.ApplyResources(this.lbProfileTestsCompleted, "lbProfileTestsCompleted");
+            this.lbProfileTestsCompleted.Name = "lbProfileTestsCompleted";
+            // 
+            // label19
+            // 
+            resources.ApplyResources(this.label19, "label19");
+            this.label19.Name = "label19";
+            // 
+            // lbProfileAverageAccuracyLast10Tests
+            // 
+            resources.ApplyResources(this.lbProfileAverageAccuracyLast10Tests, "lbProfileAverageAccuracyLast10Tests");
+            this.lbProfileAverageAccuracyLast10Tests.Name = "lbProfileAverageAccuracyLast10Tests";
+            // 
+            // label20
+            // 
+            resources.ApplyResources(this.label20, "label20");
+            this.label20.Name = "label20";
+            // 
+            // lbProfileAverageAccuracy
+            // 
+            resources.ApplyResources(this.lbProfileAverageAccuracy, "lbProfileAverageAccuracy");
+            this.lbProfileAverageAccuracy.Name = "lbProfileAverageAccuracy";
+            // 
+            // label22
+            // 
+            resources.ApplyResources(this.label22, "label22");
+            this.label22.Name = "label22";
+            // 
+            // lbProfileAverageWPMLast10Tests
+            // 
+            resources.ApplyResources(this.lbProfileAverageWPMLast10Tests, "lbProfileAverageWPMLast10Tests");
+            this.lbProfileAverageWPMLast10Tests.Name = "lbProfileAverageWPMLast10Tests";
+            // 
+            // label18
+            // 
+            resources.ApplyResources(this.label18, "label18");
+            this.label18.Name = "label18";
+            // 
+            // lbProfileAverageWPM
+            // 
+            resources.ApplyResources(this.lbProfileAverageWPM, "lbProfileAverageWPM");
+            this.lbProfileAverageWPM.Name = "lbProfileAverageWPM";
+            // 
+            // label17
+            // 
+            resources.ApplyResources(this.label17, "label17");
+            this.label17.Name = "label17";
+            // 
             // btnShowAllResults
             // 
             resources.ApplyResources(this.btnShowAllResults, "btnShowAllResults");
             this.btnShowAllResults.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnShowAllResults.FlatAppearance.BorderColor = System.Drawing.Color.DodgerBlue;
             this.btnShowAllResults.ForeColor = System.Drawing.Color.DodgerBlue;
             this.btnShowAllResults.Name = "btnShowAllResults";
             this.btnShowAllResults.TabStop = false;
@@ -1232,8 +1316,9 @@ namespace Typing_Test
             this.pnlProfileTime.Controls.Add(this.lbProfileTime60WPM);
             this.pnlProfileTime.Controls.Add(this.lbProfileTime30WPM);
             this.pnlProfileTime.Controls.Add(this.lbProfileTime15WPM);
-            this.pnlProfileTime.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.pnlProfileTime.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             resources.ApplyResources(this.pnlProfileTime, "pnlProfileTime");
+            this.pnlProfileTime.ForeColor = System.Drawing.Color.DodgerBlue;
             this.pnlProfileTime.Name = "pnlProfileTime";
             this.pnlProfileTime.TabStop = false;
             // 
@@ -1311,8 +1396,8 @@ namespace Typing_Test
             this.pnlProfileWords.Controls.Add(this.lbProfileWords50WPM);
             this.pnlProfileWords.Controls.Add(this.lbProfileWords25WPM);
             this.pnlProfileWords.Controls.Add(this.lbProfileWords10WPM);
-            this.pnlProfileWords.ForeColor = System.Drawing.Color.DodgerBlue;
             resources.ApplyResources(this.pnlProfileWords, "pnlProfileWords");
+            this.pnlProfileWords.ForeColor = System.Drawing.Color.DodgerBlue;
             this.pnlProfileWords.Name = "pnlProfileWords";
             this.pnlProfileWords.TabStop = false;
             // 
@@ -1521,6 +1606,7 @@ namespace Typing_Test
             this.flpnlProfile.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
+            this.panel4.ResumeLayout(false);
             this.pnlProfileTime.ResumeLayout(false);
             this.pnlProfileWords.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.btnTyping)).EndInit();
@@ -1676,6 +1762,17 @@ namespace Typing_Test
         private Label label15;
         private SegmentedButton sbtnTypeBarVisible;
         private Label label16;
+        private GroupBox panel4;
+        private Label lbProfileAverageAccuracyLast10Tests;
+        private Label label20;
+        private Label lbProfileAverageAccuracy;
+        private Label label22;
+        private Label lbProfileAverageWPMLast10Tests;
+        private Label label18;
+        private Label lbProfileAverageWPM;
+        private Label label17;
+        private Label lbProfileTestsCompleted;
+        private Label label19;
     }
 }
 

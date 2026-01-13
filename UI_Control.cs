@@ -47,6 +47,7 @@ namespace Typing_Test
             panel1.BackColor = this.BackColor;
             panel2.BackColor = this.BackColor;
             panel3.BackColor = this.BackColor;
+            panel4.BackColor = this.BackColor;
             pnlConfig.BackColor = this.BackColor;
             pnlKeyboard.BackColor = this.BackColor;
             rtbWords.BackColor = this.BackColor;
@@ -126,6 +127,17 @@ namespace Typing_Test
         private void ShowProfile()
         {
             tabs.SelectedTab = tabProfile;
+
+            lbProfileTestsCompleted.Text = Test.TestsCount("English").ToString();
+
+            lbProfileAverageWPM.Text = Test.GetAverageWPM("English").ToString("F0");
+            lbProfileAverageWPMLast10Tests.Text = Test.GetAverageWPM("English", 10).ToString("F0");
+
+
+            lbProfileAverageAccuracy.Text = Test.GetAverageAccuracy("English").ToString("F0")+"%";
+            lbProfileAverageAccuracyLast10Tests.Text = Test.GetAverageAccuracy("English",10).ToString("F0")+"%";
+
+
 
             (double Words10WPM, double Words10Accuracy) = Test.GetMaxWPMAndHisAccuracy("English", enMode.Words10);
 

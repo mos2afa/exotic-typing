@@ -1,8 +1,9 @@
-﻿using System;
+﻿using ClosedXML.Excel;
+using DocumentFormat.OpenXml.Math;
+using System;
 using System.Data;
 using System.Data.SQLite;
 using System.IO;
-using ClosedXML.Excel;
 
 namespace Typing_Test
 {
@@ -164,6 +165,91 @@ namespace Typing_Test
             }
         }
 
+        /// <summary>
+        /// Limit = Number of last tests to include,<br/>
+        /// -1 for overall.
+        /// </summary>
+        public static double GetAverageWPM(string LanguageName,int Limit = -1)
+        {
+            double AvgWPM = 0.0;
+
+            string command = 
+                @"SELECT AVG(IFNULL(WPM,0)) 
+                FROM(
+                        SELECT WPM FROM TypingTests WHERE
+                        Language = @LanguageName
+                        ORDER BY Id DESC
+                        LIMIT @Limit
+                    )";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+            cmd.Parameters.AddWithValue("@Limit", Limit);
+
+            conn.Open();
+
+            AvgWPM = (double)cmd.ExecuteScalar();
+
+            conn.Close();
+
+            return AvgWPM;
+        }
+
+        /// <summary>
+        /// Limit = Number of last tests to include,<br/>
+        /// -1 for overall.
+        /// </summary>
+        public static double GetAverageAccuracy(string LanguageName, int Limit = -1)
+        {
+            double AvgAccuracy = 0.0;
+
+            string command =
+                @"SELECT AVG(IFNULL(Accuracy,0)) 
+                FROM(
+                        SELECT Accuracy FROM TypingTests WHERE
+                        Language = @LanguageName
+                        ORDER BY Id DESC
+                        LIMIT @Limit
+                    )";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+            cmd.Parameters.AddWithValue("@Limit", Limit);
+
+            conn.Open();
+
+            AvgAccuracy = (double)cmd.ExecuteScalar();
+
+            conn.Close();
+
+            return AvgAccuracy;
+        }
+
+        public static int TestsCount(string LanguageName)
+        {
+            int Count = 0;
+
+            string command =
+                @"SELECT COUNT(Id) from TypingTests WHERE
+                    Language = @LanguageName";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+
+            conn.Open();
+
+            Count = int.Parse(cmd.ExecuteScalar().ToString());
+
+            conn.Close();
+
+            return Count;
+        }
 
         public static DataTable GetTypingTests()
         {
