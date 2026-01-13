@@ -106,17 +106,6 @@ namespace Typing_Test
                 insertCmd.ExecuteNonQuery();
 
                 conn.Close();
-
-                // Keep only the newest 1000 entries
-            //    var deleteCmd = conn.CreateCommand();
-            //    deleteCmd.CommandText = @"
-            //DELETE FROM TypingTests
-            //WHERE Id NOT IN (
-            //    SELECT Id FROM TypingTests
-            //    ORDER BY Id DESC
-            //    LIMIT 1000
-            //);";
-            //    deleteCmd.ExecuteNonQuery();
             }
         }
 
@@ -173,8 +162,8 @@ namespace Typing_Test
         {
             double AvgWPM = 0.0;
 
-            string command = 
-                @"SELECT AVG(IFNULL(WPM,0)) 
+            string command =
+                @"SELECT IFNULL( AVG(WPM),0 )
                 FROM(
                         SELECT WPM FROM TypingTests WHERE
                         Language = @LanguageName
@@ -190,7 +179,7 @@ namespace Typing_Test
 
             conn.Open();
 
-            AvgWPM = (double)cmd.ExecuteScalar();
+            AvgWPM = Convert.ToDouble(cmd.ExecuteScalar());
 
             conn.Close();
 
@@ -206,7 +195,7 @@ namespace Typing_Test
             double AvgAccuracy = 0.0;
 
             string command =
-                @"SELECT AVG(IFNULL(Accuracy,0)) 
+                @"SELECT IFNULL( AVG(Accuracy),0 )
                 FROM(
                         SELECT Accuracy FROM TypingTests WHERE
                         Language = @LanguageName
@@ -222,7 +211,7 @@ namespace Typing_Test
 
             conn.Open();
 
-            AvgAccuracy = (double)cmd.ExecuteScalar();
+            AvgAccuracy = Convert.ToDouble(cmd.ExecuteScalar());
 
             conn.Close();
 
