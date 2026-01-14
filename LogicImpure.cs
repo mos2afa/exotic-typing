@@ -37,25 +37,27 @@ namespace Typing_Test
 
         private void ResetTest()
         {
-            if (tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
+            if (tabs.SelectedTab != tabTyping && tabs.SelectedTab != tabResult)
+                return;
+
+            if (tabs.SelectedTab == tabTyping)
             {
                 string Language = cbLanguage.SelectedText;
-
                 TestInfo = new TestInfo(Language, TestInfo.Mode);
-
-                RestartWords();
-                ResetCounters();
-
-                tbType.ReadOnly = false;
-
-                if (Settings.KeyboardState == KeyboardState.Next)
-                    HighLightNextCharacter();
-                else
-                    ResetKeyboard();
-
-                tbType.Text = "";
-                tbType.Focus();
             }
+
+            RestartWords();
+            ResetCounters();
+
+            tbType.ReadOnly = false;
+
+            if (Settings.KeyboardState == KeyboardState.Next)
+                HighLightNextCharacter();
+            else
+                ResetKeyboard();
+
+            tbType.Text = "";
+            tbType.Focus();
         }
 
         private bool AreAllWordsTyped()
