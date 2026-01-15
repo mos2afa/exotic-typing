@@ -221,8 +221,8 @@ namespace Typing_Test
 
             (double Time120WPM, double Time120Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Time120);
 
-            lbProfileTime120WPM.Text = Time15WPM.ToString("F0");
-            lbProfileTime120Acc.Text = Time15Accuracy.ToString("F0") + "%";
+            lbProfileTime120WPM.Text = Time120WPM.ToString("F0");
+            lbProfileTime120Acc.Text = Time120Accuracy.ToString("F0") + "%";
         }
 
         public void HighLightNextCharacter()
