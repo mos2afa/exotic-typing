@@ -52,6 +52,7 @@ namespace Typing_Test
             tbType.BackColor = this.BackColor;
             cbLanguage.BackColor = this.BackColor;
             btnRestart.BackColor = this.BackColor;
+            btnRepeat.BackColor = this.BackColor;
         }
 
         private void ToggleFullScreen()
@@ -170,6 +171,8 @@ namespace Typing_Test
         private void ShowProfile()
         {
             tabs.SelectedTab = tabProfile;
+
+            ResetTest(true);
 
             lbProfileTestsCompleted.Text = TestRepository.TestsCount("English").ToString();
 

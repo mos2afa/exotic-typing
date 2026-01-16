@@ -87,7 +87,7 @@ namespace Typing_Test
             else
                 tabs.SelectTab(tabTyping);
 
-            ResetTest();
+            ResetTest(true);
 
             tbType.Focus();
 
@@ -101,8 +101,6 @@ namespace Typing_Test
 
         private void btnProfile_Click(object sender, EventArgs e)
         {
-            ResetTest();
-
             ShowProfile();
         }
 
@@ -114,6 +112,13 @@ namespace Typing_Test
         private void btnRestart_Click(object sender, EventArgs e)
         {
             PerformBtnRestartClick();
+        }
+        private void btnRepeat_Click(object sender, EventArgs e)
+        {
+            IsTestCompleted = false;
+            tabs.SelectTab(tabTyping);
+
+            ResetTest(true);
         }
 
         #endregion
@@ -187,13 +192,6 @@ namespace Typing_Test
         private void lbShowResults_Click(object sender, EventArgs e)
         {
             PerformShowResultsButton();
-        }
-
-        private void lbHideResults_Click(object sender, EventArgs e)
-        {
-            tabs.SelectTab(tabSettings);
-
-            dgvResults.DataSource = null;
         }
 
         private void btnBackToProfile_Click(object sender, EventArgs e)

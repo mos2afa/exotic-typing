@@ -72,6 +72,7 @@ namespace Typing_Test
             this.tUpdateUI = new System.Windows.Forms.Timer(this.components);
             this.sfdExportResultsToExcel = new System.Windows.Forms.SaveFileDialog();
             this.tabResult = new System.Windows.Forms.TabPage();
+            this.btnRepeat = new System.Windows.Forms.Button();
             this.pbBest = new System.Windows.Forms.PictureBox();
             this.rtbRawWPM = new System.Windows.Forms.RichTextBox();
             this.rtbRawWord = new System.Windows.Forms.RichTextBox();
@@ -207,14 +208,14 @@ namespace Typing_Test
             this.lbProfileWords25WPM = new System.Windows.Forms.Label();
             this.lbProfileWords10WPM = new System.Windows.Forms.Label();
             this.panel3 = new System.Windows.Forms.Panel();
+            this.sbtnMode = new CustomControls.SegmentedButton();
+            this.sbtnTimeModes = new CustomControls.SegmentedButton();
+            this.sbtnWordsModes = new CustomControls.SegmentedButton();
             this.btnTyping = new System.Windows.Forms.PictureBox();
             this.btnProfile = new System.Windows.Forms.PictureBox();
             this.btnRestart = new System.Windows.Forms.Button();
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
-            this.sbtnMode = new CustomControls.SegmentedButton();
-            this.sbtnTimeModes = new CustomControls.SegmentedButton();
-            this.sbtnWordsModes = new CustomControls.SegmentedButton();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -326,6 +327,7 @@ namespace Typing_Test
             // tabResult
             // 
             this.tabResult.BackColor = System.Drawing.Color.Black;
+            this.tabResult.Controls.Add(this.btnRepeat);
             this.tabResult.Controls.Add(this.pbBest);
             this.tabResult.Controls.Add(this.rtbRawWPM);
             this.tabResult.Controls.Add(this.rtbRawWord);
@@ -343,6 +345,17 @@ namespace Typing_Test
             this.tabResult.Controls.Add(this.rtbFinalWPM);
             resources.ApplyResources(this.tabResult, "tabResult");
             this.tabResult.Name = "tabResult";
+            // 
+            // btnRepeat
+            // 
+            resources.ApplyResources(this.btnRepeat, "btnRepeat");
+            this.btnRepeat.BackColor = System.Drawing.Color.Black;
+            this.btnRepeat.BackgroundImage = global::Typing_Test.Properties.Resources.Repeat2;
+            this.btnRepeat.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRepeat.ForeColor = System.Drawing.Color.Black;
+            this.btnRepeat.Name = "btnRepeat";
+            this.btnRepeat.UseVisualStyleBackColor = false;
+            this.btnRepeat.Click += new System.EventHandler(this.btnRepeat_Click);
             // 
             // pbBest
             // 
@@ -1467,53 +1480,6 @@ namespace Typing_Test
             resources.ApplyResources(this.panel3, "panel3");
             this.panel3.Name = "panel3";
             // 
-            // btnTyping
-            // 
-            resources.ApplyResources(this.btnTyping, "btnTyping");
-            this.btnTyping.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnTyping.Image = global::Typing_Test.Properties.Resources.keyboard;
-            this.btnTyping.Name = "btnTyping";
-            this.btnTyping.TabStop = false;
-            this.btnTyping.Click += new System.EventHandler(this.btnTyping_Click);
-            // 
-            // btnProfile
-            // 
-            resources.ApplyResources(this.btnProfile, "btnProfile");
-            this.btnProfile.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnProfile.Image = global::Typing_Test.Properties.Resources.Profile;
-            this.btnProfile.Name = "btnProfile";
-            this.btnProfile.TabStop = false;
-            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
-            // 
-            // btnRestart
-            // 
-            resources.ApplyResources(this.btnRestart, "btnRestart");
-            this.btnRestart.BackColor = System.Drawing.Color.Black;
-            this.btnRestart.BackgroundImage = global::Typing_Test.Properties.Resources.Restart2;
-            this.btnRestart.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnRestart.ForeColor = System.Drawing.Color.Black;
-            this.btnRestart.Name = "btnRestart";
-            this.btnRestart.UseVisualStyleBackColor = false;
-            this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
-            // 
-            // btnFullScreen
-            // 
-            resources.ApplyResources(this.btnFullScreen, "btnFullScreen");
-            this.btnFullScreen.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnFullScreen.Image = global::Typing_Test.Properties.Resources.fullscreen;
-            this.btnFullScreen.Name = "btnFullScreen";
-            this.btnFullScreen.TabStop = false;
-            this.btnFullScreen.Click += new System.EventHandler(this.btnFullScreen_Click);
-            // 
-            // btnSettings
-            // 
-            resources.ApplyResources(this.btnSettings, "btnSettings");
-            this.btnSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnSettings.Image = global::Typing_Test.Properties.Resources.setting;
-            this.btnSettings.Name = "btnSettings";
-            this.btnSettings.TabStop = false;
-            this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
-            // 
             // sbtnMode
             // 
             resources.ApplyResources(this.sbtnMode, "sbtnMode");
@@ -1552,6 +1518,53 @@ namespace Typing_Test
             this.sbtnWordsModes.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnWordsModes.SelectedItem = "10";
             this.sbtnWordsModes.SelectedIndexChanged += new System.EventHandler(this.sbtnWordsModes_SelectedIndexChanged);
+            // 
+            // btnTyping
+            // 
+            resources.ApplyResources(this.btnTyping, "btnTyping");
+            this.btnTyping.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnTyping.Image = global::Typing_Test.Properties.Resources.keyboard;
+            this.btnTyping.Name = "btnTyping";
+            this.btnTyping.TabStop = false;
+            this.btnTyping.Click += new System.EventHandler(this.btnTyping_Click);
+            // 
+            // btnProfile
+            // 
+            resources.ApplyResources(this.btnProfile, "btnProfile");
+            this.btnProfile.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnProfile.Image = global::Typing_Test.Properties.Resources.Profile;
+            this.btnProfile.Name = "btnProfile";
+            this.btnProfile.TabStop = false;
+            this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
+            // 
+            // btnRestart
+            // 
+            resources.ApplyResources(this.btnRestart, "btnRestart");
+            this.btnRestart.BackColor = System.Drawing.Color.Black;
+            this.btnRestart.BackgroundImage = global::Typing_Test.Properties.Resources.Restart4;
+            this.btnRestart.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRestart.ForeColor = System.Drawing.Color.Black;
+            this.btnRestart.Name = "btnRestart";
+            this.btnRestart.UseVisualStyleBackColor = false;
+            this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
+            // 
+            // btnFullScreen
+            // 
+            resources.ApplyResources(this.btnFullScreen, "btnFullScreen");
+            this.btnFullScreen.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnFullScreen.Image = global::Typing_Test.Properties.Resources.fullscreen;
+            this.btnFullScreen.Name = "btnFullScreen";
+            this.btnFullScreen.TabStop = false;
+            this.btnFullScreen.Click += new System.EventHandler(this.btnFullScreen_Click);
+            // 
+            // btnSettings
+            // 
+            resources.ApplyResources(this.btnSettings, "btnSettings");
+            this.btnSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnSettings.Image = global::Typing_Test.Properties.Resources.setting;
+            this.btnSettings.Name = "btnSettings";
+            this.btnSettings.TabStop = false;
+            this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
             // 
             // TypingTest
             // 
@@ -1773,6 +1786,7 @@ namespace Typing_Test
         private Label label17;
         private Label lbProfileTestsCompleted;
         private Label label19;
+        public Button btnRepeat;
     }
 }
 

@@ -14,13 +14,16 @@ namespace Typing_Test
             return tbType.Text.Equals(CurrentWord);
         }
 
-        private void RestartWords()
+        private void RestartWords(bool Repeat = false)
         {
             rtbWords.SelectAll();
-            rtbWords.SelectionColor = DefaultBackColor;
+            rtbWords.SelectionColor = color(Settings.FontColor);
 
-            CurrentWords = Logic.FillRandomWords(AllLanguageWords,NumberOfWords);
-            rtbWords.Text = Logic.ConvertStringArrayToString(CurrentWords);
+            if(!Repeat)
+            { 
+                CurrentWords = Logic.FillRandomWords(AllLanguageWords, NumberOfWords);
+                rtbWords.Text = Logic.ConvertStringArrayToString(CurrentWords);
+            }
 
             SetFirstWordColor();
 
@@ -35,10 +38,15 @@ namespace Typing_Test
             rtbWords.SelectionColor = color(Settings.CurrentWordColor);
         }
 
-        private void ResetTest()
+        private void ResetTest(bool RepeatWords = false)
         {
             if (tabs.SelectedTab != tabTyping && tabs.SelectedTab != tabResult)
+            {
+                if(!IsTestCompleted)
+                    ResetCounters();
+
                 return;
+            }
 
             if (tabs.SelectedTab == tabTyping)
             {
@@ -46,7 +54,7 @@ namespace Typing_Test
                 TestInfo = new TestInfo(Language, TestInfo.Mode);
             }
 
-            RestartWords();
+            RestartWords(RepeatWords);
             ResetCounters();
 
             tbType.ReadOnly = false;
@@ -227,9 +235,12 @@ namespace Typing_Test
         {
             TestInfo.Mode = (enMode)selected_btn;
 
-            ResetTest();
+            TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
+
+            ResetTest(false);
 
             IsTestCompleted = false;
+
 
             NumberOfSeconds = selected_btn;
 
@@ -250,7 +261,9 @@ namespace Typing_Test
             NumberOfWords = selected_btn;
             CurrentWords = new string[NumberOfWords];
 
-            ResetTest();
+            TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
+
+            ResetTest(false);
 
             IsTestCompleted = false;
 
@@ -309,7 +322,10 @@ namespace Typing_Test
                     IsTestCompleted = true;
                     tbType.ReadOnly = true;
                     ShowResults();
-                    ResetCounters();
+                    tUpdateUI.Stop();
+                    tbTimer.Text = "";
+                    tbLiveWPM.Text = "";
+
                     return;
                 }
             }

@@ -101,9 +101,9 @@ namespace Typing_Test
             if (tabs.SelectedTab == tabSettings)
                 return;
 
-            ResetTest();
-
             tabs.SelectTab(tabSettings);
+
+            ResetTest(true);
 
             flpnlSettings.AutoScrollPosition = new Point(0, 0);
         }
