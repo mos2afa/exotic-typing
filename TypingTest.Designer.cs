@@ -170,10 +170,12 @@ namespace Typing_Test
             this.flpnlProfile = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
             this.panel4 = new System.Windows.Forms.GroupBox();
+            this.label23 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.label21 = new System.Windows.Forms.Label();
             this.lbProfileTestsCompleted = new System.Windows.Forms.Label();
             this.label19 = new System.Windows.Forms.Label();
             this.lbProfileAverageAccuracyLast10Tests = new System.Windows.Forms.Label();
-            this.label20 = new System.Windows.Forms.Label();
             this.lbProfileAverageAccuracy = new System.Windows.Forms.Label();
             this.label22 = new System.Windows.Forms.Label();
             this.lbProfileAverageWPMLast10Tests = new System.Windows.Forms.Label();
@@ -279,7 +281,7 @@ namespace Typing_Test
             // rtbCapsLock
             // 
             resources.ApplyResources(this.rtbCapsLock, "rtbCapsLock");
-            this.rtbCapsLock.BackColor = System.Drawing.Color.DeepPink;
+            this.rtbCapsLock.BackColor = System.Drawing.Color.DodgerBlue;
             this.rtbCapsLock.Cursor = System.Windows.Forms.Cursors.Default;
             this.rtbCapsLock.ForeColor = System.Drawing.Color.Black;
             this.rtbCapsLock.Name = "rtbCapsLock";
@@ -1240,20 +1242,37 @@ namespace Typing_Test
             // 
             // panel4
             // 
+            this.panel4.Controls.Add(this.label23);
+            this.panel4.Controls.Add(this.label20);
+            this.panel4.Controls.Add(this.label21);
             this.panel4.Controls.Add(this.lbProfileTestsCompleted);
             this.panel4.Controls.Add(this.label19);
             this.panel4.Controls.Add(this.lbProfileAverageAccuracyLast10Tests);
-            this.panel4.Controls.Add(this.label20);
             this.panel4.Controls.Add(this.lbProfileAverageAccuracy);
             this.panel4.Controls.Add(this.label22);
             this.panel4.Controls.Add(this.lbProfileAverageWPMLast10Tests);
             this.panel4.Controls.Add(this.label18);
             this.panel4.Controls.Add(this.lbProfileAverageWPM);
             this.panel4.Controls.Add(this.label17);
-            this.panel4.ForeColor = System.Drawing.Color.DodgerBlue;
             resources.ApplyResources(this.panel4, "panel4");
+            this.panel4.ForeColor = System.Drawing.Color.DodgerBlue;
             this.panel4.Name = "panel4";
             this.panel4.TabStop = false;
+            // 
+            // label23
+            // 
+            resources.ApplyResources(this.label23, "label23");
+            this.label23.Name = "label23";
+            // 
+            // label20
+            // 
+            resources.ApplyResources(this.label20, "label20");
+            this.label20.Name = "label20";
+            // 
+            // label21
+            // 
+            resources.ApplyResources(this.label21, "label21");
+            this.label21.Name = "label21";
             // 
             // lbProfileTestsCompleted
             // 
@@ -1269,11 +1288,6 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.lbProfileAverageAccuracyLast10Tests, "lbProfileAverageAccuracyLast10Tests");
             this.lbProfileAverageAccuracyLast10Tests.Name = "lbProfileAverageAccuracyLast10Tests";
-            // 
-            // label20
-            // 
-            resources.ApplyResources(this.label20, "label20");
-            this.label20.Name = "label20";
             // 
             // lbProfileAverageAccuracy
             // 
@@ -1620,6 +1634,7 @@ namespace Typing_Test
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
             this.pnlProfileTime.ResumeLayout(false);
             this.pnlProfileWords.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.btnTyping)).EndInit();
@@ -1760,7 +1775,6 @@ namespace Typing_Test
         private Label label12;
         private FlowLayoutPanel flpnlProfile;
         private Panel panel2;
-        private Panel panel3;
         public RichTextBox rtbRawWPM;
         public RichTextBox rtbRawWord;
         private PictureBox btnTyping;
@@ -1777,7 +1791,6 @@ namespace Typing_Test
         private Label label16;
         private GroupBox panel4;
         private Label lbProfileAverageAccuracyLast10Tests;
-        private Label label20;
         private Label lbProfileAverageAccuracy;
         private Label label22;
         private Label lbProfileAverageWPMLast10Tests;
@@ -1787,6 +1800,10 @@ namespace Typing_Test
         private Label lbProfileTestsCompleted;
         private Label label19;
         public Button btnRepeat;
+        private Label label21;
+        private Label label23;
+        private Label label20;
+        private Panel panel3;
     }
 }
 

@@ -18,6 +18,7 @@ namespace Typing_Test
         {
             rtbWords.SelectAll();
             rtbWords.SelectionColor = color(Settings.FontColor);
+            rtbWords.SelectionBackColor = this.BackColor;
 
             if(!Repeat)
             { 
