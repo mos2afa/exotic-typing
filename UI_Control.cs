@@ -174,7 +174,8 @@ namespace Typing_Test
 
             ResetTest(true);
 
-            lbProfileTestsCompleted.Text = TestRepository.TestsCount("English").ToString();
+            lbProfileTestsStarted.Text = TestRepository.TestsStartedCount().ToString();
+            lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount("English").ToString();
 
             lbProfileAverageWPM.Text = TestRepository.GetAverageWPM("English").ToString("F0");
             lbProfileAverageWPMLast10Tests.Text = TestRepository.GetAverageWPM("English", 10).ToString("F0");

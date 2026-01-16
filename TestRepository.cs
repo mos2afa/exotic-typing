@@ -148,7 +148,7 @@ namespace Typing_Test
             return AvgAccuracy;
         }
 
-        public static int TestsCount(string LanguageName)
+        public static int TestsCompletedCount(string LanguageName)
         {
             int Count = 0;
 
@@ -160,6 +160,43 @@ namespace Typing_Test
             var cmd = new SQLiteCommand(command, conn);
 
             cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+
+            conn.Open();
+
+            Count = int.Parse(cmd.ExecuteScalar().ToString());
+
+            conn.Close();
+
+            return Count;
+        }
+
+        public static void IncrementTestsStarted()
+        {
+            string command =
+                @"UPDATE statistics
+                SET value = value + 1
+                WHERE key = 'tests_started'; ";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            conn.Open();
+
+            cmd.ExecuteNonQuery();
+
+            conn.Close();
+        }
+
+        public static int TestsStartedCount()
+        {
+            int Count = 0;
+
+            string command =
+                @"SELECT value FROM statistics 
+                WHERE key = 'tests_started'";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
 
             conn.Open();
 

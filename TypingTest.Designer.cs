@@ -218,6 +218,8 @@ namespace Typing_Test
             this.btnRestart = new System.Windows.Forms.Button();
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
+            this.lbProfileTestsStarted = new System.Windows.Forms.Label();
+            this.label25 = new System.Windows.Forms.Label();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -1242,6 +1244,8 @@ namespace Typing_Test
             // 
             // panel4
             // 
+            this.panel4.Controls.Add(this.lbProfileTestsStarted);
+            this.panel4.Controls.Add(this.label25);
             this.panel4.Controls.Add(this.label23);
             this.panel4.Controls.Add(this.label20);
             this.panel4.Controls.Add(this.label21);
@@ -1580,6 +1584,16 @@ namespace Typing_Test
             this.btnSettings.TabStop = false;
             this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
             // 
+            // lbProfileTestsStarted
+            // 
+            resources.ApplyResources(this.lbProfileTestsStarted, "lbProfileTestsStarted");
+            this.lbProfileTestsStarted.Name = "lbProfileTestsStarted";
+            // 
+            // label25
+            // 
+            resources.ApplyResources(this.label25, "label25");
+            this.label25.Name = "label25";
+            // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
@@ -1804,6 +1818,8 @@ namespace Typing_Test
         private Label label23;
         private Label label20;
         private Panel panel3;
+        private Label lbProfileTestsStarted;
+        private Label label25;
     }
 }
 

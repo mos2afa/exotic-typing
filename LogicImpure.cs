@@ -282,7 +282,14 @@ namespace Typing_Test
         {
             tUpdateUI.Start();
 
-            if(TestInfo.IsTimeMode())
+            if (tbLiveWPM.Text == "") // reach here once every test.
+            {
+                tbLiveWPM.Text = "0";
+                TestRepository.IncrementTestsStarted();
+            }
+
+            // to show the Timer/WordsCounter for the first second/char.
+            if (TestInfo.IsTimeMode())
             {
                 tbTimer.Text = SecondsCounter.ToString(@"mm\:ss");
             }
@@ -291,9 +298,6 @@ namespace Typing_Test
                 stopwatch.Start();
                 tbWordsCounter.Text = $"{Index_CurrentWord}/{NumberOfWords}";
             }
-
-            if (tbLiveWPM.Text == "")
-                tbLiveWPM.Text = "0";
         }
 
         private void ResetCounters()

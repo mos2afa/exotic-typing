@@ -3417,6 +3417,72 @@
   <data name="flpnlProfile.AutoScroll" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="lbProfileTestsStarted.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 30pt</value>
+  </data>
+  <data name="lbProfileTestsStarted.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileTestsStarted.Location" type="System.Drawing.Point, System.Drawing">
+    <value>48, 87</value>
+  </data>
+  <data name="lbProfileTestsStarted.Size" type="System.Drawing.Size, System.Drawing">
+    <value>174, 58</value>
+  </data>
+  <data name="lbProfileTestsStarted.TabIndex" type="System.Int32, mscorlib">
+    <value>42</value>
+  </data>
+  <data name="lbProfileTestsStarted.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lbProfileTestsStarted.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTestsStarted.Name" xml:space="preserve">
+    <value>lbProfileTestsStarted</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTestsStarted.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTestsStarted.Parent" xml:space="preserve">
+    <value>panel4</value>
+  </data>
+  <data name="&gt;&gt;lbProfileTestsStarted.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label25.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 13.2000008pt</value>
+  </data>
+  <data name="label25.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label25.Location" type="System.Drawing.Point, System.Drawing">
+    <value>43, 48</value>
+  </data>
+  <data name="label25.Size" type="System.Drawing.Size, System.Drawing">
+    <value>189, 39</value>
+  </data>
+  <data name="label25.TabIndex" type="System.Int32, mscorlib">
+    <value>41</value>
+  </data>
+  <data name="label25.Text" xml:space="preserve">
+    <value>tests started</value>
+  </data>
+  <data name="label25.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;label25.Name" xml:space="preserve">
+    <value>label25</value>
+  </data>
+  <data name="&gt;&gt;label25.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label25.Parent" xml:space="preserve">
+    <value>panel4</value>
+  </data>
+  <data name="&gt;&gt;label25.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
   <data name="label23.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
@@ -3451,7 +3517,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;label23.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="label20.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -3487,7 +3553,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;label20.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="label21.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -3523,7 +3589,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;label21.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="lbProfileTestsCompleted.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3532,7 +3598,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbProfileTestsCompleted.Location" type="System.Drawing.Point, System.Drawing">
-    <value>48, 87</value>
+    <value>297, 87</value>
   </data>
   <data name="lbProfileTestsCompleted.Size" type="System.Drawing.Size, System.Drawing">
     <value>174, 58</value>
@@ -3556,7 +3622,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;lbProfileTestsCompleted.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>5</value>
   </data>
   <data name="label19.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 13.2000008pt</value>
@@ -3565,7 +3631,7 @@
     <value>NoControl</value>
   </data>
   <data name="label19.Location" type="System.Drawing.Point, System.Drawing">
-    <value>43, 48</value>
+    <value>292, 48</value>
   </data>
   <data name="label19.Size" type="System.Drawing.Size, System.Drawing">
     <value>189, 39</value>
@@ -3589,7 +3655,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;label19.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="lbProfileAverageAccuracyLast10Tests.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3622,7 +3688,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;lbProfileAverageAccuracyLast10Tests.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>7</value>
   </data>
   <data name="lbProfileAverageAccuracy.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3655,7 +3721,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;lbProfileAverageAccuracy.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>8</value>
   </data>
   <data name="label22.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -3691,7 +3757,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;label22.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>9</value>
   </data>
   <data name="lbProfileAverageWPMLast10Tests.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3724,7 +3790,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;lbProfileAverageWPMLast10Tests.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>10</value>
   </data>
   <data name="label18.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -3760,7 +3826,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;label18.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>11</value>
   </data>
   <data name="lbProfileAverageWPM.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3793,7 +3859,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;lbProfileAverageWPM.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>12</value>
   </data>
   <data name="label17.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -3829,7 +3895,7 @@
     <value>panel4</value>
   </data>
   <data name="&gt;&gt;label17.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>13</value>
   </data>
   <data name="panel4.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 16.2pt</value>
