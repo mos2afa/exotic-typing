@@ -175,22 +175,17 @@ namespace Typing_Test
 
         private void PerformKeyDown(KeyEventArgs e)
         {
-            if (e.Control && e.KeyCode == Keys.W)
-            {
-                e.SuppressKeyPress = true;
+            if (e.Control && e.KeyCode == Keys.R)
+                ResetTest(true);
+
+            else if (e.Control && e.KeyCode == Keys.W)
                 this.Close();
-            }
 
-            if (e.KeyCode == Keys.F11 || (e.Control && e.KeyCode == Keys.F))
-            {
-                e.SuppressKeyPress = true;
+            else if (e.KeyCode == Keys.F11 || (e.Control && e.KeyCode == Keys.F))
                 ToggleFullScreen();
-            }
 
-            if (e.KeyCode == Keys.Escape)
-            {
+            else if (e.KeyCode == Keys.Escape)
                 OpenSettingsIfNotOpened();
-            }
 
             CheckCapsLock();
         }
