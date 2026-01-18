@@ -10,9 +10,17 @@ namespace Typing_Test
     public partial class TypingTest
     {
         private bool IsCurrentWordTypedCorrectly()
-        {
-            return tbType.Text.Equals(CurrentWord);
-        }
+            => tbType.Text.Equals(CurrentWord);
+
+        private bool IsInTypingArea()
+            => tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult;
+
+        private bool AreAllWordsTyped()
+            => Index_CurrentWord >= NumberOfWords;
+
+        private bool IsWordTypingFinished()
+            => tbType.Text.EndsWith(" ");
+
 
         private void RestartWords(bool Repeat = false)
         {
@@ -39,15 +47,13 @@ namespace Typing_Test
             rtbWords.SelectionColor = color(Settings.CurrentWordColor);
         }
 
+
         private void ResetTest(bool RepeatWords = false)
         {
-            if (tabs.SelectedTab != tabTyping && tabs.SelectedTab != tabResult)
-            {
-                if(!IsTestCompleted)
-                    ResetCounters();
+            ResetCounters();
 
+            if (!IsInTypingArea())
                 return;
-            }
 
             if (tabs.SelectedTab == tabTyping)
             {
@@ -69,15 +75,7 @@ namespace Typing_Test
             tbType.Focus();
         }
 
-        private bool AreAllWordsTyped()
-        {
-            return Index_CurrentWord >= NumberOfWords;
-        }
-
-        private bool IsWordTypingFinished()
-        {
-            return tbType.Text.EndsWith(" ");
-        }
+        
 
         private void CheckEachCharInCurrentWord()
         {
@@ -241,7 +239,6 @@ namespace Typing_Test
             ResetTest(false);
 
             IsTestCompleted = false;
-
 
             NumberOfSeconds = selected_btn;
 

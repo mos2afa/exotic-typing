@@ -1,12 +1,13 @@
-﻿using System;
-using System.Drawing;
-using System.Windows.Forms;
-using System.IO;
+﻿using CustomControls;
+using DocumentFormat.OpenXml.Office2016.Drawing.ChartDrawing;
 using DocumentFormat.OpenXml.Presentation;
-using Control = System.Windows.Forms.Control;
-using static Typing_Test.AppSettings;
-using CustomControls;
+using System;
+using System.Drawing;
+using System.IO;
 using System.Net.Configuration;
+using System.Windows.Forms;
+using static Typing_Test.AppSettings;
+using Control = System.Windows.Forms.Control;
 
 namespace Typing_Test
 {
@@ -152,43 +153,9 @@ namespace Typing_Test
             Clipboard.SetText(jsonString);
         }
 
-        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
-        {
-            // Override to process key commands for quick restart functionality
+        
 
-            const int WM_KEYDOWN = 0x100;
-
-            bool isRepeat = ((msg.LParam.ToInt32() >> 30) & 1) == 1;
-
-            bool isValidKey =
-                (Settings.QuickRestart == QuickRestart.Tab && keyData == Keys.Tab) ||
-                (Settings.QuickRestart == QuickRestart.Enter && keyData == Keys.Enter);
-
-            if (msg.Msg == WM_KEYDOWN && isValidKey && !isRepeat)
-            {
-                PerformBtnRestartClick();
-                return true;
-            }
-
-            return base.ProcessCmdKey(ref msg, keyData);
-        }
-
-        private void PerformKeyDown(KeyEventArgs e)
-        {
-            if (e.Control && e.KeyCode == Keys.R)
-                ResetTest(true);
-
-            else if (e.Control && e.KeyCode == Keys.W)
-                this.Close();
-
-            else if (e.KeyCode == Keys.F11 || (e.Control && e.KeyCode == Keys.F))
-                ToggleFullScreen();
-
-            else if (e.KeyCode == Keys.Escape)
-                OpenSettingsIfNotOpened();
-
-            CheckCapsLock();
-        }
+        
 
         private void CheckCapsLock()
         {

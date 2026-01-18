@@ -17,22 +17,58 @@ namespace Typing_Test
             LoadFirstTime();
         }
 
-        private void Form1_KeyDown(object sender, KeyEventArgs e)
+        private void PerformHotKey(Keys keyData)
         {
-            PerformKeyDown(e);
+            if (IsInTypingArea() && keyData == (Keys.Control | Keys.R)) // keyData can contain modifier state and key
+            {
+                TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
+                ResetTest(true);
+                tabs.SelectTab(tabTyping);
+            }
+
+            else if (keyData == (Keys.Control | Keys.W))
+                this.Close();
+
+            else if (keyData == Keys.F11 || (keyData == (Keys.Control | Keys.F)))
+                ToggleFullScreen();
+
+            else if (keyData == Keys.Escape)
+                OpenSettingsIfNotOpened();
+        }
+
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+                /* Override to add hot keys */
+
+
+            // Prevent repeating If user hold key.
+            bool isRepeat = ((msg.LParam.ToInt32() >> 30) & 1) == 1;
+            short WM_KEYDOWN = 0x100;
+
+            if (isRepeat || msg.Msg != WM_KEYDOWN)
+                return base.ProcessCmdKey(ref msg, keyData); 
+
+            PerformHotKey(keyData);
+
+            CheckCapsLock();
+
+            bool quickRestart =
+                (Settings.QuickRestart == QuickRestart.Tab && keyData == Keys.Tab) ||
+                (Settings.QuickRestart == QuickRestart.Enter && keyData == Keys.Enter);
+
+            if (IsInTypingArea() && quickRestart)
+                PerformBtnRestartClick();
+
+            return base.ProcessCmdKey(ref msg, keyData);
         }
 
         private void Form1_Resize(object sender, EventArgs e)
         {
             if (this.WindowState == FormWindowState.Maximized)
-            {
                 rtbWords.ZoomFactor = 2f;
-            }
 
-            if (this.WindowState == FormWindowState.Normal)
-            {
+            else if (this.WindowState == FormWindowState.Normal)
                 rtbWords.ZoomFactor = 1.45f;
-            }
         }
 
         private void Form1_BackColorChanged(object sender, EventArgs e)
@@ -78,7 +114,7 @@ namespace Typing_Test
         #region MainButtons
         private void btnTyping_Click(object sender, EventArgs e)
         {
-            if (tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
+            if (IsInTypingArea())
                 return;
 
 
@@ -412,7 +448,7 @@ namespace Typing_Test
 
         private void tabs_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult)
+            if (IsInTypingArea())
             {
                 tbType.Show();
 
@@ -427,6 +463,8 @@ namespace Typing_Test
                     ShowTypeBar();
                 else
                     HideTypeBar();
+
+                tbType.Focus();
             }
             else
             {

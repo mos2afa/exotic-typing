@@ -1660,7 +1660,6 @@ namespace Typing_Test
             this.Load += new System.EventHandler(this.Form1_Load);
             this.Shown += new System.EventHandler(this.Form1_Shown);
             this.BackColorChanged += new System.EventHandler(this.Form1_BackColorChanged);
-            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.Form1_KeyDown);
             this.Resize += new System.EventHandler(this.Form1_Resize);
             this.tabResult.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).EndInit();
