@@ -169,12 +169,16 @@ namespace Typing_Test
             this.tabProfile = new System.Windows.Forms.TabPage();
             this.flpnlProfile = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.label24 = new System.Windows.Forms.Label();
+            this.lbProfileTimeTyping = new System.Windows.Forms.Label();
+            this.lbProfileTestsStarted = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.lbProfileTestsCompleted = new System.Windows.Forms.Label();
+            this.label25 = new System.Windows.Forms.Label();
             this.panel4 = new System.Windows.Forms.GroupBox();
             this.label23 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
             this.label21 = new System.Windows.Forms.Label();
-            this.lbProfileTestsCompleted = new System.Windows.Forms.Label();
-            this.label19 = new System.Windows.Forms.Label();
             this.lbProfileAverageAccuracyLast10Tests = new System.Windows.Forms.Label();
             this.lbProfileAverageAccuracy = new System.Windows.Forms.Label();
             this.label22 = new System.Windows.Forms.Label();
@@ -218,8 +222,7 @@ namespace Typing_Test
             this.btnRestart = new System.Windows.Forms.Button();
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
-            this.lbProfileTestsStarted = new System.Windows.Forms.Label();
-            this.label25 = new System.Windows.Forms.Label();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -243,6 +246,7 @@ namespace Typing_Test
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
+            this.groupBox2.SuspendLayout();
             this.SuspendLayout();
             // 
             // tbType
@@ -382,6 +386,7 @@ namespace Typing_Test
             this.rtbRawWPM.Name = "rtbRawWPM";
             this.rtbRawWPM.ReadOnly = true;
             this.rtbRawWPM.TabStop = false;
+            this.rtbRawWPM.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbRawWPM.MouseEnter += new System.EventHandler(this.rtbRawWPM_MouseEnter);
             this.rtbRawWPM.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
@@ -395,6 +400,7 @@ namespace Typing_Test
             this.rtbRawWord.Name = "rtbRawWord";
             this.rtbRawWord.ReadOnly = true;
             this.rtbRawWord.TabStop = false;
+            this.rtbRawWord.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbTestType
             // 
@@ -406,6 +412,7 @@ namespace Typing_Test
             this.rtbTestType.Name = "rtbTestType";
             this.rtbTestType.ReadOnly = true;
             this.rtbTestType.TabStop = false;
+            this.rtbTestType.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbTestTypeWord
             // 
@@ -417,6 +424,7 @@ namespace Typing_Test
             this.rtbTestTypeWord.Name = "rtbTestTypeWord";
             this.rtbTestTypeWord.ReadOnly = true;
             this.rtbTestTypeWord.TabStop = false;
+            this.rtbTestTypeWord.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbWordsWord
             // 
@@ -428,6 +436,7 @@ namespace Typing_Test
             this.rtbWordsWord.Name = "rtbWordsWord";
             this.rtbWordsWord.ReadOnly = true;
             this.rtbWordsWord.TabStop = false;
+            this.rtbWordsWord.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbWordsCounter
             // 
@@ -439,6 +448,7 @@ namespace Typing_Test
             this.rtbWordsCounter.Name = "rtbWordsCounter";
             this.rtbWordsCounter.ReadOnly = true;
             this.rtbWordsCounter.TabStop = false;
+            this.rtbWordsCounter.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbWordsCounter.MouseEnter += new System.EventHandler(this.rtbWordsCounter_MouseEnter);
             this.rtbWordsCounter.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
@@ -452,6 +462,7 @@ namespace Typing_Test
             this.rtbCharactersWord.Name = "rtbCharactersWord";
             this.rtbCharactersWord.ReadOnly = true;
             this.rtbCharactersWord.TabStop = false;
+            this.rtbCharactersWord.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbCharacters
             // 
@@ -463,6 +474,7 @@ namespace Typing_Test
             this.rtbCharacters.Name = "rtbCharacters";
             this.rtbCharacters.ReadOnly = true;
             this.rtbCharacters.TabStop = false;
+            this.rtbCharacters.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbCharacters.MouseEnter += new System.EventHandler(this.rtbCharacters_MouseEnter);
             this.rtbCharacters.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
@@ -476,6 +488,7 @@ namespace Typing_Test
             this.rtbDuration.Name = "rtbDuration";
             this.rtbDuration.ReadOnly = true;
             this.rtbDuration.TabStop = false;
+            this.rtbDuration.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbDuration.MouseEnter += new System.EventHandler(this.rtbDuration_MouseEnter);
             this.rtbDuration.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
@@ -489,6 +502,7 @@ namespace Typing_Test
             this.rtbTimeWord.Name = "rtbTimeWord";
             this.rtbTimeWord.ReadOnly = true;
             this.rtbTimeWord.TabStop = false;
+            this.rtbTimeWord.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbAccuracyWord
             // 
@@ -500,6 +514,7 @@ namespace Typing_Test
             this.rtbAccuracyWord.Name = "rtbAccuracyWord";
             this.rtbAccuracyWord.ReadOnly = true;
             this.rtbAccuracyWord.TabStop = false;
+            this.rtbAccuracyWord.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbAccuracy
             // 
@@ -511,6 +526,7 @@ namespace Typing_Test
             this.rtbAccuracy.Name = "rtbAccuracy";
             this.rtbAccuracy.ReadOnly = true;
             this.rtbAccuracy.TabStop = false;
+            this.rtbAccuracy.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbAccuracy.MouseEnter += new System.EventHandler(this.rtbAccuracy_MouseEnter);
             this.rtbAccuracy.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
@@ -524,6 +540,7 @@ namespace Typing_Test
             this.rtbWPMWord.Name = "rtbWPMWord";
             this.rtbWPMWord.ReadOnly = true;
             this.rtbWPMWord.TabStop = false;
+            this.rtbWPMWord.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             // 
             // rtbFinalWPM
             // 
@@ -535,6 +552,7 @@ namespace Typing_Test
             this.rtbFinalWPM.Name = "rtbFinalWPM";
             this.rtbFinalWPM.ReadOnly = true;
             this.rtbFinalWPM.TabStop = false;
+            this.rtbFinalWPM.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbFinalWPM.MouseEnter += new System.EventHandler(this.rtbFinalWPM_MouseEnter);
             this.rtbFinalWPM.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
@@ -1235,6 +1253,7 @@ namespace Typing_Test
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.Black;
+            this.panel2.Controls.Add(this.groupBox2);
             this.panel2.Controls.Add(this.panel4);
             this.panel2.Controls.Add(this.btnShowAllResults);
             this.panel2.Controls.Add(this.pnlProfileTime);
@@ -1242,15 +1261,41 @@ namespace Typing_Test
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
             // 
+            // label24
+            // 
+            resources.ApplyResources(this.label24, "label24");
+            this.label24.Name = "label24";
+            // 
+            // lbProfileTimeTyping
+            // 
+            resources.ApplyResources(this.lbProfileTimeTyping, "lbProfileTimeTyping");
+            this.lbProfileTimeTyping.Name = "lbProfileTimeTyping";
+            // 
+            // lbProfileTestsStarted
+            // 
+            resources.ApplyResources(this.lbProfileTestsStarted, "lbProfileTestsStarted");
+            this.lbProfileTestsStarted.Name = "lbProfileTestsStarted";
+            // 
+            // label19
+            // 
+            resources.ApplyResources(this.label19, "label19");
+            this.label19.Name = "label19";
+            // 
+            // lbProfileTestsCompleted
+            // 
+            resources.ApplyResources(this.lbProfileTestsCompleted, "lbProfileTestsCompleted");
+            this.lbProfileTestsCompleted.Name = "lbProfileTestsCompleted";
+            // 
+            // label25
+            // 
+            resources.ApplyResources(this.label25, "label25");
+            this.label25.Name = "label25";
+            // 
             // panel4
             // 
-            this.panel4.Controls.Add(this.lbProfileTestsStarted);
-            this.panel4.Controls.Add(this.label25);
             this.panel4.Controls.Add(this.label23);
             this.panel4.Controls.Add(this.label20);
             this.panel4.Controls.Add(this.label21);
-            this.panel4.Controls.Add(this.lbProfileTestsCompleted);
-            this.panel4.Controls.Add(this.label19);
             this.panel4.Controls.Add(this.lbProfileAverageAccuracyLast10Tests);
             this.panel4.Controls.Add(this.lbProfileAverageAccuracy);
             this.panel4.Controls.Add(this.label22);
@@ -1277,16 +1322,6 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.label21, "label21");
             this.label21.Name = "label21";
-            // 
-            // lbProfileTestsCompleted
-            // 
-            resources.ApplyResources(this.lbProfileTestsCompleted, "lbProfileTestsCompleted");
-            this.lbProfileTestsCompleted.Name = "lbProfileTestsCompleted";
-            // 
-            // label19
-            // 
-            resources.ApplyResources(this.label19, "label19");
-            this.label19.Name = "label19";
             // 
             // lbProfileAverageAccuracyLast10Tests
             // 
@@ -1584,15 +1619,19 @@ namespace Typing_Test
             this.btnSettings.TabStop = false;
             this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
             // 
-            // lbProfileTestsStarted
+            // groupBox2
             // 
-            resources.ApplyResources(this.lbProfileTestsStarted, "lbProfileTestsStarted");
-            this.lbProfileTestsStarted.Name = "lbProfileTestsStarted";
-            // 
-            // label25
-            // 
-            resources.ApplyResources(this.label25, "label25");
-            this.label25.Name = "label25";
+            this.groupBox2.Controls.Add(this.label24);
+            this.groupBox2.Controls.Add(this.label25);
+            this.groupBox2.Controls.Add(this.lbProfileTimeTyping);
+            this.groupBox2.Controls.Add(this.lbProfileTestsCompleted);
+            this.groupBox2.Controls.Add(this.lbProfileTestsStarted);
+            this.groupBox2.Controls.Add(this.label19);
+            this.groupBox2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            resources.ApplyResources(this.groupBox2, "groupBox2");
+            this.groupBox2.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.TabStop = false;
             // 
             // TypingTest
             // 
@@ -1655,6 +1694,7 @@ namespace Typing_Test
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).EndInit();
+            this.groupBox2.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1820,6 +1860,9 @@ namespace Typing_Test
         private Panel panel3;
         private Label lbProfileTestsStarted;
         private Label label25;
+        private Label label24;
+        private Label lbProfileTimeTyping;
+        private GroupBox groupBox2;
     }
 }
 

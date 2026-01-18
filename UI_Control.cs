@@ -37,16 +37,11 @@ namespace Typing_Test
 
             pnlKeyboard.Controls.OfType<Label>().ToList().ForEach(lbl => lbl.BackColor = this.BackColor);
             tabs.TabPages.OfType<TabPage>().ToList().ForEach(p => p.BackColor = this.BackColor);
+            flpnlProfile.Controls.OfType<Control>().ToList().ForEach(gb => gb.BackColor = this.BackColor);
+            flpnlSettings.Controls.OfType<Control>().ToList().ForEach(p => p.BackColor = this.BackColor);
 
             flpnlSettings.BackColor = this.BackColor;
             flpnlProfile.BackColor = this.BackColor;
-            pnlColors.BackColor = this.BackColor;
-            pnlLanguage.BackColor = this.BackColor;
-            panel1.BackColor = this.BackColor;
-            panel2.BackColor = this.BackColor;
-            panel3.BackColor = this.BackColor;
-            panel4.BackColor = this.BackColor;
-            pnlConfig.BackColor = this.BackColor;
             pnlKeyboard.BackColor = this.BackColor;
             rtbWords.BackColor = this.BackColor;
             tbType.BackColor = this.BackColor;
@@ -174,6 +169,7 @@ namespace Typing_Test
 
             ResetTest(true);
 
+            lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
             lbProfileTestsStarted.Text = TestRepository.TestsStartedCount().ToString();
             lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount("English").ToString();
 

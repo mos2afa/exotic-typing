@@ -177,14 +177,15 @@ namespace Typing_Test
                 SET value = value + 1
                 WHERE key = 'tests_started'; ";
 
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
-
-            conn.Open();
-
-            cmd.ExecuteNonQuery();
-
-            conn.Close();
+            using (var conn = new SQLiteConnection(Global.ConnectionString))
+            {
+                using (var cmd = new SQLiteCommand(command, conn))
+                {
+                    conn.Open();
+                    cmd.ExecuteNonQuery();
+                    conn.Close();
+                }
+            }
         }
 
         public static int TestsStartedCount()
@@ -205,6 +206,31 @@ namespace Typing_Test
             conn.Close();
 
             return Count;
+        }
+
+        public static TimeSpan TotalTimeTyping()
+        {
+            string command = @"select * from total_time_typing";
+
+            using (var conn = new SQLiteConnection(Global.ConnectionString))
+            using (var cmd = new SQLiteCommand(command, conn))
+            {
+                conn.Open();
+
+                using (var reader = cmd.ExecuteReader())
+                {
+                    if (reader.Read())
+                    {
+                        int H = Convert.ToInt32(reader[0]);
+                        int M = Convert.ToInt32(reader[1]);
+                        int S = Convert.ToInt32(reader[2]);
+
+                        return new TimeSpan(H, M, S);
+                    }
+                }
+            }
+
+            return new TimeSpan(0, 0, 0);
         }
 
         public static DataTable GetTypingTests()
