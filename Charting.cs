@@ -18,7 +18,7 @@ namespace Typing_Test
         }
     }
 
-    class Charting
+    public class Charting
     {
         public static List<WPMCountGroup> GetWPMChart(List<double> sourceListWPM, double minWPM, double maxWPM, double interval)
         {
