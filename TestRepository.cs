@@ -3,6 +3,7 @@ using System;
 using System.Data;
 using System.Data.SQLite;
 using System.IO;
+using System.Collections.Generic;
 
 namespace Typing_Test
 {
@@ -267,6 +268,40 @@ namespace Typing_Test
             }
 
             return dt;
+        }
+
+        public static List<double> ListWPM()
+        {
+            List<double> listWPM = new List<double>();
+
+            string command = @"select WPM from TypingTests";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            try
+            {
+                using (var cmd = new SQLiteCommand(command, conn))
+                {
+                    conn.Open();
+
+                    using (var reader = cmd.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            listWPM.Add(Convert.ToDouble(reader[0]));
+                        }
+                    }
+                }
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+            finally
+            {
+                conn.Close();
+            }
+
+            return listWPM;
         }
 
         public static void ExportTypingTestsToExcel(string FilePath)

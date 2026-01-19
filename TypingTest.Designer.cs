@@ -62,6 +62,8 @@ namespace Typing_Test
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
             this.tbType = new System.Windows.Forms.TextBox();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
@@ -169,6 +171,7 @@ namespace Typing_Test
             this.tabProfile = new System.Windows.Forms.TabPage();
             this.flpnlProfile = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.chartWPM = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.label24 = new System.Windows.Forms.Label();
             this.label25 = new System.Windows.Forms.Label();
@@ -239,6 +242,7 @@ namespace Typing_Test
             this.tabProfile.SuspendLayout();
             this.flpnlProfile.SuspendLayout();
             this.panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).BeginInit();
             this.groupBox2.SuspendLayout();
             this.panel4.SuspendLayout();
             this.pnlProfileTime.SuspendLayout();
@@ -1253,6 +1257,7 @@ namespace Typing_Test
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.Black;
+            this.panel2.Controls.Add(this.chartWPM);
             this.panel2.Controls.Add(this.groupBox2);
             this.panel2.Controls.Add(this.panel4);
             this.panel2.Controls.Add(this.btnShowAllResults);
@@ -1260,6 +1265,17 @@ namespace Typing_Test
             this.panel2.Controls.Add(this.pnlProfileWords);
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
+            // 
+            // chartWPM
+            // 
+            this.chartWPM.BackColor = System.Drawing.Color.Blue;
+            this.chartWPM.BorderlineColor = System.Drawing.Color.Black;
+            chartArea1.Name = "ChartArea1";
+            this.chartWPM.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            this.chartWPM.Legends.Add(legend1);
+            resources.ApplyResources(this.chartWPM, "chartWPM");
+            this.chartWPM.Name = "chartWPM";
             // 
             // groupBox2
             // 
@@ -1687,6 +1703,7 @@ namespace Typing_Test
             this.flpnlProfile.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).EndInit();
             this.groupBox2.ResumeLayout(false);
             this.panel4.ResumeLayout(false);
             this.panel4.PerformLayout();
@@ -1864,6 +1881,7 @@ namespace Typing_Test
         private Label label24;
         private Label lbProfileTimeTyping;
         private GroupBox groupBox2;
+        private System.Windows.Forms.DataVisualization.Charting.Chart chartWPM;
     }
 }
 
