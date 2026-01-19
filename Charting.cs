@@ -1,0 +1,35 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Typing_Test
+{
+    public class WPMCountGroup
+    {
+        public string Range { get; set; }
+        public int Count { get; set; }
+
+        public WPMCountGroup(List<double> sourceListWPM, double From, double To)
+        {
+            Range = $"{From}-{To}\n wpm";
+            Count = sourceListWPM.Count(n => n >= From && n <= To);
+        }
+    }
+
+    class Charting
+    {
+        public static List<WPMCountGroup> GetWPMChart(List<double> sourceListWPM, double minWPM, double maxWPM, double interval)
+        {
+            List<WPMCountGroup> WPMCountGroups = new List<WPMCountGroup>();
+
+            for (double i = minWPM; i < maxWPM; i += interval)
+            {
+                WPMCountGroups.Add(new WPMCountGroup(sourceListWPM, i, i+interval));
+            }
+            return WPMCountGroups;
+        }
+
+    }
+}

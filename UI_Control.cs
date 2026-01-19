@@ -1,8 +1,10 @@
-﻿using System.Collections.Generic;
+﻿using System;
+using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
+using static ClosedXML.Excel.XLPredefinedFormat;
 using static Typing_Test.AppSettings;
 
 namespace Typing_Test
@@ -165,7 +167,7 @@ namespace Typing_Test
             ResetTest();
         }
 
-        void ApplyDarkTheme(Chart chart)
+        void CustomizeChart(Chart chart)
         {
             chart.BackColor = Color.Black;
 
@@ -192,41 +194,41 @@ namespace Typing_Test
                 s.BorderColor = Color.DodgerBlue;
             }
 
+            area.AxisY.TitleForeColor = Color.White;
+            area.AxisY.TitleFont = new Font("Segoe UI", 14);
+            area.AxisY.LabelStyle.Format = "0";
         }
 
-            Series series = new Series("WPM");
         private void ShowWPMChart()
         {
+            if (chartWPM.Series[0].Points.Count > 0)
+                chartWPM.Series[0].Points.Clear();
 
-            List<double> ListWPM = TestRepository.ListWPM();
+            CustomizeChart(chartWPM);
 
-            var groupedData = new[]
-            {
-                new { Range = "21-40", Count = ListWPM.Count(n => n >= 21 && n <= 40) },
-                new { Range = "41-60", Count = ListWPM.Count(n => n >= 41 && n <= 60) },
-                new { Range = "61-80", Count = ListWPM.Count(n => n >= 61 && n <= 80) },
-                new { Range = "81-100", Count = ListWPM.Count(n => n >= 81 && n <= 100) },
-                new { Range = "101-120", Count = ListWPM.Count(n => n >= 101 && n <= 120) },
-                new { Range = "121-140", Count = ListWPM.Count(n => n >= 121 && n <= 140) },
-                new { Range = "141-160", Count = ListWPM.Count(n => n >= 141 && n <= 160) },
-                new { Range = "161-180", Count = ListWPM.Count(n => n >= 161 && n <= 180) },
-                new { Range = "181-200", Count = ListWPM.Count(n => n >= 181 && n <= 200) },
-                new { Range = "201-220", Count = ListWPM.Count(n => n >= 201 && n <= 220) },
-            };
+            chartWPM.ChartAreas[0].AxisY.Title = "Number of tests";
+
+            var sourceListWPM = TestRepository.ListWPM();
+
+            if (sourceListWPM.Count == 0)
+                return;
+
+            // X-Axis
+            double minWPM = 20, maxWPM = sourceListWPM.Max() +20, intervalWPM = 20;
+            var wpmGroups = Charting.GetWPMChart(sourceListWPM, minWPM, maxWPM, intervalWPM);
+
+            foreach (var group in wpmGroups)
+                chartWPM.Series[0].Points.AddXY(group.Range, group.Count);
+
+
+            // Y-Axis
+            var MaxCount = Math.Round((double)(wpmGroups.Max(e => e.Count)/10) *10,2);
 
             chartWPM.ChartAreas[0].AxisY.Minimum = 0;
-            chartWPM.ChartAreas[0].AxisY.Interval = 50;
+            chartWPM.ChartAreas[0].AxisY.Maximum = (int)Math.Ceiling(MaxCount) + 20;
 
-            foreach (var item in groupedData)
-            {
-                series.Points.AddXY(item.Range, item.Count);
-            }
-
-            chartWPM.ChartAreas[0].AxisY.Maximum = groupedData.Max(e=>e.Count) + 50;
-
-            chartWPM.Series.Add(series);
-
-            ApplyDarkTheme(chartWPM);
+            foreach (DataPoint point in chartWPM.Series[0].Points)
+                point.ToolTip = point.YValues[0].ToString();
         }
 
         private void ShowProfile()

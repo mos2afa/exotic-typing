@@ -64,6 +64,7 @@ namespace Typing_Test
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
             System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
             System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.tbType = new System.Windows.Forms.TextBox();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
@@ -1268,14 +1269,16 @@ namespace Typing_Test
             // 
             // chartWPM
             // 
-            this.chartWPM.BackColor = System.Drawing.Color.Blue;
-            this.chartWPM.BorderlineColor = System.Drawing.Color.Black;
             chartArea1.Name = "ChartArea1";
             this.chartWPM.ChartAreas.Add(chartArea1);
             legend1.Name = "Legend1";
             this.chartWPM.Legends.Add(legend1);
             resources.ApplyResources(this.chartWPM, "chartWPM");
             this.chartWPM.Name = "chartWPM";
+            series1.ChartArea = "ChartArea1";
+            series1.Legend = "Legend1";
+            series1.Name = "WPM Count";
+            this.chartWPM.Series.Add(series1);
             // 
             // groupBox2
             // 

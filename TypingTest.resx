@@ -3418,10 +3418,10 @@
     <value>True</value>
   </data>
   <data name="chartWPM.Location" type="System.Drawing.Point, System.Drawing">
-    <value>16, 1139</value>
+    <value>16, 1153</value>
   </data>
   <data name="chartWPM.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1462, 300</value>
+    <value>1426, 421</value>
   </data>
   <data name="chartWPM.TabIndex" type="System.Int32, mscorlib">
     <value>33</value>
