@@ -169,12 +169,13 @@ namespace Typing_Test
             this.tabProfile = new System.Windows.Forms.TabPage();
             this.flpnlProfile = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.label24 = new System.Windows.Forms.Label();
+            this.label25 = new System.Windows.Forms.Label();
             this.lbProfileTimeTyping = new System.Windows.Forms.Label();
+            this.lbProfileTestsCompleted = new System.Windows.Forms.Label();
             this.lbProfileTestsStarted = new System.Windows.Forms.Label();
             this.label19 = new System.Windows.Forms.Label();
-            this.lbProfileTestsCompleted = new System.Windows.Forms.Label();
-            this.label25 = new System.Windows.Forms.Label();
             this.panel4 = new System.Windows.Forms.GroupBox();
             this.label23 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
@@ -222,7 +223,6 @@ namespace Typing_Test
             this.btnRestart = new System.Windows.Forms.Button();
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -239,6 +239,7 @@ namespace Typing_Test
             this.tabProfile.SuspendLayout();
             this.flpnlProfile.SuspendLayout();
             this.panel2.SuspendLayout();
+            this.groupBox2.SuspendLayout();
             this.panel4.SuspendLayout();
             this.pnlProfileTime.SuspendLayout();
             this.pnlProfileWords.SuspendLayout();
@@ -246,7 +247,6 @@ namespace Typing_Test
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
-            this.groupBox2.SuspendLayout();
             this.SuspendLayout();
             // 
             // tbType
@@ -1261,15 +1261,41 @@ namespace Typing_Test
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
             // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.label24);
+            this.groupBox2.Controls.Add(this.label25);
+            this.groupBox2.Controls.Add(this.lbProfileTimeTyping);
+            this.groupBox2.Controls.Add(this.lbProfileTestsCompleted);
+            this.groupBox2.Controls.Add(this.lbProfileTestsStarted);
+            this.groupBox2.Controls.Add(this.label19);
+            this.groupBox2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            resources.ApplyResources(this.groupBox2, "groupBox2");
+            this.groupBox2.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.TabStop = false;
+            // 
             // label24
             // 
             resources.ApplyResources(this.label24, "label24");
             this.label24.Name = "label24";
             // 
+            // label25
+            // 
+            resources.ApplyResources(this.label25, "label25");
+            this.label25.Name = "label25";
+            // 
             // lbProfileTimeTyping
             // 
             resources.ApplyResources(this.lbProfileTimeTyping, "lbProfileTimeTyping");
             this.lbProfileTimeTyping.Name = "lbProfileTimeTyping";
+            this.lbProfileTimeTyping.MouseEnter += new System.EventHandler(this.lbProfileTimeTyping_MouseEnter);
+            this.lbProfileTimeTyping.MouseLeave += new System.EventHandler(this.lbProfileTimeTyping_MouseLeave);
+            // 
+            // lbProfileTestsCompleted
+            // 
+            resources.ApplyResources(this.lbProfileTestsCompleted, "lbProfileTestsCompleted");
+            this.lbProfileTestsCompleted.Name = "lbProfileTestsCompleted";
             // 
             // lbProfileTestsStarted
             // 
@@ -1280,16 +1306,6 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.label19, "label19");
             this.label19.Name = "label19";
-            // 
-            // lbProfileTestsCompleted
-            // 
-            resources.ApplyResources(this.lbProfileTestsCompleted, "lbProfileTestsCompleted");
-            this.lbProfileTestsCompleted.Name = "lbProfileTestsCompleted";
-            // 
-            // label25
-            // 
-            resources.ApplyResources(this.label25, "label25");
-            this.label25.Name = "label25";
             // 
             // panel4
             // 
@@ -1619,20 +1635,6 @@ namespace Typing_Test
             this.btnSettings.TabStop = false;
             this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
             // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.label24);
-            this.groupBox2.Controls.Add(this.label25);
-            this.groupBox2.Controls.Add(this.lbProfileTimeTyping);
-            this.groupBox2.Controls.Add(this.lbProfileTestsCompleted);
-            this.groupBox2.Controls.Add(this.lbProfileTestsStarted);
-            this.groupBox2.Controls.Add(this.label19);
-            this.groupBox2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            resources.ApplyResources(this.groupBox2, "groupBox2");
-            this.groupBox2.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.TabStop = false;
-            // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
@@ -1685,6 +1687,7 @@ namespace Typing_Test
             this.flpnlProfile.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
+            this.groupBox2.ResumeLayout(false);
             this.panel4.ResumeLayout(false);
             this.panel4.PerformLayout();
             this.pnlProfileTime.ResumeLayout(false);
@@ -1693,7 +1696,6 @@ namespace Typing_Test
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).EndInit();
-            this.groupBox2.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 

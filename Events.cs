@@ -376,6 +376,17 @@ namespace Typing_Test
         {
             toolTip.Hide((Control)sender);
         }
+
+        private void lbProfileTimeTyping_MouseEnter(object sender, EventArgs e)
+        {
+            lbProfileTimeTyping.Text = "hh:mm:ss";
+        }
+
+        private void lbProfileTimeTyping_MouseLeave(object sender, EventArgs e)
+        {
+            lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
+        }
+
         #endregion
 
         #region ChangingColors
