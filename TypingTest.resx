@@ -3441,6 +3441,78 @@
   <data name="&gt;&gt;chartWPM.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="lbProfileCurrentStreak.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lbProfileCurrentStreak.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 16.2pt</value>
+  </data>
+  <data name="lbProfileCurrentStreak.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lbProfileCurrentStreak.Location" type="System.Drawing.Point, System.Drawing">
+    <value>222, 120</value>
+  </data>
+  <data name="lbProfileCurrentStreak.Size" type="System.Drawing.Size, System.Drawing">
+    <value>30, 32</value>
+  </data>
+  <data name="lbProfileCurrentStreak.TabIndex" type="System.Int32, mscorlib">
+    <value>46</value>
+  </data>
+  <data name="lbProfileCurrentStreak.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lbProfileCurrentStreak.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;lbProfileCurrentStreak.Name" xml:space="preserve">
+    <value>lbProfileCurrentStreak</value>
+  </data>
+  <data name="&gt;&gt;lbProfileCurrentStreak.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lbProfileCurrentStreak.Parent" xml:space="preserve">
+    <value>groupBox2</value>
+  </data>
+  <data name="&gt;&gt;lbProfileCurrentStreak.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="label26.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label26.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 16.2pt</value>
+  </data>
+  <data name="label26.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label26.Location" type="System.Drawing.Point, System.Drawing">
+    <value>16, 120</value>
+  </data>
+  <data name="label26.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 32</value>
+  </data>
+  <data name="label26.TabIndex" type="System.Int32, mscorlib">
+    <value>45</value>
+  </data>
+  <data name="label26.Text" xml:space="preserve">
+    <value>Current streak:</value>
+  </data>
+  <data name="label26.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="&gt;&gt;label26.Name" xml:space="preserve">
+    <value>label26</value>
+  </data>
+  <data name="&gt;&gt;label26.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label26.Parent" xml:space="preserve">
+    <value>groupBox2</value>
+  </data>
+  <data name="&gt;&gt;label26.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
   <data name="label24.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 13.2000008pt</value>
   </data>
@@ -3448,7 +3520,7 @@
     <value>NoControl</value>
   </data>
   <data name="label24.Location" type="System.Drawing.Point, System.Drawing">
-    <value>984, 61</value>
+    <value>1129, 61</value>
   </data>
   <data name="label24.Size" type="System.Drawing.Size, System.Drawing">
     <value>189, 39</value>
@@ -3472,7 +3544,7 @@
     <value>groupBox2</value>
   </data>
   <data name="&gt;&gt;label24.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="label25.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 13.2000008pt</value>
@@ -3481,7 +3553,7 @@
     <value>NoControl</value>
   </data>
   <data name="label25.Location" type="System.Drawing.Point, System.Drawing">
-    <value>311, 61</value>
+    <value>456, 61</value>
   </data>
   <data name="label25.Size" type="System.Drawing.Size, System.Drawing">
     <value>189, 39</value>
@@ -3505,7 +3577,7 @@
     <value>groupBox2</value>
   </data>
   <data name="&gt;&gt;label25.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="lbProfileTimeTyping.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3514,7 +3586,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbProfileTimeTyping.Location" type="System.Drawing.Point, System.Drawing">
-    <value>947, 100</value>
+    <value>1092, 100</value>
   </data>
   <data name="lbProfileTimeTyping.Size" type="System.Drawing.Size, System.Drawing">
     <value>278, 58</value>
@@ -3538,7 +3610,7 @@
     <value>groupBox2</value>
   </data>
   <data name="&gt;&gt;lbProfileTimeTyping.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="lbProfileTestsCompleted.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3547,7 +3619,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbProfileTestsCompleted.Location" type="System.Drawing.Point, System.Drawing">
-    <value>642, 100</value>
+    <value>787, 100</value>
   </data>
   <data name="lbProfileTestsCompleted.Size" type="System.Drawing.Size, System.Drawing">
     <value>174, 58</value>
@@ -3571,7 +3643,7 @@
     <value>groupBox2</value>
   </data>
   <data name="&gt;&gt;lbProfileTestsCompleted.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>5</value>
   </data>
   <data name="lbProfileTestsStarted.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 30pt</value>
@@ -3580,7 +3652,7 @@
     <value>NoControl</value>
   </data>
   <data name="lbProfileTestsStarted.Location" type="System.Drawing.Point, System.Drawing">
-    <value>316, 100</value>
+    <value>461, 100</value>
   </data>
   <data name="lbProfileTestsStarted.Size" type="System.Drawing.Size, System.Drawing">
     <value>174, 58</value>
@@ -3604,7 +3676,7 @@
     <value>groupBox2</value>
   </data>
   <data name="&gt;&gt;lbProfileTestsStarted.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="label19.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 13.2000008pt</value>
@@ -3613,7 +3685,7 @@
     <value>NoControl</value>
   </data>
   <data name="label19.Location" type="System.Drawing.Point, System.Drawing">
-    <value>636, 61</value>
+    <value>781, 61</value>
   </data>
   <data name="label19.Size" type="System.Drawing.Size, System.Drawing">
     <value>189, 39</value>
@@ -3637,7 +3709,7 @@
     <value>groupBox2</value>
   </data>
   <data name="&gt;&gt;label19.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>7</value>
   </data>
   <data name="groupBox2.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 16.2pt</value>

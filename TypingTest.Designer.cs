@@ -174,6 +174,8 @@ namespace Typing_Test
             this.panel2 = new System.Windows.Forms.Panel();
             this.chartWPM = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.lbProfileCurrentStreak = new System.Windows.Forms.Label();
+            this.label26 = new System.Windows.Forms.Label();
             this.label24 = new System.Windows.Forms.Label();
             this.label25 = new System.Windows.Forms.Label();
             this.lbProfileTimeTyping = new System.Windows.Forms.Label();
@@ -1282,6 +1284,8 @@ namespace Typing_Test
             // 
             // groupBox2
             // 
+            this.groupBox2.Controls.Add(this.lbProfileCurrentStreak);
+            this.groupBox2.Controls.Add(this.label26);
             this.groupBox2.Controls.Add(this.label24);
             this.groupBox2.Controls.Add(this.label25);
             this.groupBox2.Controls.Add(this.lbProfileTimeTyping);
@@ -1293,6 +1297,16 @@ namespace Typing_Test
             this.groupBox2.ForeColor = System.Drawing.Color.DodgerBlue;
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.TabStop = false;
+            // 
+            // lbProfileCurrentStreak
+            // 
+            resources.ApplyResources(this.lbProfileCurrentStreak, "lbProfileCurrentStreak");
+            this.lbProfileCurrentStreak.Name = "lbProfileCurrentStreak";
+            // 
+            // label26
+            // 
+            resources.ApplyResources(this.label26, "label26");
+            this.label26.Name = "label26";
             // 
             // label24
             // 
@@ -1708,6 +1722,7 @@ namespace Typing_Test
             this.panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).EndInit();
             this.groupBox2.ResumeLayout(false);
+            this.groupBox2.PerformLayout();
             this.panel4.ResumeLayout(false);
             this.panel4.PerformLayout();
             this.pnlProfileTime.ResumeLayout(false);
@@ -1885,6 +1900,8 @@ namespace Typing_Test
         private Label lbProfileTimeTyping;
         private GroupBox groupBox2;
         private System.Windows.Forms.DataVisualization.Charting.Chart chartWPM;
+        private Label lbProfileCurrentStreak;
+        private Label label26;
     }
 }
 

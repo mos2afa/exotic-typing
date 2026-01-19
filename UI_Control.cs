@@ -239,13 +239,13 @@ namespace Typing_Test
 
             ShowWPMChart();
 
+            lbProfileCurrentStreak.Text = TestRepository.CurrentStreak().ToString()+" days";
             lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
             lbProfileTestsStarted.Text = TestRepository.TestsStartedCount().ToString();
             lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount("English").ToString();
 
             lbProfileAverageWPM.Text = TestRepository.GetAverageWPM("English").ToString("F0");
             lbProfileAverageWPMLast10Tests.Text = TestRepository.GetAverageWPM("English", 10).ToString("F0");
-
 
             lbProfileAverageAccuracy.Text = TestRepository.GetAverageAccuracy("English").ToString("F0")+"%";
             lbProfileAverageAccuracyLast10Tests.Text = TestRepository.GetAverageAccuracy("English",10).ToString("F0")+"%";

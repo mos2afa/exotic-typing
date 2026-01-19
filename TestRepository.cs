@@ -4,6 +4,9 @@ using System.Data;
 using System.Data.SQLite;
 using System.IO;
 using System.Collections.Generic;
+using System.Windows.Forms;
+using System.Linq;
+using DocumentFormat.OpenXml.Wordprocessing;
 
 namespace Typing_Test
 {
@@ -213,25 +216,88 @@ namespace Typing_Test
         {
             string command = @"select * from total_time_typing";
 
-            using (var conn = new SQLiteConnection(Global.ConnectionString))
-            using (var cmd = new SQLiteCommand(command, conn))
+            var conn = new SQLiteConnection(Global.ConnectionString);
+
+            try
             {
-                conn.Open();
-
-                using (var reader = cmd.ExecuteReader())
+                using (var cmd = new SQLiteCommand(command, conn))
                 {
-                    if (reader.Read())
-                    {
-                        int H = Convert.ToInt32(reader[0]);
-                        int M = Convert.ToInt32(reader[1]);
-                        int S = Convert.ToInt32(reader[2]);
+                    conn.Open();
 
-                        return new TimeSpan(H, M, S);
+                    using (var reader = cmd.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            int H = Convert.ToInt32(reader[0]);
+                            int M = Convert.ToInt32(reader[1]);
+                            int S = Convert.ToInt32(reader[2]);
+
+                            return new TimeSpan(H, M, S);
+                        }
+                    }
+                    conn.Close();
+                }
+
+                return new TimeSpan(0, 0, 0);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error: {ex.Message}");
+                return new TimeSpan(0,0,0);
+            }
+            finally
+            {
+                conn.Close();
+            }
+        }
+
+        public static int CurrentStreak()
+        {
+            HashSet<DateTime> hashSetDays = new HashSet<DateTime>();
+
+            string command = @"select TestDate from TypingTests";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            try
+            {
+                using (var cmd = new SQLiteCommand(command, conn))
+                {
+                    conn.Open();
+
+                    using (var reader = cmd.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            DateTime fullDate = (DateTime)reader[0];
+                            
+                            DateTime day = new DateTime(fullDate.Year, fullDate.Month, fullDate.Day);
+
+                            hashSetDays.Add(day);
+                        }
                     }
                 }
             }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error: {ex.Message}");
+            }
+            finally { conn.Close(); }
 
-            return new TimeSpan(0, 0, 0);
+
+            int counter = 0;
+            DateTime Today = DateTime.Today;
+
+            for( int i = hashSetDays.Count;i>=0;i-- )
+            {
+                if (hashSetDays.Contains(Today))
+                    counter++;
+                else
+                    return counter;
+
+                Today = Today.AddDays(-1);
+            }
+
+            return counter;
         }
 
         public static DataTable GetTypingTests()
