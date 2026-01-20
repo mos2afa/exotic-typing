@@ -187,18 +187,18 @@
       <SubType>Component</SubType>
     </Compile>
     <Compile Include="Events.cs">
-      <SubType>Form</SubType>
+      <SubType>Component</SubType>
     </Compile>
     <Compile Include="Logic.cs" />
     <Compile Include="SegmentedButton.cs">
       <SubType>Component</SubType>
     </Compile>
     <Compile Include="Settings_Control.cs">
-      <SubType>Form</SubType>
+      <SubType>Component</SubType>
     </Compile>
     <Compile Include="TestRepository.cs" />
     <Compile Include="UI_Control.cs">
-      <SubType>Form</SubType>
+      <SubType>Component</SubType>
     </Compile>
     <Compile Include="TypingTest.cs">
       <SubType>Form</SubType>
@@ -208,8 +208,9 @@
     </Compile>
     <Compile Include="Global.cs" />
     <Compile Include="Languages.cs" />
-    <Compile Include="LogicImpure.cs">
-      <SubType>Form</SubType>
+    <Compile Include="LogicImpure.cs"/>
+    <Compile Include="Charting.cs">
+      <SubType>Component</SubType>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -264,7 +265,10 @@
     <Content Include="FodyWeavers.xml" />
     <Content Include="Form Icon.ico" />
   </ItemGroup>
-  <ItemGroup>
+	<ItemGroup>
+		<Reference Include="System.Windows.Forms.DataVisualization" />
+	</ItemGroup>
+	<ItemGroup>
     <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
       <Visible>False</Visible>
       <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>

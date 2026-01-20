@@ -232,7 +232,7 @@ namespace Typing_Test
 
         private void btnBackToProfile_Click(object sender, EventArgs e)
         {
-            tabs.SelectTab(tabProfile);
+            ShowProfile();
         }
 
         #endregion

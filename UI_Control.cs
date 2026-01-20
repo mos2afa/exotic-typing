@@ -4,7 +4,6 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
-using static ClosedXML.Excel.XLPredefinedFormat;
 using static Typing_Test.AppSettings;
 
 namespace Typing_Test
@@ -199,33 +198,68 @@ namespace Typing_Test
             area.AxisY.LabelStyle.Format = "0";
         }
 
-        private void ShowWPMChart()
+        private void ShowWPMGroupChart(List<double> sourceListWPM)
         {
-            if (chartWPM.Series[0].Points.Count > 0)
-                chartWPM.Series[0].Points.Clear();
+            if (chartWPMGroup.Series[0].Points.Count > 0)
+                chartWPMGroup.Series[0].Points.Clear();
 
-            CustomizeChart(chartWPM);
-
-            chartWPM.ChartAreas[0].AxisY.Title = "Number of tests";
-
-            var sourceListWPM = TestRepository.ListWPM();
+            CustomizeChart(chartWPMGroup);
 
             if (sourceListWPM.Count == 0)
                 return;
 
             // X-Axis
             double minWPM = 20, maxWPM = sourceListWPM.Max() +20, intervalWPM = 20;
-            var wpmGroups = Charting.GetWPMChart(sourceListWPM, minWPM, maxWPM, intervalWPM);
+            var wpmGroups = Charting.GetWPMGroupChart(sourceListWPM, minWPM, maxWPM, intervalWPM);
 
             foreach (var group in wpmGroups)
-                chartWPM.Series[0].Points.AddXY(group.Range, group.Count);
+                chartWPMGroup.Series[0].Points.AddXY(group.Range, group.Count);
 
 
             // Y-Axis
             var MaxCount = Math.Round((double)(wpmGroups.Max(e => e.Count)/10) *10,2);
 
+            chartWPMGroup.ChartAreas[0].AxisY.Minimum = 0;
+            chartWPMGroup.ChartAreas[0].AxisY.Maximum = (int)Math.Ceiling(MaxCount) + 20;
+
+            foreach (DataPoint point in chartWPMGroup.Series[0].Points)
+                point.ToolTip = point.YValues[0].ToString();
+        }
+
+        private void ShowWPMChart(List<double> sourceListWPM)
+        {
+            if (chartWPM.Series[0].Points.Count > 0)
+                chartWPM.Series[0].Points.Clear();
+
+            CustomizeChart(chartWPM);
+
+            if (sourceListWPM.Count == 0)
+                return;
+
+            // X-Axis
+
+            foreach (double WPM in sourceListWPM)
+                chartWPM.Series[0].Points.Add(WPM);
+
+            chartWPM.ChartAreas[0].AxisX.MajorGrid.Enabled = false;
+            chartWPM.ChartAreas[0].AxisX.MinorGrid.Enabled = false;
+            chartWPM.ChartAreas[0].AxisX.Interval = 1;
+            chartWPM.ChartAreas[0].AxisX.LabelStyle.Enabled = false;
+
+            var series = chartWPM.Series[0];
+
+            series.ChartType = SeriesChartType.Line;
+            series.BorderWidth = 3;
+
+            series.MarkerStyle = MarkerStyle.Circle;
+            series.MarkerSize = 9;
+
+            // Y-Axis
+            var MaxCount = Math.Round((double)(sourceListWPM.Max() / 10) * 10, 2);
+
             chartWPM.ChartAreas[0].AxisY.Minimum = 0;
             chartWPM.ChartAreas[0].AxisY.Maximum = (int)Math.Ceiling(MaxCount) + 20;
+            chartWPM.ChartAreas[0].AxisY.Title = "WPM";
 
             foreach (DataPoint point in chartWPM.Series[0].Points)
                 point.ToolTip = point.YValues[0].ToString();
@@ -237,7 +271,14 @@ namespace Typing_Test
 
             ResetTest(true);
 
-            ShowWPMChart();
+            List<double> sourceListWPM = TestRepository.ListWPM();
+
+            sourceListWPM = sourceListWPM.Where(WPM => WPM > 10).ToList();
+
+            // Show only last 100 record.
+            ShowWPMChart(sourceListWPM.Skip(Math.Max(0,sourceListWPM.Count-100)).ToList());
+
+            ShowWPMGroupChart(sourceListWPM);
 
             lbProfileCurrentStreak.Text = TestRepository.CurrentStreak().ToString()+" days";
             lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");

@@ -336,17 +336,18 @@ namespace Typing_Test
             return dt;
         }
 
-        public static List<double> ListWPM()
+        public static List<double> ListWPM(int Limit = -1)
         {
             List<double> listWPM = new List<double>();
 
-            string command = @"select WPM from TypingTests";
+            string command = @"select WPM from TypingTests LIMIT @Limit";
 
             var conn = new SQLiteConnection(Global.ConnectionString);
             try
             {
                 using (var cmd = new SQLiteCommand(command, conn))
                 {
+                    cmd.Parameters.AddWithValue("@Limit", Limit);
                     conn.Open();
 
                     using (var reader = cmd.ExecuteReader())

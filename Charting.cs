@@ -13,14 +13,14 @@ namespace Typing_Test
 
         public WPMCountGroup(List<double> sourceListWPM, double From, double To)
         {
-            Range = $"{From}-{To}\n wpm";
-            Count = sourceListWPM.Count(n => n >= From && n <= To);
+            Range = $"{From+1}-{To}\n wpm";
+            Count = sourceListWPM.Count(n => n >= From+1 && n <= To);
         }
     }
 
     public class Charting
     {
-        public static List<WPMCountGroup> GetWPMChart(List<double> sourceListWPM, double minWPM, double maxWPM, double interval)
+        public static List<WPMCountGroup> GetWPMGroupChart(List<double> sourceListWPM, double minWPM, double maxWPM, double interval)
         {
             List<WPMCountGroup> WPMCountGroups = new List<WPMCountGroup>();
 

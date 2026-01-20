@@ -65,6 +65,9 @@ namespace Typing_Test
             System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
             System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
             System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.tbType = new System.Windows.Forms.TextBox();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
@@ -172,7 +175,10 @@ namespace Typing_Test
             this.tabProfile = new System.Windows.Forms.TabPage();
             this.flpnlProfile = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.label28 = new System.Windows.Forms.Label();
+            this.label27 = new System.Windows.Forms.Label();
             this.chartWPM = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            this.chartWPMGroup = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.lbProfileCurrentStreak = new System.Windows.Forms.Label();
             this.label26 = new System.Windows.Forms.Label();
@@ -246,6 +252,7 @@ namespace Typing_Test
             this.flpnlProfile.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chartWPMGroup)).BeginInit();
             this.groupBox2.SuspendLayout();
             this.panel4.SuspendLayout();
             this.pnlProfileTime.SuspendLayout();
@@ -1260,7 +1267,10 @@ namespace Typing_Test
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.Black;
+            this.panel2.Controls.Add(this.label28);
+            this.panel2.Controls.Add(this.label27);
             this.panel2.Controls.Add(this.chartWPM);
+            this.panel2.Controls.Add(this.chartWPMGroup);
             this.panel2.Controls.Add(this.groupBox2);
             this.panel2.Controls.Add(this.panel4);
             this.panel2.Controls.Add(this.btnShowAllResults);
@@ -1268,6 +1278,18 @@ namespace Typing_Test
             this.panel2.Controls.Add(this.pnlProfileWords);
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
+            // 
+            // label28
+            // 
+            resources.ApplyResources(this.label28, "label28");
+            this.label28.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label28.Name = "label28";
+            // 
+            // label27
+            // 
+            resources.ApplyResources(this.label27, "label27");
+            this.label27.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label27.Name = "label27";
             // 
             // chartWPM
             // 
@@ -1278,9 +1300,26 @@ namespace Typing_Test
             resources.ApplyResources(this.chartWPM, "chartWPM");
             this.chartWPM.Name = "chartWPM";
             series1.ChartArea = "ChartArea1";
+            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
+            series1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             series1.Legend = "Legend1";
-            series1.Name = "WPM Count";
+            series1.Name = "WPM";
+            series1.YValuesPerPoint = 2;
             this.chartWPM.Series.Add(series1);
+            // 
+            // chartWPMGroup
+            // 
+            chartArea2.Name = "ChartArea1";
+            this.chartWPMGroup.ChartAreas.Add(chartArea2);
+            legend2.Name = "Legend1";
+            this.chartWPMGroup.Legends.Add(legend2);
+            resources.ApplyResources(this.chartWPMGroup, "chartWPMGroup");
+            this.chartWPMGroup.Name = "chartWPMGroup";
+            series2.ChartArea = "ChartArea1";
+            series2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series2.Legend = "Legend1";
+            series2.Name = "Number of tests";
+            this.chartWPMGroup.Series.Add(series2);
             // 
             // groupBox2
             // 
@@ -1721,6 +1760,7 @@ namespace Typing_Test
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chartWPMGroup)).EndInit();
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             this.panel4.ResumeLayout(false);
@@ -1899,9 +1939,12 @@ namespace Typing_Test
         private Label label24;
         private Label lbProfileTimeTyping;
         private GroupBox groupBox2;
-        private System.Windows.Forms.DataVisualization.Charting.Chart chartWPM;
+        private System.Windows.Forms.DataVisualization.Charting.Chart chartWPMGroup;
         private Label lbProfileCurrentStreak;
         private Label label26;
+        private System.Windows.Forms.DataVisualization.Charting.Chart chartWPM;
+        private Label label27;
+        private Label label28;
     }
 }
 
