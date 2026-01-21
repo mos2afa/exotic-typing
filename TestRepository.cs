@@ -285,16 +285,20 @@ namespace Typing_Test
 
 
             int counter = 0;
-            DateTime Today = DateTime.Today;
+
+            if (hashSetDays.Contains(DateTime.Today))
+                counter++;
+
+            DateTime Yesterday = DateTime.Today.AddDays(-1);// Starting from yesterday.
 
             for( int i = hashSetDays.Count;i>=0;i-- )
             {
-                if (hashSetDays.Contains(Today))
+                if (hashSetDays.Contains(Yesterday))
                     counter++;
                 else
                     return counter;
 
-                Today = Today.AddDays(-1);
+                Yesterday = Yesterday.AddDays(-1);
             }
 
             return counter;
