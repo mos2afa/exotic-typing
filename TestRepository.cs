@@ -174,6 +174,30 @@ namespace Typing_Test
             return Count;
         }
 
+        public static int TestsCompletedCount(string LanguageName,enMode Mode)
+        {
+            int Count = 0;
+
+            string command =
+                @"SELECT COUNT(Id) from TypingTests WHERE
+                    Language = @LanguageName AND
+                    Mode=@Mode";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+            cmd.Parameters.AddWithValue("@Mode", Mode.ToString());
+
+            conn.Open();
+
+            Count = int.Parse(cmd.ExecuteScalar().ToString());
+
+            conn.Close();
+
+            return Count;
+        }
+
         public static void IncrementTestsStarted()
         {
             string command =

@@ -265,6 +265,40 @@ namespace Typing_Test
                 point.ToolTip = point.YValues[0].ToString();
         }
 
+        private void ShowModesChart()
+        {
+            if (chartModes.Series[0].Points.Count > 0)
+                chartModes.Series[0].Points.Clear();
+
+            CustomizeChart(chartModes);
+
+            Dictionary<string, int> modes = new Dictionary<string, int>();
+
+            modes.Add(enMode.Words10.ToString(), TestRepository.TestsCompletedCount("English", enMode.Words10));
+            modes.Add(enMode.Words25.ToString(), TestRepository.TestsCompletedCount("English", enMode.Words25));
+            modes.Add(enMode.Words50.ToString(), TestRepository.TestsCompletedCount("English", enMode.Words50));
+            modes.Add(enMode.Words100.ToString(), TestRepository.TestsCompletedCount("English", enMode.Words100));
+
+            modes.Add(enMode.Time15.ToString(), TestRepository.TestsCompletedCount("English", enMode.Time15));
+            modes.Add(enMode.Time30.ToString(), TestRepository.TestsCompletedCount("English", enMode.Time30));
+            modes.Add(enMode.Time60.ToString(), TestRepository.TestsCompletedCount("English", enMode.Time60));
+            modes.Add(enMode.Time120.ToString(), TestRepository.TestsCompletedCount("English", enMode.Time120));
+
+            List<string> modesToRemove = new List<string>();
+            
+            foreach(var mode in modes)
+            {
+                if(mode.Value == 0)
+                    modesToRemove.Add(mode.Key.ToString());
+            }
+
+            foreach(var mode in modesToRemove)
+                modes.Remove(mode);
+
+            foreach(var item in modes)
+                chartModes.Series[0].Points.AddXY(item.Key.ToString(), item.Value);
+        }
+
         private void ShowProfile()
         {
             tabs.SelectedTab = tabProfile;
@@ -279,6 +313,8 @@ namespace Typing_Test
             ShowWPMChart(sourceListWPM.Skip(Math.Max(0,sourceListWPM.Count-100)).ToList());
 
             ShowWPMGroupChart(sourceListWPM);
+
+            ShowModesChart();
 
             lbProfileCurrentStreak.Text = TestRepository.CurrentStreak().ToString()+" days";
             lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
