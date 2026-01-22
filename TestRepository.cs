@@ -5,8 +5,6 @@ using System.Data.SQLite;
 using System.IO;
 using System.Collections.Generic;
 using System.Windows.Forms;
-using System.Linq;
-using DocumentFormat.OpenXml.Wordprocessing;
 
 namespace Typing_Test
 {
@@ -251,7 +249,11 @@ namespace Typing_Test
             }
         }
 
-        public static int CurrentStreak()
+        /// <summary>
+        /// returns distinct days that played in.
+        /// </summary>
+        /// <returns></returns>
+        private static HashSet<DateTime> _DaysPlayedIn()
         {
             HashSet<DateTime> hashSetDays = new HashSet<DateTime>();
 
@@ -269,7 +271,7 @@ namespace Typing_Test
                         while (reader.Read())
                         {
                             DateTime fullDate = (DateTime)reader[0];
-                            
+
                             DateTime day = new DateTime(fullDate.Year, fullDate.Month, fullDate.Day);
 
                             hashSetDays.Add(day);
@@ -283,17 +285,23 @@ namespace Typing_Test
             }
             finally { conn.Close(); }
 
+            return hashSetDays;
+        }
+
+        public static int CurrentStreak()
+        {
+            HashSet<DateTime> distinctDays = _DaysPlayedIn();
 
             int counter = 0;
 
-            if (hashSetDays.Contains(DateTime.Today))
+            if (distinctDays.Contains(DateTime.Today))
                 counter++;
 
             DateTime Yesterday = DateTime.Today.AddDays(-1);// Starting from yesterday.
 
-            for( int i = hashSetDays.Count;i>=0;i-- )
+            for( int i = 0 ;i < distinctDays.Count;i++ )
             {
-                if (hashSetDays.Contains(Yesterday))
+                if (distinctDays.Contains(Yesterday))
                     counter++;
                 else
                     return counter;
@@ -302,6 +310,11 @@ namespace Typing_Test
             }
 
             return counter;
+        }
+
+        public static bool ClaimedTodayStreak()
+        {
+            return _DaysPlayedIn().Contains(DateTime.Today);
         }
 
         public static DataTable GetTypingTests()

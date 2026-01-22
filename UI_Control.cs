@@ -280,7 +280,7 @@ namespace Typing_Test
 
             ShowWPMGroupChart(sourceListWPM);
 
-            lbProfileCurrentStreak.Text = TestRepository.CurrentStreak().ToString()+" days";
+            lbProfileCurrentStreak.Text = $"Current streak: {TestRepository.CurrentStreak()} days";
             lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
             lbProfileTestsStarted.Text = TestRepository.TestsStartedCount().ToString();
             lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount("English").ToString();

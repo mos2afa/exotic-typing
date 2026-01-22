@@ -181,7 +181,6 @@ namespace Typing_Test
             this.chartWPMGroup = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.lbProfileCurrentStreak = new System.Windows.Forms.Label();
-            this.label26 = new System.Windows.Forms.Label();
             this.label24 = new System.Windows.Forms.Label();
             this.label25 = new System.Windows.Forms.Label();
             this.lbProfileTimeTyping = new System.Windows.Forms.Label();
@@ -1324,7 +1323,6 @@ namespace Typing_Test
             // groupBox2
             // 
             this.groupBox2.Controls.Add(this.lbProfileCurrentStreak);
-            this.groupBox2.Controls.Add(this.label26);
             this.groupBox2.Controls.Add(this.label24);
             this.groupBox2.Controls.Add(this.label25);
             this.groupBox2.Controls.Add(this.lbProfileTimeTyping);
@@ -1341,11 +1339,8 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.lbProfileCurrentStreak, "lbProfileCurrentStreak");
             this.lbProfileCurrentStreak.Name = "lbProfileCurrentStreak";
-            // 
-            // label26
-            // 
-            resources.ApplyResources(this.label26, "label26");
-            this.label26.Name = "label26";
+            this.lbProfileCurrentStreak.MouseEnter += new System.EventHandler(this.lbProfileCurrentStreak_MouseEnter);
+            this.lbProfileCurrentStreak.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
             // 
             // label24
             // 
@@ -1941,7 +1936,6 @@ namespace Typing_Test
         private GroupBox groupBox2;
         private System.Windows.Forms.DataVisualization.Charting.Chart chartWPMGroup;
         private Label lbProfileCurrentStreak;
-        private Label label26;
         private System.Windows.Forms.DataVisualization.Charting.Chart chartWPM;
         private Label label27;
         private Label label28;

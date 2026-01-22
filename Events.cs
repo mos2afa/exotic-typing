@@ -301,7 +301,7 @@ namespace Typing_Test
 
         #endregion
 
-        #region MouseEnterCounters
+        #region MouseEnter
         private void rtbFinalWPM_MouseEnter(object sender, EventArgs e)
         {
             toolTip.Show(
@@ -385,6 +385,28 @@ namespace Typing_Test
         private void lbProfileTimeTyping_MouseLeave(object sender, EventArgs e)
         {
             lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
+        }
+
+        private void lbProfileCurrentStreak_MouseEnter(object sender, EventArgs e)
+        {
+            bool ClaimedToday = TestRepository.ClaimedTodayStreak();
+
+            string tip = $"Claimed today: {(ClaimedToday ? "yes" : "no")}";
+
+            if (ClaimedToday)
+            {
+                TimeSpan ComeBackIn = DateTime.Today.AddDays(1) - DateTime.Now;
+                byte ComeBackInHours = (byte)Math.Round(ComeBackIn.TotalHours);
+
+                tip += $"\nCome back in: {ComeBackInHours} hour{(ComeBackInHours == 1 ?"":"s")}";
+            }
+
+            toolTip.Show(
+                tip,
+                lbProfileCurrentStreak,
+                10+lbProfileCurrentStreak.Size.Width,
+                0
+            );
         }
 
         #endregion
