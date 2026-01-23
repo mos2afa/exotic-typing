@@ -150,6 +150,38 @@ namespace Typing_Test
             return AvgAccuracy;
         }
 
+        /// <summary>
+        /// Limit = Number of last tests to include,<br/>
+        /// -1 for overall.
+        /// </summary>
+        public static double GetAverageRawWPM(string LanguageName, int Limit = -1)
+        {
+            double AvgRawWPM = 0.0;
+
+            string command =
+                @"SELECT IFNULL( AVG(RawWPM),0 )
+                FROM(
+                        SELECT RawWPM FROM TypingTests WHERE
+                        Language = @LanguageName
+                        ORDER BY Id DESC
+                        LIMIT @Limit
+                    )";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+            cmd.Parameters.AddWithValue("@Limit", Limit);
+
+            conn.Open();
+
+            AvgRawWPM = Convert.ToDouble(cmd.ExecuteScalar());
+
+            conn.Close();
+
+            return AvgRawWPM;
+        }
+
         public static int TestsCompletedCount(string LanguageName)
         {
             int Count = 0;

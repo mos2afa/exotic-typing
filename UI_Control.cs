@@ -168,22 +168,22 @@ namespace Typing_Test
 
         void CustomizeChart(Chart chart)
         {
-            chart.BackColor = Color.Black;
+            chart.BackColor = this.BackColor;
 
             var area = chart.ChartAreas[0];
-            area.BackColor = Color.Black;
+            area.BackColor = this.BackColor;
 
-            area.AxisX.LabelStyle.ForeColor = Color.White;
-            area.AxisY.LabelStyle.ForeColor = Color.White;
+            area.AxisX.LabelStyle.ForeColor = Color.DodgerBlue;
+            area.AxisY.LabelStyle.ForeColor = Color.DodgerBlue;
 
-            area.AxisX.LineColor = Color.White;
-            area.AxisY.LineColor = Color.White;
+            area.AxisX.LineColor = Color.DodgerBlue;
+            area.AxisY.LineColor = Color.DodgerBlue;
 
-            area.AxisX.MajorGrid.LineColor = Color.White;
-            area.AxisY.MajorGrid.LineColor = Color.White;
+            area.AxisX.MajorGrid.LineColor = Color.DodgerBlue;
+            area.AxisY.MajorGrid.LineColor = Color.DodgerBlue;
 
-            area.AxisX.MajorTickMark.LineColor = Color.White;
-            area.AxisY.MajorTickMark.LineColor = Color.White;
+            area.AxisX.MajorTickMark.LineColor = Color.DodgerBlue;
+            area.AxisY.MajorTickMark.LineColor = Color.DodgerBlue;
 
             area.AxisX.Interval = 1;
 
@@ -193,7 +193,7 @@ namespace Typing_Test
                 s.BorderColor = Color.DodgerBlue;
             }
 
-            area.AxisY.TitleForeColor = Color.White;
+            area.AxisY.TitleForeColor = Color.DodgerBlue;
             area.AxisY.TitleFont = new Font("Segoe UI", 14);
             area.AxisY.LabelStyle.Format = "0";
         }
@@ -220,7 +220,7 @@ namespace Typing_Test
             var MaxCount = Math.Round((double)(wpmGroups.Max(e => e.Count)/10) *10,2);
 
             chartWPMGroup.ChartAreas[0].AxisY.Minimum = 0;
-            chartWPMGroup.ChartAreas[0].AxisY.Maximum = (int)Math.Ceiling(MaxCount) + 20;
+            chartWPMGroup.ChartAreas[0].AxisY.Maximum = (int)Math.Ceiling(MaxCount) + 50;
 
             foreach (DataPoint point in chartWPMGroup.Series[0].Points)
                 point.ToolTip = point.YValues[0].ToString();
@@ -249,10 +249,10 @@ namespace Typing_Test
             var series = chartWPM.Series[0];
 
             series.ChartType = SeriesChartType.Line;
-            series.BorderWidth = 3;
+            series.BorderWidth = 2;
 
             series.MarkerStyle = MarkerStyle.Circle;
-            series.MarkerSize = 9;
+            series.MarkerSize = 6;
 
             // Y-Axis
             var MaxCount = Math.Round((double)(sourceListWPM.Max() / 10) * 10, 2);
@@ -285,11 +285,15 @@ namespace Typing_Test
             lbProfileTestsStarted.Text = TestRepository.TestsStartedCount().ToString();
             lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount("English").ToString();
 
+
             lbProfileAverageWPM.Text = TestRepository.GetAverageWPM("English").ToString("F0");
             lbProfileAverageWPMLast10Tests.Text = TestRepository.GetAverageWPM("English", 10).ToString("F0");
 
             lbProfileAverageAccuracy.Text = TestRepository.GetAverageAccuracy("English").ToString("F0")+"%";
             lbProfileAverageAccuracyLast10Tests.Text = TestRepository.GetAverageAccuracy("English",10).ToString("F0")+"%";
+
+            lbProfileAverageRaw.Text = TestRepository.GetAverageRawWPM("English").ToString("F0");
+            lbProfileAverageRawLast10Tests.Text = TestRepository.GetAverageRawWPM("English",10).ToString("F0");
 
 
 

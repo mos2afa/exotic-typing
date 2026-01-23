@@ -33,10 +33,10 @@ namespace Typing_Test
             sbtnTypeBarVisible.Select(settings.TypeBarVisible ? "On" : "Off");
 
             if (settings.TypeBarVisible)
-                tbType.Location = new Point(btnRestart.Location.X - tbType.Size.Width - 5, btnRestart.Location.Y);
+                ShowTypeBar();
             else
-                tbType.Location = new Point(-1000, -1000);
-            
+                HideTypeBar();
+
             sbtnMode.SelectedColor = color(settings.SelectColor);
             sbtnWordsModes.SelectedColor = color(settings.SelectColor);
             sbtnTimeModes.SelectedColor = color(settings.SelectColor);
@@ -152,10 +152,6 @@ namespace Typing_Test
 
             Clipboard.SetText(jsonString);
         }
-
-        
-
-        
 
         private void CheckCapsLock()
         {

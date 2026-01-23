@@ -177,9 +177,9 @@ namespace Typing_Test
             this.panel2 = new System.Windows.Forms.Panel();
             this.label28 = new System.Windows.Forms.Label();
             this.label27 = new System.Windows.Forms.Label();
-            this.chartWPM = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.chartWPMGroup = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.llbShowAllHistory = new System.Windows.Forms.LinkLabel();
             this.lbProfileCurrentStreak = new System.Windows.Forms.Label();
             this.label24 = new System.Windows.Forms.Label();
             this.label25 = new System.Windows.Forms.Label();
@@ -187,18 +187,6 @@ namespace Typing_Test
             this.lbProfileTestsCompleted = new System.Windows.Forms.Label();
             this.lbProfileTestsStarted = new System.Windows.Forms.Label();
             this.label19 = new System.Windows.Forms.Label();
-            this.panel4 = new System.Windows.Forms.GroupBox();
-            this.label23 = new System.Windows.Forms.Label();
-            this.label20 = new System.Windows.Forms.Label();
-            this.label21 = new System.Windows.Forms.Label();
-            this.lbProfileAverageAccuracyLast10Tests = new System.Windows.Forms.Label();
-            this.lbProfileAverageAccuracy = new System.Windows.Forms.Label();
-            this.label22 = new System.Windows.Forms.Label();
-            this.lbProfileAverageWPMLast10Tests = new System.Windows.Forms.Label();
-            this.label18 = new System.Windows.Forms.Label();
-            this.lbProfileAverageWPM = new System.Windows.Forms.Label();
-            this.label17 = new System.Windows.Forms.Label();
-            this.btnShowAllResults = new System.Windows.Forms.Button();
             this.pnlProfileTime = new System.Windows.Forms.GroupBox();
             this.label7 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
@@ -225,6 +213,23 @@ namespace Typing_Test
             this.lbProfileWords50WPM = new System.Windows.Forms.Label();
             this.lbProfileWords25WPM = new System.Windows.Forms.Label();
             this.lbProfileWords10WPM = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.GroupBox();
+            this.label30 = new System.Windows.Forms.Label();
+            this.label26 = new System.Windows.Forms.Label();
+            this.label29 = new System.Windows.Forms.Label();
+            this.lbProfileAverageRawLast10Tests = new System.Windows.Forms.Label();
+            this.lbProfileAverageRaw = new System.Windows.Forms.Label();
+            this.label23 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.label21 = new System.Windows.Forms.Label();
+            this.lbProfileAverageAccuracyLast10Tests = new System.Windows.Forms.Label();
+            this.lbProfileAverageAccuracy = new System.Windows.Forms.Label();
+            this.label22 = new System.Windows.Forms.Label();
+            this.lbProfileAverageWPMLast10Tests = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
+            this.lbProfileAverageWPM = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
+            this.chartWPM = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.panel3 = new System.Windows.Forms.Panel();
             this.sbtnMode = new CustomControls.SegmentedButton();
             this.sbtnTimeModes = new CustomControls.SegmentedButton();
@@ -250,12 +255,12 @@ namespace Typing_Test
             this.tabProfile.SuspendLayout();
             this.flpnlProfile.SuspendLayout();
             this.panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.chartWPMGroup)).BeginInit();
             this.groupBox2.SuspendLayout();
-            this.panel4.SuspendLayout();
             this.pnlProfileTime.SuspendLayout();
             this.pnlProfileWords.SuspendLayout();
+            this.panel4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnTyping)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).BeginInit();
@@ -1268,13 +1273,12 @@ namespace Typing_Test
             this.panel2.BackColor = System.Drawing.Color.Black;
             this.panel2.Controls.Add(this.label28);
             this.panel2.Controls.Add(this.label27);
-            this.panel2.Controls.Add(this.chartWPM);
             this.panel2.Controls.Add(this.chartWPMGroup);
             this.panel2.Controls.Add(this.groupBox2);
-            this.panel2.Controls.Add(this.panel4);
-            this.panel2.Controls.Add(this.btnShowAllResults);
             this.panel2.Controls.Add(this.pnlProfileTime);
             this.panel2.Controls.Add(this.pnlProfileWords);
+            this.panel2.Controls.Add(this.panel4);
+            this.panel2.Controls.Add(this.chartWPM);
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
             // 
@@ -1290,38 +1294,23 @@ namespace Typing_Test
             this.label27.ForeColor = System.Drawing.Color.DodgerBlue;
             this.label27.Name = "label27";
             // 
-            // chartWPM
-            // 
-            chartArea1.Name = "ChartArea1";
-            this.chartWPM.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            this.chartWPM.Legends.Add(legend1);
-            resources.ApplyResources(this.chartWPM, "chartWPM");
-            this.chartWPM.Name = "chartWPM";
-            series1.ChartArea = "ChartArea1";
-            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
-            series1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series1.Legend = "Legend1";
-            series1.Name = "WPM";
-            series1.YValuesPerPoint = 2;
-            this.chartWPM.Series.Add(series1);
-            // 
             // chartWPMGroup
             // 
-            chartArea2.Name = "ChartArea1";
-            this.chartWPMGroup.ChartAreas.Add(chartArea2);
-            legend2.Name = "Legend1";
-            this.chartWPMGroup.Legends.Add(legend2);
+            chartArea1.Name = "ChartArea1";
+            this.chartWPMGroup.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            this.chartWPMGroup.Legends.Add(legend1);
             resources.ApplyResources(this.chartWPMGroup, "chartWPMGroup");
             this.chartWPMGroup.Name = "chartWPMGroup";
-            series2.ChartArea = "ChartArea1";
-            series2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series2.Legend = "Legend1";
-            series2.Name = "Number of tests";
-            this.chartWPMGroup.Series.Add(series2);
+            series1.ChartArea = "ChartArea1";
+            series1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series1.Legend = "Legend1";
+            series1.Name = "Number of tests";
+            this.chartWPMGroup.Series.Add(series1);
             // 
             // groupBox2
             // 
+            this.groupBox2.Controls.Add(this.llbShowAllHistory);
             this.groupBox2.Controls.Add(this.lbProfileCurrentStreak);
             this.groupBox2.Controls.Add(this.label24);
             this.groupBox2.Controls.Add(this.label25);
@@ -1334,6 +1323,14 @@ namespace Typing_Test
             this.groupBox2.ForeColor = System.Drawing.Color.DodgerBlue;
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.TabStop = false;
+            // 
+            // llbShowAllHistory
+            // 
+            resources.ApplyResources(this.llbShowAllHistory, "llbShowAllHistory");
+            this.llbShowAllHistory.LinkColor = System.Drawing.Color.DodgerBlue;
+            this.llbShowAllHistory.Name = "llbShowAllHistory";
+            this.llbShowAllHistory.TabStop = true;
+            this.llbShowAllHistory.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llbShowAllHistory_LinkClicked);
             // 
             // lbProfileCurrentStreak
             // 
@@ -1373,83 +1370,6 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.label19, "label19");
             this.label19.Name = "label19";
-            // 
-            // panel4
-            // 
-            this.panel4.Controls.Add(this.label23);
-            this.panel4.Controls.Add(this.label20);
-            this.panel4.Controls.Add(this.label21);
-            this.panel4.Controls.Add(this.lbProfileAverageAccuracyLast10Tests);
-            this.panel4.Controls.Add(this.lbProfileAverageAccuracy);
-            this.panel4.Controls.Add(this.label22);
-            this.panel4.Controls.Add(this.lbProfileAverageWPMLast10Tests);
-            this.panel4.Controls.Add(this.label18);
-            this.panel4.Controls.Add(this.lbProfileAverageWPM);
-            this.panel4.Controls.Add(this.label17);
-            resources.ApplyResources(this.panel4, "panel4");
-            this.panel4.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.panel4.Name = "panel4";
-            this.panel4.TabStop = false;
-            // 
-            // label23
-            // 
-            resources.ApplyResources(this.label23, "label23");
-            this.label23.Name = "label23";
-            // 
-            // label20
-            // 
-            resources.ApplyResources(this.label20, "label20");
-            this.label20.Name = "label20";
-            // 
-            // label21
-            // 
-            resources.ApplyResources(this.label21, "label21");
-            this.label21.Name = "label21";
-            // 
-            // lbProfileAverageAccuracyLast10Tests
-            // 
-            resources.ApplyResources(this.lbProfileAverageAccuracyLast10Tests, "lbProfileAverageAccuracyLast10Tests");
-            this.lbProfileAverageAccuracyLast10Tests.Name = "lbProfileAverageAccuracyLast10Tests";
-            // 
-            // lbProfileAverageAccuracy
-            // 
-            resources.ApplyResources(this.lbProfileAverageAccuracy, "lbProfileAverageAccuracy");
-            this.lbProfileAverageAccuracy.Name = "lbProfileAverageAccuracy";
-            // 
-            // label22
-            // 
-            resources.ApplyResources(this.label22, "label22");
-            this.label22.Name = "label22";
-            // 
-            // lbProfileAverageWPMLast10Tests
-            // 
-            resources.ApplyResources(this.lbProfileAverageWPMLast10Tests, "lbProfileAverageWPMLast10Tests");
-            this.lbProfileAverageWPMLast10Tests.Name = "lbProfileAverageWPMLast10Tests";
-            // 
-            // label18
-            // 
-            resources.ApplyResources(this.label18, "label18");
-            this.label18.Name = "label18";
-            // 
-            // lbProfileAverageWPM
-            // 
-            resources.ApplyResources(this.lbProfileAverageWPM, "lbProfileAverageWPM");
-            this.lbProfileAverageWPM.Name = "lbProfileAverageWPM";
-            // 
-            // label17
-            // 
-            resources.ApplyResources(this.label17, "label17");
-            this.label17.Name = "label17";
-            // 
-            // btnShowAllResults
-            // 
-            resources.ApplyResources(this.btnShowAllResults, "btnShowAllResults");
-            this.btnShowAllResults.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnShowAllResults.FlatAppearance.BorderColor = System.Drawing.Color.DodgerBlue;
-            this.btnShowAllResults.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.btnShowAllResults.Name = "btnShowAllResults";
-            this.btnShowAllResults.TabStop = false;
-            this.btnShowAllResults.Click += new System.EventHandler(this.lbShowResults_Click);
             // 
             // pnlProfileTime
             // 
@@ -1610,6 +1530,119 @@ namespace Typing_Test
             resources.ApplyResources(this.lbProfileWords10WPM, "lbProfileWords10WPM");
             this.lbProfileWords10WPM.Name = "lbProfileWords10WPM";
             // 
+            // panel4
+            // 
+            this.panel4.Controls.Add(this.label30);
+            this.panel4.Controls.Add(this.label26);
+            this.panel4.Controls.Add(this.label29);
+            this.panel4.Controls.Add(this.lbProfileAverageRawLast10Tests);
+            this.panel4.Controls.Add(this.lbProfileAverageRaw);
+            this.panel4.Controls.Add(this.label23);
+            this.panel4.Controls.Add(this.label20);
+            this.panel4.Controls.Add(this.label21);
+            this.panel4.Controls.Add(this.lbProfileAverageAccuracyLast10Tests);
+            this.panel4.Controls.Add(this.lbProfileAverageAccuracy);
+            this.panel4.Controls.Add(this.label22);
+            this.panel4.Controls.Add(this.lbProfileAverageWPMLast10Tests);
+            this.panel4.Controls.Add(this.label18);
+            this.panel4.Controls.Add(this.lbProfileAverageWPM);
+            this.panel4.Controls.Add(this.label17);
+            resources.ApplyResources(this.panel4, "panel4");
+            this.panel4.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.panel4.Name = "panel4";
+            this.panel4.TabStop = false;
+            // 
+            // label30
+            // 
+            resources.ApplyResources(this.label30, "label30");
+            this.label30.Name = "label30";
+            // 
+            // label26
+            // 
+            resources.ApplyResources(this.label26, "label26");
+            this.label26.Name = "label26";
+            // 
+            // label29
+            // 
+            resources.ApplyResources(this.label29, "label29");
+            this.label29.Name = "label29";
+            // 
+            // lbProfileAverageRawLast10Tests
+            // 
+            resources.ApplyResources(this.lbProfileAverageRawLast10Tests, "lbProfileAverageRawLast10Tests");
+            this.lbProfileAverageRawLast10Tests.Name = "lbProfileAverageRawLast10Tests";
+            // 
+            // lbProfileAverageRaw
+            // 
+            resources.ApplyResources(this.lbProfileAverageRaw, "lbProfileAverageRaw");
+            this.lbProfileAverageRaw.Name = "lbProfileAverageRaw";
+            // 
+            // label23
+            // 
+            resources.ApplyResources(this.label23, "label23");
+            this.label23.Name = "label23";
+            // 
+            // label20
+            // 
+            resources.ApplyResources(this.label20, "label20");
+            this.label20.Name = "label20";
+            // 
+            // label21
+            // 
+            resources.ApplyResources(this.label21, "label21");
+            this.label21.Name = "label21";
+            // 
+            // lbProfileAverageAccuracyLast10Tests
+            // 
+            resources.ApplyResources(this.lbProfileAverageAccuracyLast10Tests, "lbProfileAverageAccuracyLast10Tests");
+            this.lbProfileAverageAccuracyLast10Tests.Name = "lbProfileAverageAccuracyLast10Tests";
+            // 
+            // lbProfileAverageAccuracy
+            // 
+            resources.ApplyResources(this.lbProfileAverageAccuracy, "lbProfileAverageAccuracy");
+            this.lbProfileAverageAccuracy.Name = "lbProfileAverageAccuracy";
+            // 
+            // label22
+            // 
+            resources.ApplyResources(this.label22, "label22");
+            this.label22.Name = "label22";
+            // 
+            // lbProfileAverageWPMLast10Tests
+            // 
+            resources.ApplyResources(this.lbProfileAverageWPMLast10Tests, "lbProfileAverageWPMLast10Tests");
+            this.lbProfileAverageWPMLast10Tests.Name = "lbProfileAverageWPMLast10Tests";
+            // 
+            // label18
+            // 
+            resources.ApplyResources(this.label18, "label18");
+            this.label18.Name = "label18";
+            // 
+            // lbProfileAverageWPM
+            // 
+            resources.ApplyResources(this.lbProfileAverageWPM, "lbProfileAverageWPM");
+            this.lbProfileAverageWPM.Name = "lbProfileAverageWPM";
+            // 
+            // label17
+            // 
+            resources.ApplyResources(this.label17, "label17");
+            this.label17.Name = "label17";
+            // 
+            // chartWPM
+            // 
+            chartArea2.Name = "ChartArea1";
+            this.chartWPM.ChartAreas.Add(chartArea2);
+            legend2.Name = "Legend1";
+            this.chartWPM.Legends.Add(legend2);
+            resources.ApplyResources(this.chartWPM, "chartWPM");
+            this.chartWPM.Name = "chartWPM";
+            series2.ChartArea = "ChartArea1";
+            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
+            series2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series2.Legend = "Legend1";
+            series2.Name = "WPM";
+            series2.YValuesPerPoint = 2;
+            this.chartWPM.Series.Add(series2);
+            // 
             // panel3
             // 
             this.panel3.BackColor = System.Drawing.Color.Black;
@@ -1754,14 +1787,14 @@ namespace Typing_Test
             this.flpnlProfile.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.chartWPMGroup)).EndInit();
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
             this.pnlProfileTime.ResumeLayout(false);
             this.pnlProfileWords.ResumeLayout(false);
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.chartWPM)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnTyping)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnProfile)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).EndInit();
@@ -1878,7 +1911,6 @@ namespace Typing_Test
         private Label lbProfileTime60WPM;
         private Label lbProfileTime30WPM;
         private Label lbProfileTime15WPM;
-        private Button btnShowAllResults;
         private Button btnBackToProfile;
         private FlowLayoutPanel flpnlSettings;
         private Panel pnlColors;
@@ -1939,6 +1971,12 @@ namespace Typing_Test
         private System.Windows.Forms.DataVisualization.Charting.Chart chartWPM;
         private Label label27;
         private Label label28;
+        private Label label30;
+        private Label label26;
+        private Label label29;
+        private Label lbProfileAverageRawLast10Tests;
+        private Label lbProfileAverageRaw;
+        private LinkLabel llbShowAllHistory;
     }
 }
 

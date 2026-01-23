@@ -225,7 +225,7 @@ namespace Typing_Test
             }
         }
 
-        private void lbShowResults_Click(object sender, EventArgs e)
+        private void llbShowAllHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             PerformShowResultsButton();
         }
@@ -422,15 +422,11 @@ namespace Typing_Test
         {
             rtbWords.ForeColor = clrbtnFont.SelectedColor;
             Settings.FontColor = color(rtbWords.ForeColor);
-
-            SetFirstWordColor();
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
         {
             Settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
-
-            SetFirstWordColor();
         }
 
         private void lbChangeCorrectWordColor_Click(object sender, EventArgs e)
