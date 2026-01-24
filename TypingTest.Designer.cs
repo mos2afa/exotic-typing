@@ -179,6 +179,13 @@ namespace Typing_Test
             this.label27 = new System.Windows.Forms.Label();
             this.chartWPMGroup = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.panel7 = new System.Windows.Forms.Panel();
+            this.panel6 = new System.Windows.Forms.Panel();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.label31 = new System.Windows.Forms.Label();
+            this.lbProfileTotalCharacters = new System.Windows.Forms.Label();
+            this.lbProfileTotalWords = new System.Windows.Forms.Label();
+            this.label34 = new System.Windows.Forms.Label();
             this.llbShowAllHistory = new System.Windows.Forms.LinkLabel();
             this.lbProfileCurrentStreak = new System.Windows.Forms.Label();
             this.label24 = new System.Windows.Forms.Label();
@@ -214,10 +221,10 @@ namespace Typing_Test
             this.lbProfileWords25WPM = new System.Windows.Forms.Label();
             this.lbProfileWords10WPM = new System.Windows.Forms.Label();
             this.panel4 = new System.Windows.Forms.GroupBox();
+            this.lbProfileAverageRawLast10Tests = new System.Windows.Forms.Label();
             this.label30 = new System.Windows.Forms.Label();
             this.label26 = new System.Windows.Forms.Label();
             this.label29 = new System.Windows.Forms.Label();
-            this.lbProfileAverageRawLast10Tests = new System.Windows.Forms.Label();
             this.lbProfileAverageRaw = new System.Windows.Forms.Label();
             this.label23 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
@@ -1310,6 +1317,13 @@ namespace Typing_Test
             // 
             // groupBox2
             // 
+            this.groupBox2.Controls.Add(this.panel7);
+            this.groupBox2.Controls.Add(this.panel6);
+            this.groupBox2.Controls.Add(this.panel5);
+            this.groupBox2.Controls.Add(this.label31);
+            this.groupBox2.Controls.Add(this.lbProfileTotalCharacters);
+            this.groupBox2.Controls.Add(this.lbProfileTotalWords);
+            this.groupBox2.Controls.Add(this.label34);
             this.groupBox2.Controls.Add(this.llbShowAllHistory);
             this.groupBox2.Controls.Add(this.lbProfileCurrentStreak);
             this.groupBox2.Controls.Add(this.label24);
@@ -1323,6 +1337,44 @@ namespace Typing_Test
             this.groupBox2.ForeColor = System.Drawing.Color.DodgerBlue;
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.TabStop = false;
+            // 
+            // panel7
+            // 
+            this.panel7.BackColor = System.Drawing.Color.White;
+            resources.ApplyResources(this.panel7, "panel7");
+            this.panel7.Name = "panel7";
+            // 
+            // panel6
+            // 
+            this.panel6.BackColor = System.Drawing.Color.White;
+            resources.ApplyResources(this.panel6, "panel6");
+            this.panel6.Name = "panel6";
+            // 
+            // panel5
+            // 
+            this.panel5.BackColor = System.Drawing.Color.White;
+            resources.ApplyResources(this.panel5, "panel5");
+            this.panel5.Name = "panel5";
+            // 
+            // label31
+            // 
+            resources.ApplyResources(this.label31, "label31");
+            this.label31.Name = "label31";
+            // 
+            // lbProfileTotalCharacters
+            // 
+            resources.ApplyResources(this.lbProfileTotalCharacters, "lbProfileTotalCharacters");
+            this.lbProfileTotalCharacters.Name = "lbProfileTotalCharacters";
+            // 
+            // lbProfileTotalWords
+            // 
+            resources.ApplyResources(this.lbProfileTotalWords, "lbProfileTotalWords");
+            this.lbProfileTotalWords.Name = "lbProfileTotalWords";
+            // 
+            // label34
+            // 
+            resources.ApplyResources(this.label34, "label34");
+            this.label34.Name = "label34";
             // 
             // llbShowAllHistory
             // 
@@ -1532,10 +1584,10 @@ namespace Typing_Test
             // 
             // panel4
             // 
+            this.panel4.Controls.Add(this.lbProfileAverageRawLast10Tests);
             this.panel4.Controls.Add(this.label30);
             this.panel4.Controls.Add(this.label26);
             this.panel4.Controls.Add(this.label29);
-            this.panel4.Controls.Add(this.lbProfileAverageRawLast10Tests);
             this.panel4.Controls.Add(this.lbProfileAverageRaw);
             this.panel4.Controls.Add(this.label23);
             this.panel4.Controls.Add(this.label20);
@@ -1552,6 +1604,11 @@ namespace Typing_Test
             this.panel4.Name = "panel4";
             this.panel4.TabStop = false;
             // 
+            // lbProfileAverageRawLast10Tests
+            // 
+            resources.ApplyResources(this.lbProfileAverageRawLast10Tests, "lbProfileAverageRawLast10Tests");
+            this.lbProfileAverageRawLast10Tests.Name = "lbProfileAverageRawLast10Tests";
+            // 
             // label30
             // 
             resources.ApplyResources(this.label30, "label30");
@@ -1566,11 +1623,6 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.label29, "label29");
             this.label29.Name = "label29";
-            // 
-            // lbProfileAverageRawLast10Tests
-            // 
-            resources.ApplyResources(this.lbProfileAverageRawLast10Tests, "lbProfileAverageRawLast10Tests");
-            this.lbProfileAverageRawLast10Tests.Name = "lbProfileAverageRawLast10Tests";
             // 
             // lbProfileAverageRaw
             // 
@@ -1974,9 +2026,16 @@ namespace Typing_Test
         private Label label30;
         private Label label26;
         private Label label29;
-        private Label lbProfileAverageRawLast10Tests;
         private Label lbProfileAverageRaw;
         private LinkLabel llbShowAllHistory;
+        private Label label31;
+        private Label lbProfileTotalCharacters;
+        private Label lbProfileTotalWords;
+        private Label label34;
+        private Label lbProfileAverageRawLast10Tests;
+        private Panel panel6;
+        private Panel panel5;
+        private Panel panel7;
     }
 }
 

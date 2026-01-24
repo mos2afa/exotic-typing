@@ -1,9 +1,10 @@
 ﻿using ClosedXML.Excel;
+using DocumentFormat.OpenXml.Math;
 using System;
+using System.Collections.Generic;
 using System.Data;
 using System.Data.SQLite;
 using System.IO;
-using System.Collections.Generic;
 using System.Windows.Forms;
 
 namespace Typing_Test
@@ -347,6 +348,40 @@ namespace Typing_Test
         public static bool ClaimedTodayStreak()
         {
             return _DaysPlayedIn().Contains(DateTime.Today);
+        }
+
+        public static int TotalCharactersTyped()
+        {
+            string command =
+                @"select ifnull(sum(CorrectStrokes+WrongStrokes),0) from TypingTests;";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            conn.Open();
+
+            int Total = Convert.ToInt32(cmd.ExecuteScalar());
+
+            conn.Close();
+
+            return Total;
+        }
+
+        public static int TotalWordsTyped()
+        {
+            string command =
+                @"select ifnull(sum(CorrectWords+WrongWords),0) from TypingTests;";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            conn.Open();
+
+            int Total = Convert.ToInt32(cmd.ExecuteScalar());
+
+            conn.Close();
+
+            return Total;
         }
 
         public static DataTable GetTypingTests()
