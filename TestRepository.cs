@@ -384,6 +384,23 @@ namespace Typing_Test
             return Total;
         }
 
+        public static DateTime LastTestDate()
+        {
+            string command =
+                @"select TestDate from TypingTests ORDER BY TestDate DESC Limit 1";
+
+            var conn = new SQLiteConnection(Global.ConnectionString);
+            var cmd = new SQLiteCommand(command, conn);
+
+            conn.Open();
+
+            DateTime date = Convert.ToDateTime(cmd.ExecuteScalar());
+
+            conn.Close();
+
+            return date;
+        }
+
         public static DataTable GetTypingTests()
         {
             DataTable dt = new DataTable();

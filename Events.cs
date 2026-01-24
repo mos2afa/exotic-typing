@@ -372,6 +372,19 @@ namespace Typing_Test
             );
         }
 
+        private void lbProfileTestsCompleted_MouseEnter(object sender, EventArgs e)
+        {
+            DateTime lastTestDate = TestRepository.LastTestDate();
+
+            if(lastTestDate != DateTime.MinValue)
+                toolTip.Show(
+                $"Last test at: {lastTestDate.ToString("G")}",
+                lbProfileTestsCompleted,
+                0,
+                -40
+                );
+        }
+
         private void Counters_MouseLeave(object sender, EventArgs e)
         {
             toolTip.Hide((Control)sender);
