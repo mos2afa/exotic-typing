@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -188,7 +189,6 @@ namespace Typing_Test
                 AppSettings.SaveToFile(Settings);
                 LoadSettings(Settings);
                 UpdateColorButtons();
-                SetFirstWordColor();
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
@@ -433,6 +433,34 @@ namespace Typing_Test
         #endregion
 
         #region ChangingColors
+        void ChangePictureColors(Color NewColor)
+        {
+            btnProfile.Image = ImageHelper.TintImage(btnProfile.Image, NewColor);
+            btnSettings.Image = ImageHelper.TintImage(btnSettings.Image, NewColor);
+            btnFullScreen.Image = ImageHelper.TintImage(btnFullScreen.Image, NewColor);
+            btnTyping.Image = ImageHelper.TintImage(btnTyping.Image, NewColor);
+            btnRestart.BackgroundImage = ImageHelper.TintImage(btnRestart.BackgroundImage, NewColor);
+            btnRepeat.BackgroundImage = ImageHelper.TintImage(btnRepeat.BackgroundImage, NewColor);
+        }
+
+        void UpdateMainColor(Color NewColor)
+        {
+            Settings.SelectColor = color(NewColor);
+
+            ChangePictureColors(NewColor);
+
+            rtbCapsLock.BackColor = NewColor;
+
+            UpdateSelectionColorButtons();
+        }
+
+        private void lbChangeMainColor_Click(object sender, EventArgs e)
+        {
+            Color NewColor = clrbtnMain.SelectedColor;
+
+            UpdateMainColor(NewColor);
+        }
+
         private void lbChangeFormBackColor_Click(object sender, EventArgs e)
         {
             Settings.FormBackColor = color(clrbtnBack.SelectedColor);
@@ -475,13 +503,6 @@ namespace Typing_Test
         private void clrbtnKeyhighlight_Click(object sender, EventArgs e)
         {
             Settings.KeyHighlightColor = color(clrbtnKeyhighlight.SelectedColor);
-        }
-
-        private void lbChangeSelectColor_Click(object sender, EventArgs e)
-        {
-            Settings.SelectColor = color(clrbtnSelect.SelectedColor);
-
-            UpdateSelectionColorButtons();
         }
         #endregion
 

@@ -17,8 +17,6 @@ namespace Typing_Test
         {
             LoadColorsSettings(settings);
 
-            UpdateSelectionColorButtons();
-
             pnlKeyboard.Visible = settings.KeyboardState != enKeyboardState.Off;
             sbtnKeyboard.Select(settings.KeyboardState.ToString());
 
@@ -68,6 +66,8 @@ namespace Typing_Test
 
         private void LoadColorsSettings(AppSettings settings)
         {
+            UpdateMainColor(color(settings.SelectColor));
+
             this.BackColor = color(settings.FormBackColor);
             rtbWords.ForeColor = color(settings.FontColor);
             tbType.ForeColor = color(settings.TypeBarColor);
@@ -123,7 +123,7 @@ namespace Typing_Test
             clrbtnCorrectWord.SelectedColor = color(Settings.CorrectWordColor);
             clrbtnWrongWord.SelectedColor = color(Settings.WrongWordColor);
             clrbtnCounters.SelectedColor = color(Settings.CountersColor);
-            clrbtnSelect.SelectedColor = color(Settings.SelectColor);
+            clrbtnMain.SelectedColor = color(Settings.SelectColor);
             clrbtnKeyhighlight.SelectedColor = color(Settings.KeyHighlightColor);
         }
 
@@ -138,8 +138,6 @@ namespace Typing_Test
                 AppSettings.SaveToFile(Settings);
 
                 LoadSettings(Settings);
-
-                SetFirstWordColor();
 
                 return true;
             }

@@ -62,12 +62,12 @@ namespace Typing_Test
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea3 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend3 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series3 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea4 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend4 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series4 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.tbType = new System.Windows.Forms.TextBox();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
@@ -112,7 +112,7 @@ namespace Typing_Test
             this.clrbtnCorrectWord = new CustomControls.ColorButton();
             this.clrbtnCurrentWord = new CustomControls.ColorButton();
             this.clrbtnFont = new CustomControls.ColorButton();
-            this.clrbtnSelect = new CustomControls.ColorButton();
+            this.clrbtnMain = new CustomControls.ColorButton();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label16 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
@@ -243,9 +243,9 @@ namespace Typing_Test
             this.sbtnWordsModes = new CustomControls.SegmentedButton();
             this.btnTyping = new System.Windows.Forms.PictureBox();
             this.btnProfile = new System.Windows.Forms.PictureBox();
-            this.btnRestart = new System.Windows.Forms.Button();
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
+            this.btnRestart = new System.Windows.Forms.Button();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -673,7 +673,7 @@ namespace Typing_Test
             this.pnlColors.Controls.Add(this.clrbtnCorrectWord);
             this.pnlColors.Controls.Add(this.clrbtnCurrentWord);
             this.pnlColors.Controls.Add(this.clrbtnFont);
-            this.pnlColors.Controls.Add(this.clrbtnSelect);
+            this.pnlColors.Controls.Add(this.clrbtnMain);
             this.pnlColors.ForeColor = System.Drawing.Color.DodgerBlue;
             resources.ApplyResources(this.pnlColors, "pnlColors");
             this.pnlColors.Name = "pnlColors";
@@ -772,16 +772,16 @@ namespace Typing_Test
             this.clrbtnFont.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnFont.Click += new System.EventHandler(this.lbChangertbWordsForeColor_Click);
             // 
-            // clrbtnSelect
+            // clrbtnMain
             // 
-            resources.ApplyResources(this.clrbtnSelect, "clrbtnSelect");
-            this.clrbtnSelect.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.clrbtnSelect.FlatAppearance.BorderColor = System.Drawing.Color.DodgerBlue;
-            this.clrbtnSelect.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DodgerBlue;
-            this.clrbtnSelect.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.clrbtnSelect.Name = "clrbtnSelect";
-            this.clrbtnSelect.SelectedColor = System.Drawing.Color.DodgerBlue;
-            this.clrbtnSelect.Click += new System.EventHandler(this.lbChangeSelectColor_Click);
+            resources.ApplyResources(this.clrbtnMain, "clrbtnMain");
+            this.clrbtnMain.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.clrbtnMain.FlatAppearance.BorderColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnMain.FlatAppearance.MouseDownBackColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnMain.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnMain.Name = "clrbtnMain";
+            this.clrbtnMain.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.clrbtnMain.Click += new System.EventHandler(this.lbChangeMainColor_Click);
             // 
             // panel1
             // 
@@ -1303,17 +1303,17 @@ namespace Typing_Test
             // 
             // chartWPMGroup
             // 
-            chartArea3.Name = "ChartArea1";
-            this.chartWPMGroup.ChartAreas.Add(chartArea3);
-            legend3.Name = "Legend1";
-            this.chartWPMGroup.Legends.Add(legend3);
+            chartArea1.Name = "ChartArea1";
+            this.chartWPMGroup.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            this.chartWPMGroup.Legends.Add(legend1);
             resources.ApplyResources(this.chartWPMGroup, "chartWPMGroup");
             this.chartWPMGroup.Name = "chartWPMGroup";
-            series3.ChartArea = "ChartArea1";
-            series3.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series3.Legend = "Legend1";
-            series3.Name = "Number of tests";
-            this.chartWPMGroup.Series.Add(series3);
+            series1.ChartArea = "ChartArea1";
+            series1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series1.Legend = "Legend1";
+            series1.Name = "Number of tests";
+            this.chartWPMGroup.Series.Add(series1);
             // 
             // groupBox2
             // 
@@ -1683,19 +1683,19 @@ namespace Typing_Test
             // 
             // chartWPM
             // 
-            chartArea4.Name = "ChartArea1";
-            this.chartWPM.ChartAreas.Add(chartArea4);
-            legend4.Name = "Legend1";
-            this.chartWPM.Legends.Add(legend4);
+            chartArea2.Name = "ChartArea1";
+            this.chartWPM.ChartAreas.Add(chartArea2);
+            legend2.Name = "Legend1";
+            this.chartWPM.Legends.Add(legend2);
             resources.ApplyResources(this.chartWPM, "chartWPM");
             this.chartWPM.Name = "chartWPM";
-            series4.ChartArea = "ChartArea1";
-            series4.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
-            series4.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series4.Legend = "Legend1";
-            series4.Name = "WPM";
-            series4.YValuesPerPoint = 2;
-            this.chartWPM.Series.Add(series4);
+            series2.ChartArea = "ChartArea1";
+            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
+            series2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series2.Legend = "Legend1";
+            series2.Name = "WPM";
+            series2.YValuesPerPoint = 2;
+            this.chartWPM.Series.Add(series2);
             // 
             // panel3
             // 
@@ -1760,17 +1760,6 @@ namespace Typing_Test
             this.btnProfile.TabStop = false;
             this.btnProfile.Click += new System.EventHandler(this.btnProfile_Click);
             // 
-            // btnRestart
-            // 
-            resources.ApplyResources(this.btnRestart, "btnRestart");
-            this.btnRestart.BackColor = System.Drawing.Color.Black;
-            this.btnRestart.BackgroundImage = global::Typing_Test.Properties.Resources.Restart4;
-            this.btnRestart.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnRestart.ForeColor = System.Drawing.Color.Black;
-            this.btnRestart.Name = "btnRestart";
-            this.btnRestart.UseVisualStyleBackColor = false;
-            this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
-            // 
             // btnFullScreen
             // 
             resources.ApplyResources(this.btnFullScreen, "btnFullScreen");
@@ -1789,6 +1778,15 @@ namespace Typing_Test
             this.btnSettings.TabStop = false;
             this.btnSettings.Click += new System.EventHandler(this.btnSettings_Click);
             // 
+            // btnRestart
+            // 
+            resources.ApplyResources(this.btnRestart, "btnRestart");
+            this.btnRestart.BackgroundImage = global::Typing_Test.Properties.Resources.Restart4;
+            this.btnRestart.ForeColor = System.Drawing.Color.Black;
+            this.btnRestart.Name = "btnRestart";
+            this.btnRestart.UseVisualStyleBackColor = true;
+            this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
+            // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
@@ -1798,7 +1796,6 @@ namespace Typing_Test
             this.Controls.Add(this.sbtnMode);
             this.Controls.Add(this.btnTyping);
             this.Controls.Add(this.btnProfile);
-            this.Controls.Add(this.btnRestart);
             this.Controls.Add(this.tbType);
             this.Controls.Add(this.tabs);
             this.Controls.Add(this.btnFullScreen);
@@ -1808,6 +1805,7 @@ namespace Typing_Test
             this.Controls.Add(this.btnSettings);
             this.Controls.Add(this.sbtnTimeModes);
             this.Controls.Add(this.sbtnWordsModes);
+            this.Controls.Add(this.btnRestart);
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";
@@ -1859,8 +1857,6 @@ namespace Typing_Test
         }
 
         #endregion
-
-        public System.Windows.Forms.Button btnRestart;
         public System.Windows.Forms.TextBox tbType;
         public System.Windows.Forms.TextBox tbTimer;
         public System.Windows.Forms.TextBox tbLiveWPM;
@@ -1944,7 +1940,7 @@ namespace Typing_Test
         public ColorButton clrbtnCurrentWord;
         public ColorButton clrbtnBack;
         public ColorButton clrbtnFont;
-        public ColorButton clrbtnSelect;
+        public ColorButton clrbtnMain;
         private TabPage tabProfile;
         private GroupBox pnlProfileWords;
         private Label lbProfileWords100WPM;
@@ -2038,6 +2034,7 @@ namespace Typing_Test
         private Panel panel6;
         private Panel panel5;
         private Panel panel7;
+        private Button btnRestart;
     }
 }
 
