@@ -53,8 +53,8 @@ namespace Typing_Test
             CheckCapsLock();
 
             bool quickRestart =
-                (Settings.QuickRestart == QuickRestart.Tab && keyData == Keys.Tab) ||
-                (Settings.QuickRestart == QuickRestart.Enter && keyData == Keys.Enter);
+                (Settings.QuickRestart == enQuickRestart.Tab && keyData == Keys.Tab) ||
+                (Settings.QuickRestart == enQuickRestart.Enter && keyData == Keys.Enter);
 
             if (IsInTypingArea() && quickRestart)
                 PerformBtnRestartClick();
@@ -98,7 +98,7 @@ namespace Typing_Test
 
         private void TypeBar_KeyDown(object sender, KeyEventArgs e)
         {
-            if (Settings.KeyboardState == KeyboardState.React && KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
+            if (Settings.KeyboardState == enKeyboardState.React && KeyboardDictionary.TryGetValue(e.KeyCode, out var label))
             {
                 HighLightReactCharacter(label);
             }
@@ -254,19 +254,27 @@ namespace Typing_Test
         private void sbtnMode_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (sbtnMode.SelectedItem == "time")
-                PerformBtnTimeClick();
+            {
+                Settings.Mode = AppSettingsHelper.Mode(sbtnTimeModes.SelectedItem);
+                PerformBtnTimeClick(Settings.Mode);
+            }
             else
-                PerformBtnWordsClick();
+            {
+                Settings.Mode = AppSettingsHelper.Mode(sbtnWordsModes.SelectedItem);
+                PerformBtnWordsClick(Settings.Mode);
+            }
         }
 
         private void sbtnTimeModes_SelectedIndexChanged(object sender, EventArgs e)
         {
-            ChangeNumberOfSeconds(short.Parse(sbtnTimeModes.SelectedItem));
+            enMode Mode = AppSettingsHelper.Mode(sbtnTimeModes.SelectedItem);
+            ChangeNumberOfSeconds(Mode);
         }
 
         private void sbtnWordsModes_SelectedIndexChanged(object sender, EventArgs e)
         {
-            ChangeNumberOfWords(short.Parse(sbtnWordsModes.SelectedItem));
+            enMode Mode = AppSettingsHelper.Mode(sbtnWordsModes.SelectedItem);
+            ChangeNumberOfWords(Mode);
         }
 
         private void sbtnLiveWPM_SelectedIndexChanged(object sender, EventArgs e)
@@ -285,7 +293,7 @@ namespace Typing_Test
 
         private void sbtnQuickRestart_SelectedIndexChanged(object sender, EventArgs e)
         {
-            Settings.QuickRestart = (QuickRestart)Enum.Parse(typeof(QuickRestart), sbtnQuickRestart.SelectedItem);
+            Settings.QuickRestart = AppSettingsHelper.QuickRestart(sbtnQuickRestart.SelectedItem);
         }
 
         private void sbtnTypeBarVisible_SelectedIndexChanged(object sender, EventArgs e)
@@ -294,9 +302,9 @@ namespace Typing_Test
         }
         private void sbtnKeyboard_SelectedIndexChanged(object sender, EventArgs e)
         {
-            Settings.KeyboardState = (KeyboardState)Enum.Parse(typeof(KeyboardState), sbtnKeyboard.SelectedItem);
+            Settings.KeyboardState = AppSettingsHelper.KeyboardState(sbtnKeyboard.SelectedItem);
 
-            pnlKeyboard.Visible = Settings.KeyboardState != KeyboardState.Off;
+            pnlKeyboard.Visible = Settings.KeyboardState != enKeyboardState.Off;
         }
 
         #endregion
@@ -496,7 +504,7 @@ namespace Typing_Test
 
                 ShowModsButtons();
 
-                if (Settings.QuickRestart == QuickRestart.Off)
+                if (Settings.QuickRestart == enQuickRestart.Off)
                     btnRestart.Show();
                 else
                     btnRestart.Hide();

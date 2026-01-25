@@ -7,13 +7,14 @@ using System.Windows.Forms;
 
 namespace Typing_Test
 {
-    public enum QuickRestart { Off,Tab,Enter}
-    public enum KeyboardState { Off,Static,React,Next}
+    public enum enQuickRestart { Off,Tab,Enter}
+    public enum enKeyboardState { Off,Static,React,Next}
 
     public class AppSettings
     {
-        // these are HTML colors
+        public enMode Mode { get; set; }
 
+        // these are HTML colors
         public string FormBackColor    {get;set; } 
         public string FontColor        {get;set; }
         public string CurrentWordColor {get;set; }
@@ -33,8 +34,8 @@ namespace Typing_Test
         public bool LiveWPM { get; set; }
 
         
-        public KeyboardState KeyboardState { get; set; }
-        public QuickRestart QuickRestart { get; set; }
+        public enKeyboardState KeyboardState { get; set; }
+        public enQuickRestart QuickRestart { get; set; }
 
 
         public static Color color(string HtmlColor)
@@ -55,8 +56,10 @@ namespace Typing_Test
 
         public static AppSettings DefaultValues()
         {
-            return new AppSettings 
+            return new AppSettings
             {
+                Mode = enMode.Time15,
+
                 FormBackColor = color(Color.FromArgb(1, 3, 25)),
                 FontColor = color(Color.FromArgb(60, 77, 120)),
                 CurrentWordColor = color(Color.DodgerBlue),
@@ -72,11 +75,11 @@ namespace Typing_Test
                 WindowState = FormWindowState.Maximized,
                 FormBorderStyle = FormBorderStyle.Fixed3D,
 
-                KeyboardState = KeyboardState.Next,
+                KeyboardState = enKeyboardState.Next,
                 TypeBarVisible = true,
                 LiveWPM = true,
 
-                QuickRestart = QuickRestart.Off
+                QuickRestart = enQuickRestart.Off
             };
         }
 
@@ -105,5 +108,6 @@ namespace Typing_Test
         {
             return JsonSerializer.Serialize(settings);
         }
+        
     }
 }

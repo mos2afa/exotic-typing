@@ -19,7 +19,7 @@ namespace Typing_Test
 
             UpdateSelectionColorButtons();
 
-            pnlKeyboard.Visible = settings.KeyboardState != KeyboardState.Off;
+            pnlKeyboard.Visible = settings.KeyboardState != enKeyboardState.Off;
             sbtnKeyboard.Select(settings.KeyboardState.ToString());
 
             tbLiveWPM.Visible = settings.LiveWPM;
@@ -27,7 +27,7 @@ namespace Typing_Test
 
             sbtnQuickRestart.Select(settings.QuickRestart.ToString());
 
-            if (settings.QuickRestart != QuickRestart.Off)
+            if (settings.QuickRestart != enQuickRestart.Off)
                 btnRestart.Hide();
 
             sbtnTypeBarVisible.Select(settings.TypeBarVisible ? "On" : "Off");
@@ -36,6 +36,11 @@ namespace Typing_Test
                 ShowTypeBar();
             else
                 HideTypeBar();
+
+            if (settings.Mode.ToString().Contains("Time"))
+                PerformBtnTimeClick(settings.Mode);
+            else
+                PerformBtnWordsClick(settings.Mode);
 
             sbtnMode.SelectedColor = color(settings.SelectColor);
             sbtnWordsModes.SelectedColor = color(settings.SelectColor);

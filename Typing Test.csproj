@@ -183,6 +183,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AppSettings.cs" />
+    <Compile Include="AppSettingsHelper.cs" />
     <Compile Include="ColorButton.cs">
       <SubType>Component</SubType>
     </Compile>

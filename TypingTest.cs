@@ -90,7 +90,7 @@ namespace Typing_Test
 
             Settings = AppSettings.LoadFromFile();
 
-            TestInfo = new TestInfo(Settings.SelectedLanguage, enMode.Time15);
+            TestInfo = new TestInfo(Settings.SelectedLanguage, Settings.Mode);
 
             LoadSettings(Settings);
 
@@ -99,9 +99,6 @@ namespace Typing_Test
             ChangeSomeColorsAccordingToFormBackColor();
 
             ResetTest();
-
-            sbtnTimeModes.Select("15");
-            sbtnMode.SelectedColor = color(Settings.SelectColor);
 
             CustomizeToolTip();
 

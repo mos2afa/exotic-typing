@@ -29,7 +29,10 @@ namespace Typing_Test
             rtbWords.SelectionBackColor = this.BackColor;
 
             if(!Repeat)
-            { 
+            {
+                if (AllLanguageWords == null)
+                    AllLanguageWords = Languages.GetLanguageWords(Settings.SelectedLanguage).Split(' ');
+
                 CurrentWords = Logic.FillRandomWords(AllLanguageWords, NumberOfWords);
                 rtbWords.Text = Logic.ConvertStringArrayToString(CurrentWords);
             }
@@ -66,7 +69,7 @@ namespace Typing_Test
 
             tbType.ReadOnly = false;
 
-            if (Settings.KeyboardState == KeyboardState.Next)
+            if (Settings.KeyboardState == enKeyboardState.Next)
                 HighLightNextCharacter();
             else
                 ResetKeyboard();
@@ -91,7 +94,7 @@ namespace Typing_Test
 
         private void tbTypeTextChanged()
         {
-            if(Settings.KeyboardState == KeyboardState.Next)
+            if(Settings.KeyboardState == enKeyboardState.Next)
                 HighLightNextCharacter();
 
             if (tbType.Text.Trim() == "")
@@ -174,7 +177,7 @@ namespace Typing_Test
         {
             double ElapsedMilliseconds = 0.00;
 
-            if(TestInfo.IsTimeMode())
+            if(TestInfo.Mode.IsTimeMode())
                 ElapsedMilliseconds = SecondsCounter.TotalSeconds*1000;
             else
                 ElapsedMilliseconds = stopwatch.ElapsedMilliseconds;
@@ -200,7 +203,7 @@ namespace Typing_Test
             TestInfo.Language = cbLanguage.SelectedItem.ToString();
             TestInfo.WPM = Math.Round(CalcWPMForCurrentTest(),2);
             TestInfo.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
-            TestInfo.DurationSeconds = Math.Round(TestInfo.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
+            TestInfo.DurationSeconds = Math.Round(TestInfo.Mode.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
             TestInfo.RawWPM = Math.Round(CalcWPMForCurrentTest(true), 2);
 
             rtbTestType.Text = $"{TestInfo.Mode}\n{TestInfo.Language}";
@@ -230,9 +233,10 @@ namespace Typing_Test
             tbType.ReadOnly = !rtbWords.Visible;
         }
 
-        private void ChangeNumberOfSeconds(short selected_btn)
+        private void ChangeNumberOfSeconds(enMode Mode)
         {
-            TestInfo.Mode = (enMode)selected_btn;
+            Settings.Mode = Mode;
+            TestInfo.Mode = Mode;
 
             TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
 
@@ -240,9 +244,9 @@ namespace Typing_Test
 
             IsTestCompleted = false;
 
-            NumberOfSeconds = selected_btn;
+            NumberOfSeconds = (short)Mode;
 
-            sbtnTimeModes.Select(selected_btn.ToString());
+            sbtnTimeModes.Select(Mode.ToString());
             sbtnTimeModes.SelectedColor = color(Settings.SelectColor);
 
             tabs.SelectTab(tabTyping);
@@ -252,11 +256,12 @@ namespace Typing_Test
             tbType.Focus();
         }
 
-        private void ChangeNumberOfWords(short selected_btn)
+        private void ChangeNumberOfWords(enMode Mode)
         {
-            TestInfo.Mode = (enMode)selected_btn;
+            Settings.Mode = Mode;
+            TestInfo.Mode = Mode;
 
-            NumberOfWords = selected_btn;
+            NumberOfWords = (short)Mode;
             CurrentWords = new string[NumberOfWords];
 
             TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
@@ -265,7 +270,7 @@ namespace Typing_Test
 
             IsTestCompleted = false;
 
-            sbtnWordsModes.Select(selected_btn.ToString());
+            sbtnWordsModes.Select(Mode.ToString());
             sbtnWordsModes.SelectedColor = color(Settings.SelectColor);
 
             tabs.SelectTab(tabTyping);
@@ -286,7 +291,7 @@ namespace Typing_Test
             }
 
             // to show the Timer/WordsCounter for the first second/char.
-            if (TestInfo.IsTimeMode())
+            if (TestInfo.Mode.IsTimeMode())
             {
                 tbTimer.Text = SecondsCounter.ToString(@"mm\:ss");
             }
@@ -313,7 +318,7 @@ namespace Typing_Test
 
         private void UpdateTestTimer()
         {
-            if (TestInfo.IsTimeMode())
+            if (TestInfo.Mode.IsTimeMode())
             {
                 SecondsCounter = SecondsCounter.Add(TimeSpan.FromSeconds(1));
 

@@ -43,15 +43,5 @@ namespace Typing_Test
 
             TestDate = DateTime.Now;
         }
-
-        public bool IsTimeMode()
-        {
-            return Mode.ToString().Contains("Time");
-        }
-
-        public bool IsWordsMode()
-        {
-            return !IsTimeMode();
-        }
     }
 }

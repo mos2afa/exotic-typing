@@ -71,7 +71,7 @@ namespace Typing_Test
 
         private void UpdateSelectionColorButtons()
         {
-            if (TestInfo.IsTimeMode())
+            if (TestInfo.Mode.IsTimeMode())
             {
                 sbtnMode.SelectedColor = color(Settings.SelectColor);
                 sbtnTimeModes.SelectedColor = color(Settings.SelectColor);
@@ -121,13 +121,13 @@ namespace Typing_Test
             dgvResults.ClearSelection();
         }
 
-        private void PerformBtnTimeClick()
+        private void PerformBtnTimeClick(enMode Mode = enMode.Time15)
         {
-            if (TestInfo.IsTimeMode()) return;
-
-            TestInfo.Mode = enMode.Time15;
+            Settings.Mode = Mode;
+            TestInfo.Mode = Mode;
 
             sbtnMode.Select("time");
+            sbtnTimeModes.Select(((short)Mode).ToString());
 
             tbTimer.Show();
             tbWordsCounter.Hide();
@@ -137,16 +137,16 @@ namespace Typing_Test
 
             sbtnTimeModes.BringToFront();
 
-            ChangeNumberOfSeconds(15);
+            ChangeNumberOfSeconds(Mode);
         }
 
-        private void PerformBtnWordsClick()
+        private void PerformBtnWordsClick(enMode Mode = enMode.Words10)
         {
-            if (TestInfo.IsWordsMode()) return;
-
-            TestInfo.Mode = enMode.Words10;
+            Settings.Mode = Mode;
+            TestInfo.Mode = Mode;
 
             sbtnMode.Select("words");
+            sbtnWordsModes.Select(((short)Mode).ToString());
 
             tbTimer.Hide();
             tbWordsCounter.Show();
@@ -155,7 +155,7 @@ namespace Typing_Test
 
             sbtnWordsModes.BringToFront();
 
-            ChangeNumberOfWords(10);
+            ChangeNumberOfWords(Mode);
         }
 
         private void PerformBtnRestartClick()
