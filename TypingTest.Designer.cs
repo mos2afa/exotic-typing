@@ -1823,7 +1823,7 @@ namespace Typing_Test
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.WindowState = System.Windows.Forms.FormWindowState.Minimized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form1_FormClosing);
             this.Load += new System.EventHandler(this.Form1_Load);
             this.Shown += new System.EventHandler(this.Form1_Shown);

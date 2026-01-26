@@ -74,9 +74,7 @@ namespace Typing_Test
             InitializeKeyboardDictionary();
 
             if (!File.Exists(Global.LocalAppDataDbPath))
-            {
                 File.Copy(Global.Clean_DB_Path, Global.LocalAppDataDbPath);
-            }
 
             Languages.GetAllLanguageNames().ForEach(L => cbLanguage.Items.Add(L));
 
@@ -92,20 +90,22 @@ namespace Typing_Test
 
             TestInfo = new TestInfo(Settings.SelectedLanguage, Settings.Mode);
 
-            LoadSettings(Settings);
+            UpdateAppSettings(Settings);
 
-            tabs.SelectTab(tabTyping);
+            if (Settings.Mode.IsTimeMode())
+                PerformBtnTimeClick(Settings.Mode);
+            else
+                PerformBtnWordsClick(Settings.Mode);
 
             ChangeSomeColorsAccordingToFormBackColor();
 
-            ResetTest();
-
             CustomizeToolTip();
-
-            CheckCapsLock();
 
             UpdateColorButtons();
 
+            CheckCapsLock();
+
+            tabs.SelectTab(tabTyping);
             tbType.Focus();
         }
     }

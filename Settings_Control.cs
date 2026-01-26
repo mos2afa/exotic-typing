@@ -13,7 +13,7 @@ namespace Typing_Test
 {
     public partial class TypingTest
     {
-        private void LoadSettings(AppSettings settings)
+        private void UpdateAppSettings(AppSettings settings)
         {
             LoadColorsSettings(settings);
 
@@ -34,11 +34,6 @@ namespace Typing_Test
                 ShowTypeBar();
             else
                 HideTypeBar();
-
-            if (settings.Mode.ToString().Contains("Time"))
-                PerformBtnTimeClick(settings.Mode);
-            else
-                PerformBtnWordsClick(settings.Mode);
 
             sbtnMode.SelectedColor = color(settings.SelectColor);
             sbtnWordsModes.SelectedColor = color(settings.SelectColor);
@@ -149,7 +144,7 @@ namespace Typing_Test
 
                 AppSettings.SaveToFile(Settings);
 
-                LoadSettings(Settings);
+                UpdateAppSettings(Settings);
 
                 return true;
             }

@@ -72,7 +72,7 @@ namespace Typing_Test
 
                 SelectedLanguage = "English",
 
-                WindowState = FormWindowState.Maximized,
+                WindowState = FormWindowState.Normal,
                 FormBorderStyle = FormBorderStyle.Fixed3D,
 
                 KeyboardState = enKeyboardState.Next,

@@ -1,10 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Imaging;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Typing_Test
 {
@@ -12,59 +8,71 @@ namespace Typing_Test
     {
         public static Bitmap TintImage(Image source, Color color)
         {
-            source = ToWhite(source);
-
-            Bitmap bmp = new Bitmap(source.Width, source.Height);
-
-            using (Graphics g = Graphics.FromImage(bmp))
+            using (Bitmap white = ToWhite(source))
             {
-                float r = color.R / 255f;
-                float gC = color.G / 255f;
-                float b = color.B / 255f;
+                Bitmap result = new Bitmap(white.Width, white.Height, PixelFormat.Format32bppArgb);
 
-                ColorMatrix cm = new ColorMatrix(new float[][]
+                using (Graphics g = Graphics.FromImage(result))
+                using (ImageAttributes ia = new ImageAttributes())
                 {
-                    new float[] { r, 0, 0, 0, 0 },
-                    new float[] { 0, gC, 0, 0, 0 },
-                    new float[] { 0, 0, b, 0, 0 },
-                    new float[] { 0, 0, 0, 1, 0 },
-                    new float[] { 0, 0, 0, 0, 1 }
-                });
+                    float r = color.R / 255f;
+                    float gC = color.G / 255f;
+                    float b = color.B / 255f;
 
-                ImageAttributes ia = new ImageAttributes();
-                ia.SetColorMatrix(cm);
+                    ColorMatrix cm = new ColorMatrix(new float[][]
+                    {
+                        new float[] { r, 0, 0, 0, 0 },
+                        new float[] { 0, gC, 0, 0, 0 },
+                        new float[] { 0, 0, b, 0, 0 },
+                        new float[] { 0, 0, 0, 1, 0 },
+                        new float[] { 0, 0, 0, 0, 1 }
+                    });
 
-                g.DrawImage(
-                    source,
-                    new Rectangle(0, 0, source.Width, source.Height),
-                    0, 0, source.Width, source.Height,
-                    GraphicsUnit.Pixel,
-                    ia);
+                    ia.SetColorMatrix(cm);
+
+                    g.DrawImage(
+                        white,
+                        new Rectangle(0, 0, white.Width, white.Height),
+                        0, 0, white.Width, white.Height,
+                        GraphicsUnit.Pixel,
+                        ia);
+                }
+
+                return result;
             }
-
-            return bmp;
         }
-
 
         public static Bitmap ToWhite(Image source)
         {
-            Bitmap bmp = new Bitmap(source.Width, source.Height);
-        
-            for (int x = 0; x < bmp.Width; x++)
+            Bitmap src = source as Bitmap ?? new Bitmap(source);
+            Bitmap bmp = new Bitmap(src.Width, src.Height, PixelFormat.Format32bppArgb);
+
+            Rectangle rect = new Rectangle(0, 0, bmp.Width, bmp.Height);
+
+            BitmapData srcData = src.LockBits(rect, ImageLockMode.ReadOnly, PixelFormat.Format32bppArgb);
+            BitmapData dstData = bmp.LockBits(rect, ImageLockMode.WriteOnly, PixelFormat.Format32bppArgb);
+
+            int bytes = srcData.Stride * src.Height;
+            byte[] buffer = new byte[bytes];
+
+            System.Runtime.InteropServices.Marshal.Copy(srcData.Scan0, buffer, 0, bytes);
+
+            for (int i = 0; i < bytes; i += 4)
             {
-                for (int y = 0; y < bmp.Height; y++)
-                {
-                    Color p = ((Bitmap)source).GetPixel(x, y);
-        
-                    if (p.A > 0)
-                    {
-                        bmp.SetPixel(x, y, Color.FromArgb(p.A, 255, 255, 255));
-                    }
-                }
+                buffer[i + 0] = 255;              // B
+                buffer[i + 1] = 255;              // G
+                buffer[i + 2] = 255;              // R
+                                                  // buffer[i + 3] = Alpha stays
             }
-        
+
+            System.Runtime.InteropServices.Marshal.Copy(buffer, 0, dstData.Scan0, bytes);
+
+            src.UnlockBits(srcData);
+            bmp.UnlockBits(dstData);
+
             return bmp;
         }
+
 
     }
 }

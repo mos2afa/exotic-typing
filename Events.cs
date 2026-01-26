@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Typing_Test.Properties;
 using static Typing_Test.AppSettings;
 
 namespace Typing_Test
@@ -187,7 +188,7 @@ namespace Typing_Test
             {
                 Settings = AppSettings.DefaultValues();
                 AppSettings.SaveToFile(Settings);
-                LoadSettings(Settings);
+                UpdateAppSettings(Settings);
                 UpdateColorButtons();
                 ResetTest(false);
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -436,12 +437,19 @@ namespace Typing_Test
         #region ChangingColors
         void ChangePictureColors(Color NewColor)
         {
-            btnProfile.Image = ImageHelper.TintImage(btnProfile.Image, NewColor);
-            btnSettings.Image = ImageHelper.TintImage(btnSettings.Image, NewColor);
-            btnFullScreen.Image = ImageHelper.TintImage(btnFullScreen.Image, NewColor);
-            btnTyping.Image = ImageHelper.TintImage(btnTyping.Image, NewColor);
-            btnRestart.BackgroundImage = ImageHelper.TintImage(btnRestart.BackgroundImage, NewColor);
-            btnRepeat.BackgroundImage = ImageHelper.TintImage(btnRepeat.BackgroundImage, NewColor);
+            btnProfile.Image?.Dispose();
+            btnSettings.Image?.Dispose();
+            btnFullScreen.Image?.Dispose();
+            btnTyping.Image?.Dispose();
+            btnRestart.BackgroundImage?.Dispose();
+            btnRepeat.BackgroundImage?.Dispose();
+
+            btnProfile.Image = ImageHelper.TintImage(Resources.Profile, NewColor);
+            btnSettings.Image = ImageHelper.TintImage(Resources.setting, NewColor);
+            btnFullScreen.Image = ImageHelper.TintImage(Resources.fullscreen, NewColor);
+            btnTyping.Image = ImageHelper.TintImage(Resources.keyboard, NewColor);
+            btnRestart.BackgroundImage = ImageHelper.TintImage(Resources.Restart4, NewColor);
+            btnRepeat.BackgroundImage = ImageHelper.TintImage(Resources.Repeat2, NewColor);
         }
 
         void UpdateMainColor(Color NewColor)
