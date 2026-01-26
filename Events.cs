@@ -460,6 +460,8 @@ namespace Typing_Test
 
             rtbCapsLock.BackColor = NewColor;
 
+            tbType.FocusColor = NewColor;
+
             UpdateSelectionColorButtons();
         }
 

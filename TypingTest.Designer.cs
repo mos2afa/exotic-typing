@@ -1791,7 +1791,7 @@ namespace Typing_Test
             // tbType
             // 
             resources.ApplyResources(this.tbType, "tbType");
-            this.tbType.BorderColor = System.Drawing.Color.DodgerBlue;
+            this.tbType.BorderColor = System.Drawing.Color.White;
             this.tbType.BorderSize = 2;
             this.tbType.FocusColor = System.Drawing.Color.DodgerBlue;
             this.tbType.ForeColor = System.Drawing.Color.White;
