@@ -395,7 +395,17 @@ namespace Typing_Test
                 );
         }
 
-        private void Counters_MouseLeave(object sender, EventArgs e)
+        private void btnRepeat_MouseEnter(object sender, EventArgs e)
+        {
+            toolTip.Show("Repeat",btnRepeat,-8,-40);
+        }
+
+        private void btnRestart_MouseEnter(object sender, EventArgs e)
+        {
+            toolTip.Show("Restart", btnRestart, -10, -40);
+        }
+
+        private void Controls_MouseLeave(object sender, EventArgs e)
         {
             toolTip.Hide((Control)sender);
         }

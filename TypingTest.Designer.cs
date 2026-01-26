@@ -62,12 +62,12 @@ namespace Typing_Test
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea13 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend13 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series13 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea14 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend14 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series14 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
             this.rtbCapsLock = new System.Windows.Forms.RichTextBox();
@@ -380,6 +380,8 @@ namespace Typing_Test
             this.btnRepeat.Name = "btnRepeat";
             this.btnRepeat.UseVisualStyleBackColor = false;
             this.btnRepeat.Click += new System.EventHandler(this.btnRepeat_Click);
+            this.btnRepeat.MouseEnter += new System.EventHandler(this.btnRepeat_MouseEnter);
+            this.btnRepeat.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // pbBest
             // 
@@ -390,7 +392,7 @@ namespace Typing_Test
             this.pbBest.Name = "pbBest";
             this.pbBest.TabStop = false;
             this.pbBest.MouseEnter += new System.EventHandler(this.pbBest_MouseEnter);
-            this.pbBest.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.pbBest.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // rtbRawWPM
             // 
@@ -404,7 +406,7 @@ namespace Typing_Test
             this.rtbRawWPM.TabStop = false;
             this.rtbRawWPM.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbRawWPM.MouseEnter += new System.EventHandler(this.rtbRawWPM_MouseEnter);
-            this.rtbRawWPM.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.rtbRawWPM.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // rtbRawWord
             // 
@@ -466,7 +468,7 @@ namespace Typing_Test
             this.rtbWordsCounter.TabStop = false;
             this.rtbWordsCounter.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbWordsCounter.MouseEnter += new System.EventHandler(this.rtbWordsCounter_MouseEnter);
-            this.rtbWordsCounter.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.rtbWordsCounter.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // rtbCharactersWord
             // 
@@ -492,7 +494,7 @@ namespace Typing_Test
             this.rtbCharacters.TabStop = false;
             this.rtbCharacters.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbCharacters.MouseEnter += new System.EventHandler(this.rtbCharacters_MouseEnter);
-            this.rtbCharacters.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.rtbCharacters.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // rtbDuration
             // 
@@ -506,7 +508,7 @@ namespace Typing_Test
             this.rtbDuration.TabStop = false;
             this.rtbDuration.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbDuration.MouseEnter += new System.EventHandler(this.rtbDuration_MouseEnter);
-            this.rtbDuration.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.rtbDuration.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // rtbTimeWord
             // 
@@ -544,7 +546,7 @@ namespace Typing_Test
             this.rtbAccuracy.TabStop = false;
             this.rtbAccuracy.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbAccuracy.MouseEnter += new System.EventHandler(this.rtbAccuracy_MouseEnter);
-            this.rtbAccuracy.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.rtbAccuracy.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // rtbWPMWord
             // 
@@ -570,7 +572,7 @@ namespace Typing_Test
             this.rtbFinalWPM.TabStop = false;
             this.rtbFinalWPM.MouseDown += new System.Windows.Forms.MouseEventHandler(this.PerformMouseDown);
             this.rtbFinalWPM.MouseEnter += new System.EventHandler(this.rtbFinalWPM_MouseEnter);
-            this.rtbFinalWPM.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.rtbFinalWPM.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // tabResultsTable
             // 
@@ -1298,17 +1300,17 @@ namespace Typing_Test
             // 
             // chartWPMGroup
             // 
-            chartArea1.Name = "ChartArea1";
-            this.chartWPMGroup.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            this.chartWPMGroup.Legends.Add(legend1);
+            chartArea13.Name = "ChartArea1";
+            this.chartWPMGroup.ChartAreas.Add(chartArea13);
+            legend13.Name = "Legend1";
+            this.chartWPMGroup.Legends.Add(legend13);
             resources.ApplyResources(this.chartWPMGroup, "chartWPMGroup");
             this.chartWPMGroup.Name = "chartWPMGroup";
-            series1.ChartArea = "ChartArea1";
-            series1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series1.Legend = "Legend1";
-            series1.Name = "Number of tests";
-            this.chartWPMGroup.Series.Add(series1);
+            series13.ChartArea = "ChartArea1";
+            series13.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series13.Legend = "Legend1";
+            series13.Name = "Number of tests";
+            this.chartWPMGroup.Series.Add(series13);
             // 
             // groupBox2
             // 
@@ -1384,7 +1386,7 @@ namespace Typing_Test
             resources.ApplyResources(this.lbProfileCurrentStreak, "lbProfileCurrentStreak");
             this.lbProfileCurrentStreak.Name = "lbProfileCurrentStreak";
             this.lbProfileCurrentStreak.MouseEnter += new System.EventHandler(this.lbProfileCurrentStreak_MouseEnter);
-            this.lbProfileCurrentStreak.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.lbProfileCurrentStreak.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // label24
             // 
@@ -1408,7 +1410,7 @@ namespace Typing_Test
             resources.ApplyResources(this.lbProfileTestsCompleted, "lbProfileTestsCompleted");
             this.lbProfileTestsCompleted.Name = "lbProfileTestsCompleted";
             this.lbProfileTestsCompleted.MouseEnter += new System.EventHandler(this.lbProfileTestsCompleted_MouseEnter);
-            this.lbProfileTestsCompleted.MouseLeave += new System.EventHandler(this.Counters_MouseLeave);
+            this.lbProfileTestsCompleted.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // lbProfileTestsStarted
             // 
@@ -1678,19 +1680,19 @@ namespace Typing_Test
             // 
             // chartWPM
             // 
-            chartArea2.Name = "ChartArea1";
-            this.chartWPM.ChartAreas.Add(chartArea2);
-            legend2.Name = "Legend1";
-            this.chartWPM.Legends.Add(legend2);
+            chartArea14.Name = "ChartArea1";
+            this.chartWPM.ChartAreas.Add(chartArea14);
+            legend14.Name = "Legend1";
+            this.chartWPM.Legends.Add(legend14);
             resources.ApplyResources(this.chartWPM, "chartWPM");
             this.chartWPM.Name = "chartWPM";
-            series2.ChartArea = "ChartArea1";
-            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
-            series2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series2.Legend = "Legend1";
-            series2.Name = "WPM";
-            series2.YValuesPerPoint = 2;
-            this.chartWPM.Series.Add(series2);
+            series14.ChartArea = "ChartArea1";
+            series14.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
+            series14.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series14.Legend = "Legend1";
+            series14.Name = "WPM";
+            series14.YValuesPerPoint = 2;
+            this.chartWPM.Series.Add(series14);
             // 
             // panel3
             // 
@@ -1783,10 +1785,13 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.btnRestart, "btnRestart");
             this.btnRestart.BackgroundImage = global::Typing_Test.Properties.Resources.Restart4;
+            this.btnRestart.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnRestart.ForeColor = System.Drawing.Color.Black;
             this.btnRestart.Name = "btnRestart";
             this.btnRestart.UseVisualStyleBackColor = true;
             this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
+            this.btnRestart.MouseEnter += new System.EventHandler(this.btnRestart_MouseEnter);
+            this.btnRestart.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // tbType
             // 
