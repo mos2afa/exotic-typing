@@ -817,6 +817,7 @@ namespace Typing_Test
         "Off",
         "On"};
             this.sbtnTypeBarVisible.Name = "sbtnTypeBarVisible";
+            this.sbtnTypeBarVisible.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.sbtnTypeBarVisible.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnTypeBarVisible.SelectedItem = "Off";
             this.sbtnTypeBarVisible.SelectedIndexChanged += new System.EventHandler(this.sbtnTypeBarVisible_SelectedIndexChanged);
@@ -829,6 +830,7 @@ namespace Typing_Test
         "Tab",
         "Enter"};
             this.sbtnQuickRestart.Name = "sbtnQuickRestart";
+            this.sbtnQuickRestart.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.sbtnQuickRestart.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnQuickRestart.SelectedItem = "Off";
             this.sbtnQuickRestart.SelectedIndexChanged += new System.EventHandler(this.sbtnQuickRestart_SelectedIndexChanged);
@@ -846,6 +848,7 @@ namespace Typing_Test
         "Off",
         "On"};
             this.sbtnLiveWPM.Name = "sbtnLiveWPM";
+            this.sbtnLiveWPM.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.sbtnLiveWPM.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnLiveWPM.SelectedItem = "Off";
             this.sbtnLiveWPM.SelectedIndexChanged += new System.EventHandler(this.sbtnLiveWPM_SelectedIndexChanged);
@@ -871,6 +874,7 @@ namespace Typing_Test
         "React",
         "Next"};
             this.sbtnKeyboard.Name = "sbtnKeyboard";
+            this.sbtnKeyboard.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.sbtnKeyboard.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnKeyboard.SelectedItem = "Off";
             this.sbtnKeyboard.SelectedIndexChanged += new System.EventHandler(this.sbtnKeyboard_SelectedIndexChanged);
@@ -1706,10 +1710,12 @@ namespace Typing_Test
             // sbtnMode
             // 
             resources.ApplyResources(this.sbtnMode, "sbtnMode");
+            this.sbtnMode.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.sbtnMode.Items = new string[] {
         "time",
         "words"};
             this.sbtnMode.Name = "sbtnMode";
+            this.sbtnMode.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.sbtnMode.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnMode.SelectedItem = "time";
             this.sbtnMode.SelectedIndexChanged += new System.EventHandler(this.sbtnMode_SelectedIndexChanged);
@@ -1717,12 +1723,14 @@ namespace Typing_Test
             // sbtnTimeModes
             // 
             resources.ApplyResources(this.sbtnTimeModes, "sbtnTimeModes");
+            this.sbtnTimeModes.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.sbtnTimeModes.Items = new string[] {
         "15",
         "30",
         "60",
         "120"};
             this.sbtnTimeModes.Name = "sbtnTimeModes";
+            this.sbtnTimeModes.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.sbtnTimeModes.SegmentSpacing = 3;
             this.sbtnTimeModes.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnTimeModes.SelectedItem = "15";
@@ -1731,12 +1739,14 @@ namespace Typing_Test
             // sbtnWordsModes
             // 
             resources.ApplyResources(this.sbtnWordsModes, "sbtnWordsModes");
+            this.sbtnWordsModes.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.sbtnWordsModes.Items = new string[] {
         "10",
         "25",
         "50",
         "100"};
             this.sbtnWordsModes.Name = "sbtnWordsModes";
+            this.sbtnWordsModes.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.sbtnWordsModes.SegmentSpacing = 3;
             this.sbtnWordsModes.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.sbtnWordsModes.SelectedItem = "10";
@@ -1803,9 +1813,9 @@ namespace Typing_Test
             this.Controls.Add(this.tbTimer);
             this.Controls.Add(this.tbWordsCounter);
             this.Controls.Add(this.btnSettings);
+            this.Controls.Add(this.btnRestart);
             this.Controls.Add(this.sbtnTimeModes);
             this.Controls.Add(this.sbtnWordsModes);
-            this.Controls.Add(this.btnRestart);
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";

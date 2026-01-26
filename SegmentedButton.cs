@@ -86,8 +86,40 @@ namespace CustomControls
             }
         }
 
-        [DefaultValue(typeof(Color), "30,36,66")]
-        public Color NotSelectedColor { get; set; } = Color.FromArgb(30, 36, 66);
+        private Color _notSelectedColor = Color.FromArgb(0, 0, 0);
+
+
+        [DefaultValue(typeof(Color), "0, 0, 0")]
+
+        public Color NotSelectedColor
+        {
+            get => _notSelectedColor;
+            set
+            {
+                if (_notSelectedColor == value) return;
+
+                _notSelectedColor = value;
+                UpdateButtons();
+                Invalidate();
+            }
+        }
+
+        private Color _foreColor = Color.White;
+
+        [DefaultValue(typeof(Color), "255, 255, 255")]
+        public override Color ForeColor
+        {
+            get => _foreColor;
+            set
+            {
+                if (_foreColor == value) return;
+
+                _foreColor = value;
+                UpdateButtons();
+                Invalidate();
+            }
+        }
+
 
         [DefaultValue(6)]
         public int SegmentSpacing { get; set; } = 6;
@@ -146,7 +178,7 @@ namespace CustomControls
                     CornerRadius = CornerRadius,
                     FlatStyle = FlatStyle.Flat,
                     BackColor = NotSelectedColor,
-                    ForeColor = Color.White,
+                    ForeColor = this.ForeColor,
                     Cursor = Cursors.Hand,
                     Font = new Font("Segoe UI", this.Font.Size, FontStyle.Bold),
                     Size = new Size(buttonWidth, Height),
@@ -176,7 +208,10 @@ namespace CustomControls
                 _selectedIndex = 0;
 
             foreach (Control c in Controls)
+            {
                 c.BackColor = NotSelectedColor;
+                c.ForeColor = ForeColor;
+            }
 
             Controls[_selectedIndex].BackColor = SelectedColor;
         }

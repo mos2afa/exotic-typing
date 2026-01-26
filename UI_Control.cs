@@ -51,6 +51,14 @@ namespace Typing_Test
             cbLanguage.BackColor = this.BackColor;
             btnRestart.BackColor = this.BackColor;
             btnRepeat.BackColor = this.BackColor;
+
+            sbtnMode.BackColor = this.BackColor;
+            sbtnTimeModes.BackColor = this.BackColor;
+            sbtnWordsModes.BackColor = this.BackColor;
+
+            sbtnMode.NotSelectedColor = this.BackColor;
+            sbtnTimeModes.NotSelectedColor = this.BackColor;
+            sbtnWordsModes.NotSelectedColor = this.BackColor;
         }
 
         private void ToggleFullScreen()

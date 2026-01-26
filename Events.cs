@@ -471,6 +471,8 @@ namespace Typing_Test
         {
             rtbWords.ForeColor = clrbtnFont.SelectedColor;
             Settings.FontColor = color(rtbWords.ForeColor);
+
+            UpdateFontColor(rtbWords.ForeColor);
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)

@@ -72,7 +72,19 @@ namespace Typing_Test
             rtbWords.ForeColor = color(settings.FontColor);
             tbType.ForeColor = color(settings.TypeBarColor);
 
+            UpdateFontColor(rtbWords.ForeColor);
+
             tbLiveWPM.ForeColor = color(settings.CountersColor);
+        }
+
+        void UpdateFontColor(Color NewColor)
+        {
+            sbtnMode.ForeColor = NewColor;
+            sbtnTimeModes.ForeColor = NewColor;
+            sbtnWordsModes.ForeColor = NewColor;
+
+            foreach (Label lbl in pnlKeyboard.Controls)
+                lbl.ForeColor = NewColor;
         }
 
         private void LoadWindowStateSettings(AppSettings settings)
