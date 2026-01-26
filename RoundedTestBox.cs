@@ -50,6 +50,8 @@ namespace Typing_Test
 
             Controls.Add(tb);
             Size = new Size(200, 40);
+
+            this.TabStop = false;
         }
 
         protected override void OnLayout(LayoutEventArgs e)
