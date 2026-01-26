@@ -5728,7 +5728,7 @@
     <value>Flat</value>
   </data>
   <data name="btnRestart.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1020, 666</value>
+    <value>1040, 665</value>
   </data>
   <data name="btnRestart.Size" type="System.Drawing.Size, System.Drawing">
     <value>75, 62</value>
@@ -5755,7 +5755,7 @@
     <value>Microsoft Sans Serif, 28.2pt</value>
   </data>
   <data name="tbType.Location" type="System.Drawing.Point, System.Drawing">
-    <value>438, 666</value>
+    <value>465, 665</value>
   </data>
   <data name="tbType.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>
@@ -5764,7 +5764,7 @@
     <value>10, 10, 10, 10</value>
   </data>
   <data name="tbType.Size" type="System.Drawing.Size, System.Drawing">
-    <value>576, 61</value>
+    <value>566, 61</value>
   </data>
   <data name="tbType.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>

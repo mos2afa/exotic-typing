@@ -1798,6 +1798,7 @@ namespace Typing_Test
             this.tbType.Name = "tbType";
             this.tbType.Radius = 15;
             this.tbType.ReadOnly = false;
+            this.tbType.TabStop = false;
             this.tbType.TextChanged += new System.EventHandler(this.TypeBar_TextChanged);
             this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TypeBar_KeyDown);
             // 
