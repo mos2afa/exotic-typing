@@ -68,7 +68,6 @@ namespace Typing_Test
             System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
             System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
             System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            this.tbType = new System.Windows.Forms.TextBox();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
             this.rtbCapsLock = new System.Windows.Forms.RichTextBox();
@@ -246,6 +245,7 @@ namespace Typing_Test
             this.btnFullScreen = new System.Windows.Forms.PictureBox();
             this.btnSettings = new System.Windows.Forms.PictureBox();
             this.btnRestart = new System.Windows.Forms.Button();
+            this.tbType = new Typing_Test.RoundedTextBox();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -273,15 +273,6 @@ namespace Typing_Test
             ((System.ComponentModel.ISupportInitialize)(this.btnFullScreen)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.btnSettings)).BeginInit();
             this.SuspendLayout();
-            // 
-            // tbType
-            // 
-            resources.ApplyResources(this.tbType, "tbType");
-            this.tbType.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(25)))), ((int)(((byte)(24)))));
-            this.tbType.ForeColor = System.Drawing.Color.White;
-            this.tbType.Name = "tbType";
-            this.tbType.TextChanged += new System.EventHandler(this.TypeBar_TextChanged);
-            this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TypeBar_KeyDown);
             // 
             // tbTimer
             // 
@@ -1797,6 +1788,19 @@ namespace Typing_Test
             this.btnRestart.UseVisualStyleBackColor = true;
             this.btnRestart.Click += new System.EventHandler(this.btnRestart_Click);
             // 
+            // tbType
+            // 
+            resources.ApplyResources(this.tbType, "tbType");
+            this.tbType.BorderColor = System.Drawing.Color.DodgerBlue;
+            this.tbType.BorderSize = 2;
+            this.tbType.FocusColor = System.Drawing.Color.DodgerBlue;
+            this.tbType.ForeColor = System.Drawing.Color.White;
+            this.tbType.Name = "tbType";
+            this.tbType.Radius = 15;
+            this.tbType.ReadOnly = false;
+            this.tbType.TextChanged += new System.EventHandler(this.TypeBar_TextChanged);
+            this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TypeBar_KeyDown);
+            // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
@@ -1804,7 +1808,6 @@ namespace Typing_Test
             this.BackColor = System.Drawing.Color.Black;
             this.Controls.Add(this.rtbCapsLock);
             this.Controls.Add(this.sbtnMode);
-            this.Controls.Add(this.btnTyping);
             this.Controls.Add(this.btnProfile);
             this.Controls.Add(this.tbType);
             this.Controls.Add(this.tabs);
@@ -1816,6 +1819,7 @@ namespace Typing_Test
             this.Controls.Add(this.btnRestart);
             this.Controls.Add(this.sbtnTimeModes);
             this.Controls.Add(this.sbtnWordsModes);
+            this.Controls.Add(this.btnTyping);
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";
@@ -1867,7 +1871,6 @@ namespace Typing_Test
         }
 
         #endregion
-        public System.Windows.Forms.TextBox tbType;
         public System.Windows.Forms.TextBox tbTimer;
         public System.Windows.Forms.TextBox tbLiveWPM;
         private System.Windows.Forms.PictureBox btnSettings;
@@ -2045,6 +2048,7 @@ namespace Typing_Test
         private Panel panel5;
         private Panel panel7;
         private Button btnRestart;
+        public RoundedTextBox tbType;
     }
 }
 

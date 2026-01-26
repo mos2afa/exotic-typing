@@ -60,7 +60,7 @@ namespace Typing_Test
             {
                 Mode = enMode.Time15,
 
-                FormBackColor = color(Color.FromArgb(1, 3, 25)),
+                FormBackColor = color(Color.Black),
                 FontColor = color(Color.FromArgb(60, 77, 120)),
                 CurrentWordColor = color(Color.DodgerBlue),
                 CorrectWordColor = color(Color.Green),

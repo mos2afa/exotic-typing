@@ -189,6 +189,7 @@ namespace Typing_Test
                 AppSettings.SaveToFile(Settings);
                 LoadSettings(Settings);
                 UpdateColorButtons();
+                ResetTest(false);
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }

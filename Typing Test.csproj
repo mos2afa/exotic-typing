@@ -197,7 +197,9 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <Compile Include="RoundedTestBox.cs" />
+    <Compile Include="RoundedTestBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="SegmentedButton.cs">
       <SubType>Component</SubType>
     </Compile>

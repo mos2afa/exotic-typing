@@ -105,6 +105,8 @@ namespace Typing_Test
             CheckCapsLock();
 
             UpdateColorButtons();
+
+            tbType.Focus();
         }
     }
 }
