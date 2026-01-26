@@ -97,8 +97,6 @@ namespace Typing_Test
             else
                 PerformBtnWordsClick(Settings.Mode);
 
-            ChangeSomeColorsAccordingToFormBackColor();
-
             CustomizeToolTip();
 
             UpdateColorButtons();

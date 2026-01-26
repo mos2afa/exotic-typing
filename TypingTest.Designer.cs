@@ -62,12 +62,12 @@ namespace Typing_Test
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea13 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend13 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series13 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea14 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend14 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series14 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
             this.rtbCapsLock = new System.Windows.Forms.RichTextBox();
@@ -98,10 +98,37 @@ namespace Typing_Test
             this.dgvResults = new System.Windows.Forms.DataGridView();
             this.tabSettings = new System.Windows.Forms.TabPage();
             this.flpnlSettings = new System.Windows.Forms.FlowLayoutPanel();
-            this.pnlLanguage = new System.Windows.Forms.Panel();
+            this.pnlColors = new System.Windows.Forms.Panel();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.label46 = new System.Windows.Forms.Label();
+            this.label45 = new System.Windows.Forms.Label();
+            this.label41 = new System.Windows.Forms.Label();
+            this.label42 = new System.Windows.Forms.Label();
+            this.label43 = new System.Windows.Forms.Label();
+            this.label44 = new System.Windows.Forms.Label();
+            this.label37 = new System.Windows.Forms.Label();
+            this.label38 = new System.Windows.Forms.Label();
+            this.label39 = new System.Windows.Forms.Label();
+            this.label40 = new System.Windows.Forms.Label();
+            this.label36 = new System.Windows.Forms.Label();
+            this.label35 = new System.Windows.Forms.Label();
+            this.label33 = new System.Windows.Forms.Label();
+            this.label32 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.lbExportSettings = new System.Windows.Forms.Button();
+            this.label16 = new System.Windows.Forms.Label();
+            this.lbResetDefaultSettings = new System.Windows.Forms.Button();
+            this.label15 = new System.Windows.Forms.Label();
+            this.lbImportSettings = new System.Windows.Forms.Button();
+            this.sbtnTypeBarVisible = new CustomControls.SegmentedButton();
+            this.sbtnQuickRestart = new CustomControls.SegmentedButton();
+            this.label14 = new System.Windows.Forms.Label();
+            this.sbtnLiveWPM = new CustomControls.SegmentedButton();
+            this.label13 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.sbtnKeyboard = new CustomControls.SegmentedButton();
             this.label2 = new System.Windows.Forms.Label();
             this.cbLanguage = new System.Windows.Forms.ComboBox();
-            this.pnlColors = new System.Windows.Forms.Panel();
             this.clrbtnKeyhighlight = new CustomControls.ColorButton();
             this.label1 = new System.Windows.Forms.Label();
             this.clrbtnBack = new CustomControls.ColorButton();
@@ -112,21 +139,6 @@ namespace Typing_Test
             this.clrbtnCurrentWord = new CustomControls.ColorButton();
             this.clrbtnFont = new CustomControls.ColorButton();
             this.clrbtnMain = new CustomControls.ColorButton();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.label16 = new System.Windows.Forms.Label();
-            this.label15 = new System.Windows.Forms.Label();
-            this.sbtnTypeBarVisible = new CustomControls.SegmentedButton();
-            this.sbtnQuickRestart = new CustomControls.SegmentedButton();
-            this.label14 = new System.Windows.Forms.Label();
-            this.sbtnLiveWPM = new CustomControls.SegmentedButton();
-            this.label13 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.sbtnKeyboard = new CustomControls.SegmentedButton();
-            this.pnlConfig = new System.Windows.Forms.Panel();
-            this.label3 = new System.Windows.Forms.Label();
-            this.lbExportSettings = new System.Windows.Forms.Button();
-            this.lbResetDefaultSettings = new System.Windows.Forms.Button();
-            this.lbImportSettings = new System.Windows.Forms.Button();
             this.lbWrongWordColor = new System.Windows.Forms.Label();
             this.lbCorrectWordColor = new System.Windows.Forms.Label();
             this.lbCurrentWordColor = new System.Windows.Forms.Label();
@@ -252,10 +264,8 @@ namespace Typing_Test
             ((System.ComponentModel.ISupportInitialize)(this.dgvResults)).BeginInit();
             this.tabSettings.SuspendLayout();
             this.flpnlSettings.SuspendLayout();
-            this.pnlLanguage.SuspendLayout();
             this.pnlColors.SuspendLayout();
-            this.panel1.SuspendLayout();
-            this.pnlConfig.SuspendLayout();
+            this.groupBox1.SuspendLayout();
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
             this.tabs.SuspendLayout();
@@ -618,19 +628,273 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.flpnlSettings, "flpnlSettings");
             this.flpnlSettings.BackColor = System.Drawing.Color.Black;
-            this.flpnlSettings.Controls.Add(this.pnlLanguage);
             this.flpnlSettings.Controls.Add(this.pnlColors);
-            this.flpnlSettings.Controls.Add(this.panel1);
-            this.flpnlSettings.Controls.Add(this.pnlConfig);
             this.flpnlSettings.Name = "flpnlSettings";
             // 
-            // pnlLanguage
+            // pnlColors
             // 
-            this.pnlLanguage.BackColor = System.Drawing.Color.Black;
-            this.pnlLanguage.Controls.Add(this.label2);
-            this.pnlLanguage.Controls.Add(this.cbLanguage);
-            resources.ApplyResources(this.pnlLanguage, "pnlLanguage");
-            this.pnlLanguage.Name = "pnlLanguage";
+            this.pnlColors.BackColor = System.Drawing.Color.Black;
+            this.pnlColors.Controls.Add(this.groupBox1);
+            this.pnlColors.Controls.Add(this.label3);
+            this.pnlColors.Controls.Add(this.lbExportSettings);
+            this.pnlColors.Controls.Add(this.label16);
+            this.pnlColors.Controls.Add(this.lbResetDefaultSettings);
+            this.pnlColors.Controls.Add(this.label15);
+            this.pnlColors.Controls.Add(this.lbImportSettings);
+            this.pnlColors.Controls.Add(this.sbtnTypeBarVisible);
+            this.pnlColors.Controls.Add(this.sbtnQuickRestart);
+            this.pnlColors.Controls.Add(this.label14);
+            this.pnlColors.Controls.Add(this.sbtnLiveWPM);
+            this.pnlColors.Controls.Add(this.label13);
+            this.pnlColors.Controls.Add(this.label12);
+            this.pnlColors.Controls.Add(this.sbtnKeyboard);
+            this.pnlColors.Controls.Add(this.label2);
+            this.pnlColors.Controls.Add(this.cbLanguage);
+            this.pnlColors.Controls.Add(this.clrbtnKeyhighlight);
+            this.pnlColors.Controls.Add(this.label1);
+            this.pnlColors.Controls.Add(this.clrbtnBack);
+            this.pnlColors.Controls.Add(this.clrbtnCounters);
+            this.pnlColors.Controls.Add(this.clrbtnTypeBarFont);
+            this.pnlColors.Controls.Add(this.clrbtnWrongWord);
+            this.pnlColors.Controls.Add(this.clrbtnCorrectWord);
+            this.pnlColors.Controls.Add(this.clrbtnCurrentWord);
+            this.pnlColors.Controls.Add(this.clrbtnFont);
+            this.pnlColors.Controls.Add(this.clrbtnMain);
+            this.pnlColors.ForeColor = System.Drawing.Color.DodgerBlue;
+            resources.ApplyResources(this.pnlColors, "pnlColors");
+            this.pnlColors.Name = "pnlColors";
+            // 
+            // groupBox1
+            // 
+            resources.ApplyResources(this.groupBox1, "groupBox1");
+            this.groupBox1.BackColor = System.Drawing.Color.Black;
+            this.groupBox1.Controls.Add(this.label46);
+            this.groupBox1.Controls.Add(this.label45);
+            this.groupBox1.Controls.Add(this.label41);
+            this.groupBox1.Controls.Add(this.label42);
+            this.groupBox1.Controls.Add(this.label43);
+            this.groupBox1.Controls.Add(this.label44);
+            this.groupBox1.Controls.Add(this.label37);
+            this.groupBox1.Controls.Add(this.label38);
+            this.groupBox1.Controls.Add(this.label39);
+            this.groupBox1.Controls.Add(this.label40);
+            this.groupBox1.Controls.Add(this.label36);
+            this.groupBox1.Controls.Add(this.label35);
+            this.groupBox1.Controls.Add(this.label33);
+            this.groupBox1.Controls.Add(this.label32);
+            this.groupBox1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.groupBox1.ForeColor = System.Drawing.Color.White;
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.TabStop = false;
+            // 
+            // label46
+            // 
+            resources.ApplyResources(this.label46, "label46");
+            this.label46.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label46.Name = "label46";
+            // 
+            // label45
+            // 
+            resources.ApplyResources(this.label45, "label45");
+            this.label45.BackColor = System.Drawing.Color.White;
+            this.label45.ForeColor = System.Drawing.Color.Black;
+            this.label45.Name = "label45";
+            // 
+            // label41
+            // 
+            this.label41.BackColor = System.Drawing.Color.White;
+            resources.ApplyResources(this.label41, "label41");
+            this.label41.ForeColor = System.Drawing.Color.Black;
+            this.label41.Name = "label41";
+            // 
+            // label42
+            // 
+            resources.ApplyResources(this.label42, "label42");
+            this.label42.BackColor = System.Drawing.Color.White;
+            this.label42.ForeColor = System.Drawing.Color.Black;
+            this.label42.Name = "label42";
+            // 
+            // label43
+            // 
+            resources.ApplyResources(this.label43, "label43");
+            this.label43.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label43.Name = "label43";
+            // 
+            // label44
+            // 
+            resources.ApplyResources(this.label44, "label44");
+            this.label44.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label44.Name = "label44";
+            // 
+            // label37
+            // 
+            this.label37.BackColor = System.Drawing.Color.White;
+            resources.ApplyResources(this.label37, "label37");
+            this.label37.ForeColor = System.Drawing.Color.Black;
+            this.label37.Name = "label37";
+            // 
+            // label38
+            // 
+            resources.ApplyResources(this.label38, "label38");
+            this.label38.BackColor = System.Drawing.Color.White;
+            this.label38.ForeColor = System.Drawing.Color.Black;
+            this.label38.Name = "label38";
+            // 
+            // label39
+            // 
+            resources.ApplyResources(this.label39, "label39");
+            this.label39.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label39.Name = "label39";
+            // 
+            // label40
+            // 
+            resources.ApplyResources(this.label40, "label40");
+            this.label40.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label40.Name = "label40";
+            // 
+            // label36
+            // 
+            this.label36.BackColor = System.Drawing.Color.White;
+            resources.ApplyResources(this.label36, "label36");
+            this.label36.ForeColor = System.Drawing.Color.Black;
+            this.label36.Name = "label36";
+            // 
+            // label35
+            // 
+            resources.ApplyResources(this.label35, "label35");
+            this.label35.BackColor = System.Drawing.Color.White;
+            this.label35.ForeColor = System.Drawing.Color.Black;
+            this.label35.Name = "label35";
+            // 
+            // label33
+            // 
+            resources.ApplyResources(this.label33, "label33");
+            this.label33.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label33.Name = "label33";
+            // 
+            // label32
+            // 
+            resources.ApplyResources(this.label32, "label32");
+            this.label32.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label32.Name = "label32";
+            // 
+            // label3
+            // 
+            resources.ApplyResources(this.label3, "label3");
+            this.label3.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label3.Name = "label3";
+            // 
+            // lbExportSettings
+            // 
+            resources.ApplyResources(this.lbExportSettings, "lbExportSettings");
+            this.lbExportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbExportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbExportSettings.Name = "lbExportSettings";
+            this.lbExportSettings.TabStop = false;
+            this.lbExportSettings.Click += new System.EventHandler(this.lbExportSettings_Click);
+            // 
+            // label16
+            // 
+            resources.ApplyResources(this.label16, "label16");
+            this.label16.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label16.Name = "label16";
+            // 
+            // lbResetDefaultSettings
+            // 
+            resources.ApplyResources(this.lbResetDefaultSettings, "lbResetDefaultSettings");
+            this.lbResetDefaultSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbResetDefaultSettings.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbResetDefaultSettings.Name = "lbResetDefaultSettings";
+            this.lbResetDefaultSettings.TabStop = false;
+            this.lbResetDefaultSettings.Click += new System.EventHandler(this.lbResetDefaultSettings_Click);
+            // 
+            // label15
+            // 
+            resources.ApplyResources(this.label15, "label15");
+            this.label15.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label15.Name = "label15";
+            // 
+            // lbImportSettings
+            // 
+            resources.ApplyResources(this.lbImportSettings, "lbImportSettings");
+            this.lbImportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbImportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbImportSettings.Name = "lbImportSettings";
+            this.lbImportSettings.TabStop = false;
+            this.lbImportSettings.Click += new System.EventHandler(this.lbImportSettings_Click);
+            // 
+            // sbtnTypeBarVisible
+            // 
+            this.sbtnTypeBarVisible.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            resources.ApplyResources(this.sbtnTypeBarVisible, "sbtnTypeBarVisible");
+            this.sbtnTypeBarVisible.Items = new string[] {
+        "Off",
+        "On"};
+            this.sbtnTypeBarVisible.Name = "sbtnTypeBarVisible";
+            this.sbtnTypeBarVisible.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.sbtnTypeBarVisible.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.sbtnTypeBarVisible.SelectedItem = "Off";
+            this.sbtnTypeBarVisible.SelectedIndexChanged += new System.EventHandler(this.sbtnTypeBarVisible_SelectedIndexChanged);
+            // 
+            // sbtnQuickRestart
+            // 
+            this.sbtnQuickRestart.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            resources.ApplyResources(this.sbtnQuickRestart, "sbtnQuickRestart");
+            this.sbtnQuickRestart.Items = new string[] {
+        "Off",
+        "Tab",
+        "Enter"};
+            this.sbtnQuickRestart.Name = "sbtnQuickRestart";
+            this.sbtnQuickRestart.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.sbtnQuickRestart.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.sbtnQuickRestart.SelectedItem = "Off";
+            this.sbtnQuickRestart.SelectedIndexChanged += new System.EventHandler(this.sbtnQuickRestart_SelectedIndexChanged);
+            // 
+            // label14
+            // 
+            resources.ApplyResources(this.label14, "label14");
+            this.label14.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label14.Name = "label14";
+            // 
+            // sbtnLiveWPM
+            // 
+            this.sbtnLiveWPM.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            resources.ApplyResources(this.sbtnLiveWPM, "sbtnLiveWPM");
+            this.sbtnLiveWPM.Items = new string[] {
+        "Off",
+        "On"};
+            this.sbtnLiveWPM.Name = "sbtnLiveWPM";
+            this.sbtnLiveWPM.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.sbtnLiveWPM.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.sbtnLiveWPM.SelectedItem = "Off";
+            this.sbtnLiveWPM.SelectedIndexChanged += new System.EventHandler(this.sbtnLiveWPM_SelectedIndexChanged);
+            // 
+            // label13
+            // 
+            resources.ApplyResources(this.label13, "label13");
+            this.label13.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label13.Name = "label13";
+            // 
+            // label12
+            // 
+            resources.ApplyResources(this.label12, "label12");
+            this.label12.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label12.Name = "label12";
+            // 
+            // sbtnKeyboard
+            // 
+            this.sbtnKeyboard.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            resources.ApplyResources(this.sbtnKeyboard, "sbtnKeyboard");
+            this.sbtnKeyboard.Items = new string[] {
+        "Off",
+        "Static",
+        "React",
+        "Next"};
+            this.sbtnKeyboard.Name = "sbtnKeyboard";
+            this.sbtnKeyboard.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.sbtnKeyboard.SelectedColor = System.Drawing.Color.DodgerBlue;
+            this.sbtnKeyboard.SelectedItem = "Off";
+            this.sbtnKeyboard.SelectedIndexChanged += new System.EventHandler(this.sbtnKeyboard_SelectedIndexChanged);
             // 
             // label2
             // 
@@ -651,25 +915,6 @@ namespace Typing_Test
             this.cbLanguage.FormattingEnabled = true;
             this.cbLanguage.Name = "cbLanguage";
             this.cbLanguage.Sorted = true;
-            this.cbLanguage.TabStop = false;
-            this.cbLanguage.SelectedIndexChanged += new System.EventHandler(this.cbLanguage_SelectedIndexChanged);
-            // 
-            // pnlColors
-            // 
-            this.pnlColors.BackColor = System.Drawing.Color.Black;
-            this.pnlColors.Controls.Add(this.clrbtnKeyhighlight);
-            this.pnlColors.Controls.Add(this.label1);
-            this.pnlColors.Controls.Add(this.clrbtnBack);
-            this.pnlColors.Controls.Add(this.clrbtnCounters);
-            this.pnlColors.Controls.Add(this.clrbtnTypeBarFont);
-            this.pnlColors.Controls.Add(this.clrbtnWrongWord);
-            this.pnlColors.Controls.Add(this.clrbtnCorrectWord);
-            this.pnlColors.Controls.Add(this.clrbtnCurrentWord);
-            this.pnlColors.Controls.Add(this.clrbtnFont);
-            this.pnlColors.Controls.Add(this.clrbtnMain);
-            this.pnlColors.ForeColor = System.Drawing.Color.DodgerBlue;
-            resources.ApplyResources(this.pnlColors, "pnlColors");
-            this.pnlColors.Name = "pnlColors";
             // 
             // clrbtnKeyhighlight
             // 
@@ -775,145 +1020,6 @@ namespace Typing_Test
             this.clrbtnMain.Name = "clrbtnMain";
             this.clrbtnMain.SelectedColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnMain.Click += new System.EventHandler(this.lbChangeMainColor_Click);
-            // 
-            // panel1
-            // 
-            this.panel1.BackColor = System.Drawing.Color.Black;
-            this.panel1.Controls.Add(this.label16);
-            this.panel1.Controls.Add(this.label15);
-            this.panel1.Controls.Add(this.sbtnTypeBarVisible);
-            this.panel1.Controls.Add(this.sbtnQuickRestart);
-            this.panel1.Controls.Add(this.label14);
-            this.panel1.Controls.Add(this.sbtnLiveWPM);
-            this.panel1.Controls.Add(this.label13);
-            this.panel1.Controls.Add(this.label12);
-            this.panel1.Controls.Add(this.sbtnKeyboard);
-            resources.ApplyResources(this.panel1, "panel1");
-            this.panel1.Name = "panel1";
-            // 
-            // label16
-            // 
-            resources.ApplyResources(this.label16, "label16");
-            this.label16.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label16.Name = "label16";
-            // 
-            // label15
-            // 
-            resources.ApplyResources(this.label15, "label15");
-            this.label15.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label15.Name = "label15";
-            // 
-            // sbtnTypeBarVisible
-            // 
-            resources.ApplyResources(this.sbtnTypeBarVisible, "sbtnTypeBarVisible");
-            this.sbtnTypeBarVisible.Items = new string[] {
-        "Off",
-        "On"};
-            this.sbtnTypeBarVisible.Name = "sbtnTypeBarVisible";
-            this.sbtnTypeBarVisible.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.sbtnTypeBarVisible.SelectedColor = System.Drawing.Color.DodgerBlue;
-            this.sbtnTypeBarVisible.SelectedItem = "Off";
-            this.sbtnTypeBarVisible.SelectedIndexChanged += new System.EventHandler(this.sbtnTypeBarVisible_SelectedIndexChanged);
-            // 
-            // sbtnQuickRestart
-            // 
-            resources.ApplyResources(this.sbtnQuickRestart, "sbtnQuickRestart");
-            this.sbtnQuickRestart.Items = new string[] {
-        "Off",
-        "Tab",
-        "Enter"};
-            this.sbtnQuickRestart.Name = "sbtnQuickRestart";
-            this.sbtnQuickRestart.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.sbtnQuickRestart.SelectedColor = System.Drawing.Color.DodgerBlue;
-            this.sbtnQuickRestart.SelectedItem = "Off";
-            this.sbtnQuickRestart.SelectedIndexChanged += new System.EventHandler(this.sbtnQuickRestart_SelectedIndexChanged);
-            // 
-            // label14
-            // 
-            resources.ApplyResources(this.label14, "label14");
-            this.label14.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label14.Name = "label14";
-            // 
-            // sbtnLiveWPM
-            // 
-            resources.ApplyResources(this.sbtnLiveWPM, "sbtnLiveWPM");
-            this.sbtnLiveWPM.Items = new string[] {
-        "Off",
-        "On"};
-            this.sbtnLiveWPM.Name = "sbtnLiveWPM";
-            this.sbtnLiveWPM.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.sbtnLiveWPM.SelectedColor = System.Drawing.Color.DodgerBlue;
-            this.sbtnLiveWPM.SelectedItem = "Off";
-            this.sbtnLiveWPM.SelectedIndexChanged += new System.EventHandler(this.sbtnLiveWPM_SelectedIndexChanged);
-            // 
-            // label13
-            // 
-            resources.ApplyResources(this.label13, "label13");
-            this.label13.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label13.Name = "label13";
-            // 
-            // label12
-            // 
-            resources.ApplyResources(this.label12, "label12");
-            this.label12.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label12.Name = "label12";
-            // 
-            // sbtnKeyboard
-            // 
-            resources.ApplyResources(this.sbtnKeyboard, "sbtnKeyboard");
-            this.sbtnKeyboard.Items = new string[] {
-        "Off",
-        "Static",
-        "React",
-        "Next"};
-            this.sbtnKeyboard.Name = "sbtnKeyboard";
-            this.sbtnKeyboard.NotSelectedColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.sbtnKeyboard.SelectedColor = System.Drawing.Color.DodgerBlue;
-            this.sbtnKeyboard.SelectedItem = "Off";
-            this.sbtnKeyboard.SelectedIndexChanged += new System.EventHandler(this.sbtnKeyboard_SelectedIndexChanged);
-            // 
-            // pnlConfig
-            // 
-            this.pnlConfig.BackColor = System.Drawing.Color.Black;
-            this.pnlConfig.Controls.Add(this.label3);
-            this.pnlConfig.Controls.Add(this.lbExportSettings);
-            this.pnlConfig.Controls.Add(this.lbResetDefaultSettings);
-            this.pnlConfig.Controls.Add(this.lbImportSettings);
-            resources.ApplyResources(this.pnlConfig, "pnlConfig");
-            this.pnlConfig.Name = "pnlConfig";
-            // 
-            // label3
-            // 
-            resources.ApplyResources(this.label3, "label3");
-            this.label3.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.label3.Name = "label3";
-            // 
-            // lbExportSettings
-            // 
-            resources.ApplyResources(this.lbExportSettings, "lbExportSettings");
-            this.lbExportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbExportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbExportSettings.Name = "lbExportSettings";
-            this.lbExportSettings.TabStop = false;
-            this.lbExportSettings.Click += new System.EventHandler(this.lbExportSettings_Click);
-            // 
-            // lbResetDefaultSettings
-            // 
-            resources.ApplyResources(this.lbResetDefaultSettings, "lbResetDefaultSettings");
-            this.lbResetDefaultSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbResetDefaultSettings.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbResetDefaultSettings.Name = "lbResetDefaultSettings";
-            this.lbResetDefaultSettings.TabStop = false;
-            this.lbResetDefaultSettings.Click += new System.EventHandler(this.lbResetDefaultSettings_Click);
-            // 
-            // lbImportSettings
-            // 
-            resources.ApplyResources(this.lbImportSettings, "lbImportSettings");
-            this.lbImportSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lbImportSettings.ForeColor = System.Drawing.Color.DodgerBlue;
-            this.lbImportSettings.Name = "lbImportSettings";
-            this.lbImportSettings.TabStop = false;
-            this.lbImportSettings.Click += new System.EventHandler(this.lbImportSettings_Click);
             // 
             // lbWrongWordColor
             // 
@@ -1300,17 +1406,18 @@ namespace Typing_Test
             // 
             // chartWPMGroup
             // 
-            chartArea13.Name = "ChartArea1";
-            this.chartWPMGroup.ChartAreas.Add(chartArea13);
-            legend13.Name = "Legend1";
-            this.chartWPMGroup.Legends.Add(legend13);
+            chartArea1.Name = "ChartArea1";
+            this.chartWPMGroup.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            this.chartWPMGroup.Legends.Add(legend1);
             resources.ApplyResources(this.chartWPMGroup, "chartWPMGroup");
             this.chartWPMGroup.Name = "chartWPMGroup";
-            series13.ChartArea = "ChartArea1";
-            series13.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series13.Legend = "Legend1";
-            series13.Name = "Number of tests";
-            this.chartWPMGroup.Series.Add(series13);
+            series1.ChartArea = "ChartArea1";
+            series1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series1.Legend = "Legend1";
+            series1.Name = "Number of tests";
+            this.chartWPMGroup.Series.Add(series1);
+            this.chartWPMGroup.TabStop = false;
             // 
             // groupBox2
             // 
@@ -1680,19 +1787,20 @@ namespace Typing_Test
             // 
             // chartWPM
             // 
-            chartArea14.Name = "ChartArea1";
-            this.chartWPM.ChartAreas.Add(chartArea14);
-            legend14.Name = "Legend1";
-            this.chartWPM.Legends.Add(legend14);
+            chartArea2.Name = "ChartArea1";
+            this.chartWPM.ChartAreas.Add(chartArea2);
+            legend2.Name = "Legend1";
+            this.chartWPM.Legends.Add(legend2);
             resources.ApplyResources(this.chartWPM, "chartWPM");
             this.chartWPM.Name = "chartWPM";
-            series14.ChartArea = "ChartArea1";
-            series14.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
-            series14.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series14.Legend = "Legend1";
-            series14.Name = "WPM";
-            series14.YValuesPerPoint = 2;
-            this.chartWPM.Series.Add(series14);
+            series2.ChartArea = "ChartArea1";
+            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
+            series2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series2.Legend = "Legend1";
+            series2.Name = "WPM";
+            series2.YValuesPerPoint = 2;
+            this.chartWPM.Series.Add(series2);
+            this.chartWPM.TabStop = false;
             // 
             // panel3
             // 
@@ -1843,14 +1951,10 @@ namespace Typing_Test
             this.tabSettings.ResumeLayout(false);
             this.tabSettings.PerformLayout();
             this.flpnlSettings.ResumeLayout(false);
-            this.pnlLanguage.ResumeLayout(false);
-            this.pnlLanguage.PerformLayout();
             this.pnlColors.ResumeLayout(false);
             this.pnlColors.PerformLayout();
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            this.pnlConfig.ResumeLayout(false);
-            this.pnlConfig.PerformLayout();
+            this.groupBox1.ResumeLayout(false);
+            this.groupBox1.PerformLayout();
             this.tabTyping.ResumeLayout(false);
             this.pnlKeyboard.ResumeLayout(false);
             this.pnlKeyboard.PerformLayout();
@@ -1904,10 +2008,6 @@ namespace Typing_Test
         private TabPage tabResultsTable;
         private DataGridView dgvResults;
         private TabPage tabSettings;
-        private ComboBox cbLanguage;
-        private Button lbResetDefaultSettings;
-        private Button lbImportSettings;
-        private Button lbExportSettings;
         private Label lbWrongWordColor;
         private Label lbCorrectWordColor;
         private Label lbCurrentWordColor;
@@ -1984,10 +2084,6 @@ namespace Typing_Test
         private FlowLayoutPanel flpnlSettings;
         private Panel pnlColors;
         private Label label1;
-        private Panel pnlLanguage;
-        private Label label2;
-        private Panel pnlConfig;
-        private Label label3;
         private Label label5;
         private Label label4;
         private Label label7;
@@ -1996,25 +2092,15 @@ namespace Typing_Test
         private Label label9;
         private Label label10;
         private Label label11;
-        private Panel panel1;
-        private SegmentedButton sbtnKeyboard;
-        private Label label12;
         private FlowLayoutPanel flpnlProfile;
         private Panel panel2;
         public RichTextBox rtbRawWPM;
         public RichTextBox rtbRawWord;
         private PictureBox btnTyping;
         public ColorButton clrbtnKeyhighlight;
-        private SegmentedButton sbtnLiveWPM;
-        private Label label13;
-        private Label label14;
-        private SegmentedButton sbtnQuickRestart;
         private SegmentedButton sbtnMode;
         private SegmentedButton sbtnTimeModes;
         private SegmentedButton sbtnWordsModes;
-        private Label label15;
-        private SegmentedButton sbtnTypeBarVisible;
-        private Label label16;
         private GroupBox panel4;
         private Label lbProfileAverageAccuracyLast10Tests;
         private Label lbProfileAverageAccuracy;
@@ -2055,6 +2141,36 @@ namespace Typing_Test
         private Panel panel7;
         private Button btnRestart;
         public RoundedTextBox tbType;
+        private GroupBox groupBox1;
+        private Label label16;
+        private Label label15;
+        private SegmentedButton sbtnTypeBarVisible;
+        private SegmentedButton sbtnQuickRestart;
+        private Label label14;
+        private SegmentedButton sbtnLiveWPM;
+        private Label label13;
+        private Label label12;
+        private SegmentedButton sbtnKeyboard;
+        private Label label2;
+        private ComboBox cbLanguage;
+        private Label label3;
+        private Button lbExportSettings;
+        private Button lbResetDefaultSettings;
+        private Button lbImportSettings;
+        private Label label37;
+        private Label label38;
+        private Label label39;
+        private Label label40;
+        private Label label36;
+        private Label label35;
+        private Label label33;
+        private Label label32;
+        private Label label46;
+        private Label label45;
+        private Label label41;
+        private Label label42;
+        private Label label43;
+        private Label label44;
     }
 }
 

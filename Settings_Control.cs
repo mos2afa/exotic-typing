@@ -70,6 +70,8 @@ namespace Typing_Test
             UpdateFontColor(rtbWords.ForeColor);
 
             tbLiveWPM.ForeColor = color(settings.CountersColor);
+
+            ChangeSomeColorsAccordingToFormBackColor();
         }
 
         void UpdateFontColor(Color NewColor)
@@ -117,8 +119,6 @@ namespace Typing_Test
             tabs.SelectTab(tabSettings);
 
             ResetTest(true);
-
-            flpnlSettings.AutoScrollPosition = new Point(0, 0);
         }
 
         private void UpdateColorButtons()

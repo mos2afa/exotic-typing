@@ -31,7 +31,7 @@ namespace Typing_Test
             else if (keyData == (Keys.Control | Keys.W))
                 this.Close();
 
-            else if (keyData == Keys.F11 || (keyData == (Keys.Control | Keys.F)))
+            else if (keyData == (Keys.Control | Keys.F))
                 ToggleFullScreen();
 
             else if (keyData == Keys.Escape)
@@ -60,6 +60,9 @@ namespace Typing_Test
 
             if (IsInTypingArea() && quickRestart)
                 PerformBtnRestartClick();
+
+            if (keyData == (Keys.Control | Keys.Tab))
+                return true;
 
             return base.ProcessCmdKey(ref msg, keyData);
         }
