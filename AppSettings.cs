@@ -106,7 +106,9 @@ namespace Typing_Test
 
         public static string Serialize(AppSettings settings)
         {
-            return JsonSerializer.Serialize(settings);
+            JsonSerializerOptions options = new JsonSerializerOptions();
+            options.WriteIndented = true;
+            return JsonSerializer.Serialize(settings,options);
         }
         
     }
