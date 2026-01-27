@@ -20,7 +20,7 @@ namespace Typing_Test
         public string CurrentWordColor {get;set; }
         public string CorrectWordColor {get;set; }
         public string WrongWordColor   {get;set; }
-        public string SelectColor      {get;set; }
+        public string MainColor      {get;set; }
         public string TypeBarColor     {get;set; }
         public string CountersColor    {get;set; }
         public string KeyHighlightColor    {get;set; }
@@ -65,7 +65,7 @@ namespace Typing_Test
                 CurrentWordColor = color(Color.DodgerBlue),
                 CorrectWordColor = color(Color.Green),
                 WrongWordColor = color(Color.Red),
-                SelectColor = color(Color.DodgerBlue),
+                MainColor = color(Color.DodgerBlue),
                 TypeBarColor = color(Color.DodgerBlue),
                 CountersColor = color(Color.DodgerBlue),
                 KeyHighlightColor = color(Color.DodgerBlue),

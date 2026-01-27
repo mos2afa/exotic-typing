@@ -81,13 +81,13 @@ namespace Typing_Test
         {
             if (TestInfo.Mode.IsTimeMode())
             {
-                sbtnMode.SelectedColor = color(Settings.SelectColor);
-                sbtnTimeModes.SelectedColor = color(Settings.SelectColor);
+                sbtnMode.SelectedColor = color(Settings.MainColor);
+                sbtnTimeModes.SelectedColor = color(Settings.MainColor);
             }
             else
             {
-                sbtnMode.SelectedColor = color(Settings.SelectColor);
-                sbtnWordsModes.SelectedColor = color(Settings.SelectColor);
+                sbtnMode.SelectedColor = color(Settings.MainColor);
+                sbtnWordsModes.SelectedColor = color(Settings.MainColor);
             }
         }
 
@@ -96,7 +96,7 @@ namespace Typing_Test
             dgvResults.DataSource = TestRepository.GetTypingTestsForShowing();
 
             dgvResults.GridColor = BackColor;
-            dgvResults.ForeColor = color(Settings.SelectColor);
+            dgvResults.ForeColor = color(Settings.MainColor);
             dgvResults.BackgroundColor = BackColor;
             dgvResults.DefaultCellStyle.BackColor = BackColor;
 
@@ -113,7 +113,7 @@ namespace Typing_Test
             dgvResults.ColumnHeadersDefaultCellStyle.ForeColor = color(Settings.CurrentWordColor);
 
             dgvResults.RowHeadersDefaultCellStyle.BackColor = BackColor;
-            dgvResults.RowHeadersDefaultCellStyle.ForeColor = color(Settings.SelectColor);
+            dgvResults.RowHeadersDefaultCellStyle.ForeColor = color(Settings.MainColor);
 
             dgvResults.RowHeadersVisible = false;
 
@@ -176,32 +176,35 @@ namespace Typing_Test
 
         void CustomizeChart(Chart chart)
         {
-            chart.BackColor = this.BackColor;
+            Color BackColor = this.BackColor;
+            Color FontColor = color(Settings.CountersColor);
+
+            chart.BackColor = BackColor;
 
             var area = chart.ChartAreas[0];
-            area.BackColor = this.BackColor;
+            area.BackColor = BackColor;
 
-            area.AxisX.LabelStyle.ForeColor = Color.DodgerBlue;
-            area.AxisY.LabelStyle.ForeColor = Color.DodgerBlue;
+            area.AxisX.LabelStyle.ForeColor = FontColor;
+            area.AxisY.LabelStyle.ForeColor = FontColor;
 
-            area.AxisX.LineColor = Color.DodgerBlue;
-            area.AxisY.LineColor = Color.DodgerBlue;
+            area.AxisX.LineColor = FontColor;
+            area.AxisY.LineColor = FontColor;
 
-            area.AxisX.MajorGrid.LineColor = Color.DodgerBlue;
-            area.AxisY.MajorGrid.LineColor = Color.DodgerBlue;
+            area.AxisX.MajorGrid.LineColor = FontColor;
+            area.AxisY.MajorGrid.LineColor = FontColor;
 
-            area.AxisX.MajorTickMark.LineColor = Color.DodgerBlue;
-            area.AxisY.MajorTickMark.LineColor = Color.DodgerBlue;
+            area.AxisX.MajorTickMark.LineColor = FontColor;
+            area.AxisY.MajorTickMark.LineColor = FontColor;
 
             area.AxisX.Interval = 1;
 
             foreach (Series s in chart.Series)
             {
-                s.Color = Color.DodgerBlue;
-                s.BorderColor = Color.DodgerBlue;
+                s.Color = FontColor;
+                s.BorderColor = FontColor;
             }
 
-            area.AxisY.TitleForeColor = Color.DodgerBlue;
+            area.AxisY.TitleForeColor = FontColor;
             area.AxisY.TitleFont = new Font("Segoe UI", 14);
             area.AxisY.LabelStyle.Format = "0";
         }
@@ -347,6 +350,8 @@ namespace Typing_Test
 
             lbProfileTime120WPM.Text = Time120WPM.ToString("F0");
             lbProfileTime120Acc.Text = Time120Accuracy.ToString("F0") + "%";
+
+            UpdateFontColor(flpnlProfile, color(Settings.CountersColor));
         }
 
         public void HighLightNextCharacter()

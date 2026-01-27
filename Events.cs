@@ -467,13 +467,20 @@ namespace Typing_Test
 
         void UpdateMainColor(Color NewColor)
         {
-            Settings.SelectColor = color(NewColor);
+            Settings.MainColor = color(NewColor);
 
             ChangePictureColors(NewColor);
 
             rtbCapsLock.BackColor = NewColor;
 
             tbType.FocusColor = NewColor;
+            btnRestart.FlatAppearance.BorderColor = NewColor;
+            btnRepeat.FlatAppearance.BorderColor = NewColor;
+
+            sbtnLiveWPM.SelectedColor = NewColor;
+            sbtnKeyboard.SelectedColor = NewColor;
+            sbtnQuickRestart.SelectedColor = NewColor;
+            sbtnTypeBarVisible.SelectedColor = NewColor;
 
             UpdateSelectionColorButtons();
         }
@@ -489,19 +496,22 @@ namespace Typing_Test
         {
             Settings.FormBackColor = color(clrbtnBack.SelectedColor);
             this.BackColor = clrbtnBack.SelectedColor;
+
+            UpdateColors(Settings);
         }
 
-        private void lbChangertbWordsForeColor_Click(object sender, EventArgs e)
+        private void lbChangeForeColor_Click(object sender, EventArgs e)
         {
-            rtbWords.ForeColor = clrbtnFont.SelectedColor;
-            Settings.FontColor = color(rtbWords.ForeColor);
+            Settings.FontColor = color(clrbtnFont.SelectedColor);
 
-            UpdateFontColor(rtbWords.ForeColor);
+            UpdateColors(Settings);
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
         {
             Settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
+
+            UpdateColors(Settings);
         }
 
         private void lbChangeCorrectWordColor_Click(object sender, EventArgs e)

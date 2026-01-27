@@ -98,7 +98,7 @@ namespace Typing_Test
             this.dgvResults = new System.Windows.Forms.DataGridView();
             this.tabSettings = new System.Windows.Forms.TabPage();
             this.flpnlSettings = new System.Windows.Forms.FlowLayoutPanel();
-            this.pnlColors = new System.Windows.Forms.Panel();
+            this.pnlSettings = new System.Windows.Forms.Panel();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.label46 = new System.Windows.Forms.Label();
             this.label45 = new System.Windows.Forms.Label();
@@ -264,7 +264,7 @@ namespace Typing_Test
             ((System.ComponentModel.ISupportInitialize)(this.dgvResults)).BeginInit();
             this.tabSettings.SuspendLayout();
             this.flpnlSettings.SuspendLayout();
-            this.pnlColors.SuspendLayout();
+            this.pnlSettings.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
@@ -628,41 +628,41 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.flpnlSettings, "flpnlSettings");
             this.flpnlSettings.BackColor = System.Drawing.Color.Black;
-            this.flpnlSettings.Controls.Add(this.pnlColors);
+            this.flpnlSettings.Controls.Add(this.pnlSettings);
             this.flpnlSettings.Name = "flpnlSettings";
             // 
-            // pnlColors
+            // pnlSettings
             // 
-            this.pnlColors.BackColor = System.Drawing.Color.Black;
-            this.pnlColors.Controls.Add(this.groupBox1);
-            this.pnlColors.Controls.Add(this.label3);
-            this.pnlColors.Controls.Add(this.lbExportSettings);
-            this.pnlColors.Controls.Add(this.label16);
-            this.pnlColors.Controls.Add(this.lbResetDefaultSettings);
-            this.pnlColors.Controls.Add(this.label15);
-            this.pnlColors.Controls.Add(this.lbImportSettings);
-            this.pnlColors.Controls.Add(this.sbtnTypeBarVisible);
-            this.pnlColors.Controls.Add(this.sbtnQuickRestart);
-            this.pnlColors.Controls.Add(this.label14);
-            this.pnlColors.Controls.Add(this.sbtnLiveWPM);
-            this.pnlColors.Controls.Add(this.label13);
-            this.pnlColors.Controls.Add(this.label12);
-            this.pnlColors.Controls.Add(this.sbtnKeyboard);
-            this.pnlColors.Controls.Add(this.label2);
-            this.pnlColors.Controls.Add(this.cbLanguage);
-            this.pnlColors.Controls.Add(this.clrbtnKeyhighlight);
-            this.pnlColors.Controls.Add(this.label1);
-            this.pnlColors.Controls.Add(this.clrbtnBack);
-            this.pnlColors.Controls.Add(this.clrbtnCounters);
-            this.pnlColors.Controls.Add(this.clrbtnTypeBarFont);
-            this.pnlColors.Controls.Add(this.clrbtnWrongWord);
-            this.pnlColors.Controls.Add(this.clrbtnCorrectWord);
-            this.pnlColors.Controls.Add(this.clrbtnCurrentWord);
-            this.pnlColors.Controls.Add(this.clrbtnFont);
-            this.pnlColors.Controls.Add(this.clrbtnMain);
-            this.pnlColors.ForeColor = System.Drawing.Color.DodgerBlue;
-            resources.ApplyResources(this.pnlColors, "pnlColors");
-            this.pnlColors.Name = "pnlColors";
+            this.pnlSettings.BackColor = System.Drawing.Color.Black;
+            this.pnlSettings.Controls.Add(this.groupBox1);
+            this.pnlSettings.Controls.Add(this.label3);
+            this.pnlSettings.Controls.Add(this.lbExportSettings);
+            this.pnlSettings.Controls.Add(this.label16);
+            this.pnlSettings.Controls.Add(this.lbResetDefaultSettings);
+            this.pnlSettings.Controls.Add(this.label15);
+            this.pnlSettings.Controls.Add(this.lbImportSettings);
+            this.pnlSettings.Controls.Add(this.sbtnTypeBarVisible);
+            this.pnlSettings.Controls.Add(this.sbtnQuickRestart);
+            this.pnlSettings.Controls.Add(this.label14);
+            this.pnlSettings.Controls.Add(this.sbtnLiveWPM);
+            this.pnlSettings.Controls.Add(this.label13);
+            this.pnlSettings.Controls.Add(this.label12);
+            this.pnlSettings.Controls.Add(this.sbtnKeyboard);
+            this.pnlSettings.Controls.Add(this.label2);
+            this.pnlSettings.Controls.Add(this.cbLanguage);
+            this.pnlSettings.Controls.Add(this.clrbtnKeyhighlight);
+            this.pnlSettings.Controls.Add(this.label1);
+            this.pnlSettings.Controls.Add(this.clrbtnBack);
+            this.pnlSettings.Controls.Add(this.clrbtnCounters);
+            this.pnlSettings.Controls.Add(this.clrbtnTypeBarFont);
+            this.pnlSettings.Controls.Add(this.clrbtnWrongWord);
+            this.pnlSettings.Controls.Add(this.clrbtnCorrectWord);
+            this.pnlSettings.Controls.Add(this.clrbtnCurrentWord);
+            this.pnlSettings.Controls.Add(this.clrbtnFont);
+            this.pnlSettings.Controls.Add(this.clrbtnMain);
+            this.pnlSettings.ForeColor = System.Drawing.Color.DodgerBlue;
+            resources.ApplyResources(this.pnlSettings, "pnlSettings");
+            this.pnlSettings.Name = "pnlSettings";
             // 
             // groupBox1
             // 
@@ -1008,7 +1008,7 @@ namespace Typing_Test
             this.clrbtnFont.ForeColor = System.Drawing.Color.DodgerBlue;
             this.clrbtnFont.Name = "clrbtnFont";
             this.clrbtnFont.SelectedColor = System.Drawing.Color.DodgerBlue;
-            this.clrbtnFont.Click += new System.EventHandler(this.lbChangertbWordsForeColor_Click);
+            this.clrbtnFont.Click += new System.EventHandler(this.lbChangeForeColor_Click);
             // 
             // clrbtnMain
             // 
@@ -1907,7 +1907,6 @@ namespace Typing_Test
             this.tbType.BorderColor = System.Drawing.Color.White;
             this.tbType.BorderSize = 2;
             this.tbType.FocusColor = System.Drawing.Color.DodgerBlue;
-            this.tbType.ForeColor = System.Drawing.Color.White;
             this.tbType.Name = "tbType";
             this.tbType.Radius = 15;
             this.tbType.ReadOnly = false;
@@ -1951,8 +1950,8 @@ namespace Typing_Test
             this.tabSettings.ResumeLayout(false);
             this.tabSettings.PerformLayout();
             this.flpnlSettings.ResumeLayout(false);
-            this.pnlColors.ResumeLayout(false);
-            this.pnlColors.PerformLayout();
+            this.pnlSettings.ResumeLayout(false);
+            this.pnlSettings.PerformLayout();
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.tabTyping.ResumeLayout(false);
@@ -2082,7 +2081,7 @@ namespace Typing_Test
         private Label lbProfileTime15WPM;
         private Button btnBackToProfile;
         private FlowLayoutPanel flpnlSettings;
-        private Panel pnlColors;
+        private Panel pnlSettings;
         private Label label1;
         private Label label5;
         private Label label4;

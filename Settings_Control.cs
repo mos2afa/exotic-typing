@@ -2,6 +2,7 @@
 using DocumentFormat.OpenXml.Office2016.Drawing.ChartDrawing;
 using DocumentFormat.OpenXml.Presentation;
 using System;
+using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Net.Configuration;
@@ -15,7 +16,7 @@ namespace Typing_Test
     {
         private void UpdateAppSettings(AppSettings settings)
         {
-            LoadColorsSettings(settings);
+            UpdateColors(settings);
 
             pnlKeyboard.Visible = settings.KeyboardState != enKeyboardState.Off;
             sbtnKeyboard.Select(settings.KeyboardState.ToString());
@@ -35,9 +36,9 @@ namespace Typing_Test
             else
                 HideTypeBar();
 
-            sbtnMode.SelectedColor = color(settings.SelectColor);
-            sbtnWordsModes.SelectedColor = color(settings.SelectColor);
-            sbtnTimeModes.SelectedColor = color(settings.SelectColor);
+            sbtnMode.SelectedColor = color(settings.MainColor);
+            sbtnWordsModes.SelectedColor = color(settings.MainColor);
+            sbtnTimeModes.SelectedColor = color(settings.MainColor);
 
             LoadWindowStateSettings(settings);
 
@@ -59,29 +60,42 @@ namespace Typing_Test
             settings.SelectedLanguage = cbLanguage.SelectedItem.ToString();
         }
 
-        private void LoadColorsSettings(AppSettings settings)
+        private void UpdateColors(AppSettings settings)
         {
-            UpdateMainColor(color(settings.SelectColor));
+            Color MainColor = color(settings.MainColor);
+            Color BackColor = color(settings.FormBackColor);
+            Color FontColor = color(settings.FontColor);
+            Color CurrentWordColor = color(settings.CurrentWordColor);
+            Color TypeBarColor = color(settings.TypeBarColor);
+            Color CountersColor = color(settings.CountersColor);
 
-            this.BackColor = color(settings.FormBackColor);
-            rtbWords.ForeColor = color(settings.FontColor);
-            tbType.ForeColor = color(settings.TypeBarColor);
+            UpdateMainColor(MainColor);
+            
+            UpdateFontColor(this,FontColor);
+            UpdateFontColor(pnlKeyboard,FontColor);
 
-            UpdateFontColor(rtbWords.ForeColor);
-
-            tbLiveWPM.ForeColor = color(settings.CountersColor);
+            UpdateFontColor(pnlSettings,FontColor);
+            UpdateFontColor(flpnlProfile, CountersColor);
 
             ChangeSomeColorsAccordingToFormBackColor();
+
+            ChangeCountersForeColor(CountersColor);
+            this.BackColor = BackColor;
+            tbType.ForeColor = TypeBarColor;
         }
 
-        void UpdateFontColor(Color NewColor)
+        /// <summary>
+        /// Update Control ForeColor and his children
+        /// </summary>
+        void UpdateFontColor(Control Control, Color NewColor)
         {
-            sbtnMode.ForeColor = NewColor;
-            sbtnTimeModes.ForeColor = NewColor;
-            sbtnWordsModes.ForeColor = NewColor;
+            foreach (Control c in Control.Controls)
+            {
+                c.ForeColor = NewColor;
 
-            foreach (Label lbl in pnlKeyboard.Controls)
-                lbl.ForeColor = NewColor;
+                foreach (Control child in c.Controls)
+                    UpdateFontColor(child, NewColor);
+            }
         }
 
         private void LoadWindowStateSettings(AppSettings settings)
@@ -130,7 +144,7 @@ namespace Typing_Test
             clrbtnCorrectWord.SelectedColor = color(Settings.CorrectWordColor);
             clrbtnWrongWord.SelectedColor = color(Settings.WrongWordColor);
             clrbtnCounters.SelectedColor = color(Settings.CountersColor);
-            clrbtnMain.SelectedColor = color(Settings.SelectColor);
+            clrbtnMain.SelectedColor = color(Settings.MainColor);
             clrbtnKeyhighlight.SelectedColor = color(Settings.KeyHighlightColor);
         }
 

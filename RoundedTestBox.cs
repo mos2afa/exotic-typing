@@ -25,7 +25,17 @@ namespace Typing_Test
                 tb.BackColor = value;
             }
         }
-
+        public new Color ForeColor
+        {
+            get
+            {
+                return tb.ForeColor;
+            }
+            set
+            {
+                tb.ForeColor = value;
+            }
+        }
 
         public override string Text { get => tb?.Text ?? ""; set { if (tb != null) tb.Text = value; } }
         public bool ReadOnly { get => tb?.ReadOnly ?? false; set { if (tb != null) tb.ReadOnly = value; } }

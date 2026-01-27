@@ -1444,7 +1444,7 @@
     <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
     <value>0</value>
@@ -1480,7 +1480,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label3.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
     <value>1</value>
@@ -1516,7 +1516,7 @@
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lbExportSettings.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;lbExportSettings.ZOrder" xml:space="preserve">
     <value>2</value>
@@ -1552,7 +1552,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label16.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label16.ZOrder" xml:space="preserve">
     <value>3</value>
@@ -1588,7 +1588,7 @@
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lbResetDefaultSettings.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;lbResetDefaultSettings.ZOrder" xml:space="preserve">
     <value>4</value>
@@ -1624,7 +1624,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label15.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label15.ZOrder" xml:space="preserve">
     <value>5</value>
@@ -1660,7 +1660,7 @@
     <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lbImportSettings.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;lbImportSettings.ZOrder" xml:space="preserve">
     <value>6</value>
@@ -1684,7 +1684,7 @@
     <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;sbtnTypeBarVisible.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnTypeBarVisible.ZOrder" xml:space="preserve">
     <value>7</value>
@@ -1708,7 +1708,7 @@
     <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;sbtnQuickRestart.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnQuickRestart.ZOrder" xml:space="preserve">
     <value>8</value>
@@ -1744,7 +1744,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label14.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label14.ZOrder" xml:space="preserve">
     <value>9</value>
@@ -1768,7 +1768,7 @@
     <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;sbtnLiveWPM.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnLiveWPM.ZOrder" xml:space="preserve">
     <value>10</value>
@@ -1804,7 +1804,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label13.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label13.ZOrder" xml:space="preserve">
     <value>11</value>
@@ -1840,7 +1840,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label12.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label12.ZOrder" xml:space="preserve">
     <value>12</value>
@@ -1864,7 +1864,7 @@
     <value>CustomControls.SegmentedButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;sbtnKeyboard.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnKeyboard.ZOrder" xml:space="preserve">
     <value>13</value>
@@ -1900,7 +1900,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label2.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
     <value>14</value>
@@ -1936,7 +1936,7 @@
     <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;cbLanguage.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;cbLanguage.ZOrder" xml:space="preserve">
     <value>15</value>
@@ -1975,7 +1975,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnKeyhighlight.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnKeyhighlight.ZOrder" xml:space="preserve">
     <value>16</value>
@@ -2011,7 +2011,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label1.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
     <value>17</value>
@@ -2053,7 +2053,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.ZOrder" xml:space="preserve">
     <value>18</value>
@@ -2092,7 +2092,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnCounters.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCounters.ZOrder" xml:space="preserve">
     <value>19</value>
@@ -2134,7 +2134,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnTypeBarFont.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnTypeBarFont.ZOrder" xml:space="preserve">
     <value>20</value>
@@ -2176,7 +2176,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnWrongWord.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnWrongWord.ZOrder" xml:space="preserve">
     <value>21</value>
@@ -2218,7 +2218,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnCorrectWord.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCorrectWord.ZOrder" xml:space="preserve">
     <value>22</value>
@@ -2260,7 +2260,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnCurrentWord.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCurrentWord.ZOrder" xml:space="preserve">
     <value>23</value>
@@ -2302,7 +2302,7 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.ZOrder" xml:space="preserve">
     <value>24</value>
@@ -2344,30 +2344,30 @@
     <value>CustomControls.ColorButton, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;clrbtnMain.Parent" xml:space="preserve">
-    <value>pnlColors</value>
+    <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnMain.ZOrder" xml:space="preserve">
     <value>25</value>
   </data>
-  <data name="pnlColors.Location" type="System.Drawing.Point, System.Drawing">
+  <data name="pnlSettings.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 3</value>
   </data>
-  <data name="pnlColors.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="pnlSettings.Size" type="System.Drawing.Size, System.Drawing">
     <value>1441, 2059</value>
   </data>
-  <data name="pnlColors.TabIndex" type="System.Int32, mscorlib">
+  <data name="pnlSettings.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
   </data>
-  <data name="&gt;&gt;pnlColors.Name" xml:space="preserve">
-    <value>pnlColors</value>
+  <data name="&gt;&gt;pnlSettings.Name" xml:space="preserve">
+    <value>pnlSettings</value>
   </data>
-  <data name="&gt;&gt;pnlColors.Type" xml:space="preserve">
+  <data name="&gt;&gt;pnlSettings.Type" xml:space="preserve">
     <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;pnlColors.Parent" xml:space="preserve">
+  <data name="&gt;&gt;pnlSettings.Parent" xml:space="preserve">
     <value>flpnlSettings</value>
   </data>
-  <data name="&gt;&gt;pnlColors.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;pnlSettings.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <data name="flpnlSettings.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
@@ -6217,7 +6217,7 @@
     <value>Microsoft Sans Serif, 28.2pt</value>
   </data>
   <data name="tbType.Location" type="System.Drawing.Point, System.Drawing">
-    <value>454, 665</value>
+    <value>447, 665</value>
   </data>
   <data name="tbType.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 2, 3, 2</value>

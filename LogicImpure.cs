@@ -247,7 +247,7 @@ namespace Typing_Test
             NumberOfSeconds = (short)Mode;
 
             sbtnTimeModes.Select(Mode.ToString());
-            sbtnTimeModes.SelectedColor = color(Settings.SelectColor);
+            sbtnTimeModes.SelectedColor = color(Settings.MainColor);
 
             tabs.SelectTab(tabTyping);
 
@@ -271,7 +271,7 @@ namespace Typing_Test
             IsTestCompleted = false;
 
             sbtnWordsModes.Select(Mode.ToString());
-            sbtnWordsModes.SelectedColor = color(Settings.SelectColor);
+            sbtnWordsModes.SelectedColor = color(Settings.MainColor);
 
             tabs.SelectTab(tabTyping);
 
