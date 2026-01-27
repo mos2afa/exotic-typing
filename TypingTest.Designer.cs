@@ -392,6 +392,8 @@ namespace Typing_Test
             this.btnRepeat.Click += new System.EventHandler(this.btnRepeat_Click);
             this.btnRepeat.MouseEnter += new System.EventHandler(this.btnRepeat_MouseEnter);
             this.btnRepeat.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
+            this.btnRepeat.GotFocus += new EventHandler(this.btnRepeat_MouseEnter);
+            this.btnRepeat.LostFocus += new EventHandler(this.Controls_MouseLeave);
             // 
             // pbBest
             // 

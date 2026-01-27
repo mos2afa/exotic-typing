@@ -75,6 +75,7 @@ namespace Typing_Test
                 ResetKeyboard();
 
             tbType.Text = "";
+            tbType.FocusColor = color(Settings.MainColor);
             tbType.Focus();
         }
 
@@ -144,10 +145,7 @@ namespace Typing_Test
 
                 if (AreAllWordsTyped())
                 {
-                    IsTestCompleted = true;
-                    tbType.ReadOnly = true;
-                    ShowResults();
-                    ResetCounters();
+                    EndTheTest();
                 }
             }
         }
@@ -316,6 +314,15 @@ namespace Typing_Test
             tbWordsCounter.Text = "";
         }
 
+        void EndTheTest()
+        {
+            IsTestCompleted = true;
+            tbType.ReadOnly = true;
+            ShowResults();
+            ResetCounters();
+            tbType.FocusColor = Color.White;
+        }
+
         private void UpdateTestTimer()
         {
             if (TestInfo.Mode.IsTimeMode())
@@ -326,13 +333,7 @@ namespace Typing_Test
 
                 if (SecondsCounter.TotalSeconds >= NumberOfSeconds)
                 {
-                    IsTestCompleted = true;
-                    tbType.ReadOnly = true;
-                    ShowResults();
-                    tUpdateUI.Stop();
-                    tbTimer.Text = "";
-                    tbLiveWPM.Text = "";
-
+                    EndTheTest();
                     return;
                 }
             }
