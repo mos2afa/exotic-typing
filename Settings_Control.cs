@@ -44,6 +44,8 @@ namespace Typing_Test
 
             LoadFormBorderStyleSettings(settings);
 
+            rtbCapsLock.ForeColor = Color.Black;
+
             cbLanguage.SelectedItem = settings.SelectedLanguage;
         }
 

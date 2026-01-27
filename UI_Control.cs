@@ -398,17 +398,14 @@ namespace Typing_Test
             this.ActiveControl = tbType;
         }
 
-        private void CustomizeToolTip()
+        private void CustomizeToolTip(float FontSize = 16)
         {
-            toolTip.BackColor = this.BackColor;
-            toolTip.ForeColor = color( Settings.CountersColor );
-
             // Enable custom drawing
             toolTip.OwnerDraw = true;
 
             toolTip.Draw += (s, m) =>
             {
-                using (Font f = new Font("Segoe UI", 16, FontStyle.Bold)) // larger font
+                using (Font f = new Font("Segoe UI", FontSize, FontStyle.Bold)) // larger font
                 {
                     m.Graphics.FillRectangle(new SolidBrush(toolTip.BackColor), m.Bounds);
                     m.Graphics.DrawString(m.ToolTipText, f, new SolidBrush(toolTip.ForeColor), m.Bounds);
@@ -417,12 +414,20 @@ namespace Typing_Test
 
             toolTip.Popup += (s, m) =>
             {
-                using (Font f = new Font("Segoe UI", 16, FontStyle.Bold))
+                using (Font f = new Font("Segoe UI", FontSize, FontStyle.Bold))
                 {
                     Size size = TextRenderer.MeasureText(toolTip.GetToolTip(m.AssociatedControl), f);
                     m.ToolTipSize = new Size(size.Width + 10, size.Height + 10);
                 }
             };
+        }
+
+
+        void ShowToolTip(string Text,Control Control,int X, int Y)
+        {
+            toolTip.ForeColor = Control.ForeColor;
+            toolTip.BackColor = Control.BackColor;
+            toolTip.Show(Text, Control, X, Y);
         }
 
         private void ShowTypeBar()

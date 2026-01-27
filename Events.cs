@@ -317,7 +317,7 @@ namespace Typing_Test
         #region MouseEnter
         private void rtbFinalWPM_MouseEnter(object sender, EventArgs e)
         {
-            toolTip.Show(
+            ShowToolTip(
                 TestInfo.WPM.ToString("F2") + " WPM",
                 rtbFinalWPM,
                 0,
@@ -327,7 +327,7 @@ namespace Typing_Test
 
         private void pbBest_MouseEnter(object sender, EventArgs e)
         {
-            toolTip.Show(
+            ShowToolTip(
                 "+" + Diff_WPM.ToString("F2"),
                 pbBest,
                 +40,
@@ -337,7 +337,7 @@ namespace Typing_Test
 
         private void rtbDuration_MouseEnter(object sender, EventArgs e)
         {
-            toolTip.Show(
+            ShowToolTip(
                 TestInfo.DurationSeconds.ToString("F2") + "s",
                 rtbDuration,
                 0,
@@ -347,7 +347,7 @@ namespace Typing_Test
 
         private void rtbAccuracy_MouseEnter(object sender, EventArgs e)
         {
-            toolTip.Show(
+            ShowToolTip(
                 TestInfo.Accuracy.ToString("F2") + "%",
                 rtbAccuracy,
                 0,
@@ -357,7 +357,7 @@ namespace Typing_Test
 
         private void rtbCharacters_MouseEnter(object sender, EventArgs e)
         {
-            toolTip.Show(
+            ShowToolTip(
                 "correct\nincorrect",
                 rtbCharacters,
                 0,
@@ -367,7 +367,7 @@ namespace Typing_Test
 
         private void rtbWordsCounter_MouseEnter(object sender, EventArgs e)
         {
-            toolTip.Show(
+            ShowToolTip(
                 "correct\nincorrect",
                 rtbWordsCounter,
                 0,
@@ -377,7 +377,7 @@ namespace Typing_Test
 
         private void rtbRawWPM_MouseEnter(object sender, EventArgs e)
         {
-            toolTip.Show(
+            ShowToolTip(
                 TestInfo.RawWPM.ToString("F2") + " raw WPM",
                 rtbRawWPM,
                 0,
@@ -390,7 +390,7 @@ namespace Typing_Test
             DateTime lastTestDate = TestRepository.LastTestDate();
 
             if(lastTestDate != DateTime.MinValue)
-                toolTip.Show(
+                ShowToolTip(
                 $"Last test at: {lastTestDate.ToString("G")}",
                 lbProfileTestsCompleted,
                 0,
@@ -400,11 +400,13 @@ namespace Typing_Test
 
         private void btnRepeat_MouseEnter(object sender, EventArgs e)
         {
+            toolTip.ForeColor = color(Settings.MainColor);
             toolTip.Show("Repeat",btnRepeat,-8,-40);
         }
 
         private void btnRestart_MouseEnter(object sender, EventArgs e)
         {
+            toolTip.ForeColor = color(Settings.MainColor);
             toolTip.Show("Restart", btnRestart, -10, -40);
         }
 
@@ -437,7 +439,7 @@ namespace Typing_Test
                 tip += $"\nCome back in: {ComeBackInHours} hour{(ComeBackInHours == 1 ?"":"s")}";
             }
 
-            toolTip.Show(
+            ShowToolTip(
                 tip,
                 lbProfileCurrentStreak,
                 10+lbProfileCurrentStreak.Size.Width,
