@@ -115,12 +115,19 @@ namespace Typing_Test
 
         #endregion
 
+
         #region MainButtons
         private void btnTyping_Click(object sender, EventArgs e)
         {
             if (IsInTypingArea())
                 return;
 
+            if(TestInfo.Mode!= Settings.Mode)
+            {
+                TestInfo.Mode = Settings.Mode;
+                ChangeMode(TestInfo.Mode);
+                return;
+            }
 
             if (IsTestCompleted)
                 tabs.SelectTab(tabResult);
@@ -168,7 +175,7 @@ namespace Typing_Test
         {
             if (ImportSettingsFromClipBoard())
             {
-                UpdateColorButtons();
+                UpdateAppSettings(Settings);
                 MessageBox.Show("Settings Loaded Successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             else
@@ -257,15 +264,11 @@ namespace Typing_Test
         private void sbtnMode_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (sbtnMode.SelectedItem == "time")
-            {
                 Settings.Mode = AppSettingsHelper.Mode(sbtnTimeModes.SelectedItem);
-                PerformBtnTimeClick(Settings.Mode);
-            }
             else
-            {
                 Settings.Mode = AppSettingsHelper.Mode(sbtnWordsModes.SelectedItem);
-                PerformBtnWordsClick(Settings.Mode);
-            }
+
+            ChangeMode(Settings.Mode);
         }
 
         private void sbtnTimeModes_SelectedIndexChanged(object sender, EventArgs e)
@@ -497,21 +500,21 @@ namespace Typing_Test
             Settings.FormBackColor = color(clrbtnBack.SelectedColor);
             this.BackColor = clrbtnBack.SelectedColor;
 
-            UpdateColors(Settings);
+            UpdateAppColors(Settings);
         }
 
         private void lbChangeForeColor_Click(object sender, EventArgs e)
         {
             Settings.FontColor = color(clrbtnFont.SelectedColor);
 
-            UpdateColors(Settings);
+            UpdateAppColors(Settings);
         }
 
         private void lbChangeCurrentWordColor_Click(object sender, EventArgs e)
         {
             Settings.CurrentWordColor = color(clrbtnCurrentWord.SelectedColor);
 
-            UpdateColors(Settings);
+            UpdateAppColors(Settings);
         }
 
         private void lbChangeCorrectWordColor_Click(object sender, EventArgs e)

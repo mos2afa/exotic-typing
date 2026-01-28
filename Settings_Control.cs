@@ -16,7 +16,7 @@ namespace Typing_Test
     {
         private void UpdateAppSettings(AppSettings settings)
         {
-            UpdateColors(settings);
+            UpdateAppColors(settings);
 
             UpdateColorButtons();
 
@@ -51,7 +51,7 @@ namespace Typing_Test
             cbLanguage.SelectedItem = settings.SelectedLanguage;
         }
 
-        private void UpdateColors(AppSettings settings)
+        private void UpdateAppColors(AppSettings settings)
         {
             Color MainColor = color(settings.MainColor);
             Color BackColor = color(settings.FormBackColor);

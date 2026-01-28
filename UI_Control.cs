@@ -165,6 +165,13 @@ namespace Typing_Test
 
             ChangeNumberOfWords(Mode);
         }
+        void ChangeMode(enMode NewMode)
+        {
+            if (NewMode.IsTimeMode())
+                PerformBtnTimeClick(NewMode);
+            else
+                PerformBtnWordsClick(NewMode);
+        }
 
         private void PerformBtnRestartClick()
         {
