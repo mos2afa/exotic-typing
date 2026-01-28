@@ -83,7 +83,6 @@ namespace Typing_Test
 
         private void Form1_FormClosing(object sender, FormClosingEventArgs e)
         {
-            UpdateSettingsObject(Settings);
             AppSettings.SaveToFile(Settings);
         }
 
@@ -192,7 +191,6 @@ namespace Typing_Test
                 Settings = AppSettings.DefaultValues();
                 AppSettings.SaveToFile(Settings);
                 UpdateAppSettings(Settings);
-                UpdateColorButtons();
                 ResetTest(false);
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }

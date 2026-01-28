@@ -99,8 +99,6 @@ namespace Typing_Test
 
             CustomizeToolTip();
 
-            UpdateColorButtons();
-
             CheckCapsLock();
 
             tabs.SelectTab(tabTyping);

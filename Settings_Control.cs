@@ -18,6 +18,8 @@ namespace Typing_Test
         {
             UpdateColors(settings);
 
+            UpdateColorButtons();
+
             pnlKeyboard.Visible = settings.KeyboardState != enKeyboardState.Off;
             sbtnKeyboard.Select(settings.KeyboardState.ToString());
 
@@ -47,19 +49,6 @@ namespace Typing_Test
             rtbCapsLock.ForeColor = Color.Black;
 
             cbLanguage.SelectedItem = settings.SelectedLanguage;
-        }
-
-        private void UpdateSettingsObject(AppSettings settings)
-        {
-            settings.FormBackColor = color(this.BackColor);
-            settings.FontColor = color(rtbWords.ForeColor);
-            settings.TypeBarColor = color(tbType.ForeColor);
-            settings.CountersColor = color(tbTimer.ForeColor);
-
-            settings.WindowState = this.WindowState; // Normal, Maximized, Minimized
-            settings.FormBorderStyle = this.FormBorderStyle; // None, Fixed3D
-
-            settings.SelectedLanguage = cbLanguage.SelectedItem.ToString();
         }
 
         private void UpdateColors(AppSettings settings)
@@ -172,8 +161,6 @@ namespace Typing_Test
 
         private void ExportSettingsFromClipBoard()
         {
-            UpdateSettingsObject(Settings);
-
             string jsonString = AppSettings.Serialize(Settings);
 
             Clipboard.SetText(jsonString);
