@@ -48,7 +48,7 @@ namespace Typing_Test
 
             rtbCapsLock.ForeColor = Color.Black;
 
-            cbLanguage.SelectedItem = settings.SelectedLanguage;
+            cbLanguage.SelectedItem = settings.Language;
         }
 
         private void UpdateAppColors(AppSettings settings)
@@ -62,30 +62,29 @@ namespace Typing_Test
 
             UpdateMainColor(MainColor);
             
-            UpdateFontColor(this,FontColor);
-            UpdateFontColor(pnlKeyboard,FontColor);
-
-            UpdateFontColor(pnlSettings,FontColor);
-            UpdateFontColor(flpnlProfile, CountersColor);
-
-            ChangeSomeColorsAccordingToFormBackColor();
+            UpdateControlTreeFontColor(this,FontColor);
+            UpdateControlTreeFontColor(flpnlProfile, CountersColor);
+            UpdateControlTreeFontColor(pnlKeyboard,FontColor);
 
             ChangeCountersForeColor(CountersColor);
+
             this.BackColor = BackColor;
+            ChangeSomeColorsAccordingToFormBackColor();
+
             tbType.ForeColor = TypeBarColor;
         }
 
         /// <summary>
         /// Update Control ForeColor and his children
         /// </summary>
-        void UpdateFontColor(Control Control, Color NewColor)
+        void UpdateControlTreeFontColor(Control Control, Color NewColor)
         {
             foreach (Control c in Control.Controls)
             {
                 c.ForeColor = NewColor;
 
                 foreach (Control child in c.Controls)
-                    UpdateFontColor(child, NewColor);
+                    UpdateControlTreeFontColor(child, NewColor);
             }
         }
 
@@ -109,10 +108,13 @@ namespace Typing_Test
             }
         }
 
-        private void ChangeCurrentLanguage(string Name)
+        private void ChangeLanguage(string NewLanguage)
         {
-            string SelectedLanguage = Languages.GetLanguageWords(Name);
-            AllLanguageWords = SelectedLanguage.Split(' ');
+            Settings.Language = NewLanguage;
+            TestInfo.Language = NewLanguage;
+
+            string AllWords = Languages.GetLanguageWords(NewLanguage);
+            AllLanguageWords = AllWords.Split(' ');
             ResetTest();
         }
 

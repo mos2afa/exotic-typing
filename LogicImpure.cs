@@ -31,7 +31,7 @@ namespace Typing_Test
             if(!Repeat)
             {
                 if (AllLanguageWords == null)
-                    AllLanguageWords = Languages.GetLanguageWords(Settings.SelectedLanguage).Split(' ');
+                    AllLanguageWords = Languages.GetLanguageWords(Settings.Language).Split(' ');
 
                 CurrentWords = Logic.FillRandomWords(AllLanguageWords, NumberOfWords);
                 rtbWords.Text = Logic.ConvertStringArrayToString(CurrentWords);
@@ -59,10 +59,7 @@ namespace Typing_Test
                 return;
 
             if (tabs.SelectedTab == tabTyping)
-            {
-                string Language = cbLanguage.SelectedText;
-                TestInfo = new TestInfo(Language, TestInfo.Mode);
-            }
+                TestInfo = new TestInfo(Settings.Language, Settings.Mode);
 
             RestartWords(RepeatWords);
             ResetCounters();
@@ -236,7 +233,7 @@ namespace Typing_Test
             Settings.Mode = Mode;
             TestInfo.Mode = Mode;
 
-            TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
+            TestInfo = new TestInfo(Settings.Language, Settings.Mode);
 
             ResetTest(false);
 
@@ -262,7 +259,7 @@ namespace Typing_Test
             NumberOfWords = (short)Mode;
             CurrentWords = new string[NumberOfWords];
 
-            TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
+            TestInfo = new TestInfo(Settings.Language, Settings.Mode);
 
             ResetTest(false);
 

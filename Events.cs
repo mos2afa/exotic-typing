@@ -23,7 +23,6 @@ namespace Typing_Test
         {
             if (IsInTypingArea() && keyData == (Keys.Control | Keys.R)) // keyData can contain modifier state and key
             {
-                TestInfo = new TestInfo(cbLanguage.SelectedText, TestInfo.Mode);
                 ResetTest(true);
                 tabs.SelectTab(tabTyping);
             }
@@ -74,6 +73,8 @@ namespace Typing_Test
 
             else if (this.WindowState == FormWindowState.Normal)
                 rtbWords.ZoomFactor = 1.45f;
+
+            Settings.WindowState = this.WindowState;
         }
 
         private void Form1_BackColorChanged(object sender, EventArgs e)
@@ -115,30 +116,24 @@ namespace Typing_Test
 
         #endregion
 
-
         #region MainButtons
         private void btnTyping_Click(object sender, EventArgs e)
         {
             if (IsInTypingArea())
                 return;
 
-            if(TestInfo.Mode!= Settings.Mode)
-            {
-                TestInfo.Mode = Settings.Mode;
-                ChangeMode(TestInfo.Mode);
-                return;
-            }
-
             if (IsTestCompleted)
                 tabs.SelectTab(tabResult);
             else
                 tabs.SelectTab(tabTyping);
 
-            ResetTest(true);
-
-            tbType.Focus();
-
-            CanType();
+            if (ForceRestart)
+            {
+                ForceRestart = false;
+                SelectMode(Settings.Mode);
+            }
+            else
+                ResetTest(true);
         }
 
         private void btnSettings_Click(object sender, EventArgs e)
@@ -175,6 +170,7 @@ namespace Typing_Test
         {
             if (ImportSettingsFromClipBoard())
             {
+                ForceRestart = true;
                 UpdateAppSettings(Settings);
                 MessageBox.Show("Settings Loaded Successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
@@ -197,6 +193,7 @@ namespace Typing_Test
             {
                 Settings = AppSettings.DefaultValues();
                 AppSettings.SaveToFile(Settings);
+                ForceRestart = true;
                 UpdateAppSettings(Settings);
                 ResetTest(false);
                 MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -237,7 +234,7 @@ namespace Typing_Test
 
         private void llbShowAllHistory_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            PerformShowResultsButton();
+            PerformShowHistoryButton();
         }
 
         private void btnBackToProfile_Click(object sender, EventArgs e)
@@ -268,7 +265,7 @@ namespace Typing_Test
             else
                 Settings.Mode = AppSettingsHelper.Mode(sbtnWordsModes.SelectedItem);
 
-            ChangeMode(Settings.Mode);
+            SelectMode(Settings.Mode);
         }
 
         private void sbtnTimeModes_SelectedIndexChanged(object sender, EventArgs e)
@@ -328,7 +325,9 @@ namespace Typing_Test
 
         private void pbBest_MouseEnter(object sender, EventArgs e)
         {
-            ShowToolTip(
+            toolTip.ForeColor = color(Settings.CountersColor);
+            toolTip.BackColor = this.BackColor;
+            toolTip.Show(
                 "+" + Diff_WPM.ToString("F2"),
                 pbBest,
                 +40,
@@ -392,10 +391,10 @@ namespace Typing_Test
 
             if(lastTestDate != DateTime.MinValue)
                 ShowToolTip(
-                $"Last test at: {lastTestDate.ToString("G")}",
+                $"Last test at:\n{lastTestDate.ToString("g")}",
                 lbProfileTestsCompleted,
-                0,
-                -40
+                -35,
+                -70
                 );
         }
 
@@ -443,7 +442,7 @@ namespace Typing_Test
             ShowToolTip(
                 tip,
                 lbProfileCurrentStreak,
-                10+lbProfileCurrentStreak.Size.Width,
+                lbProfileCurrentStreak.Size.Width,
                 0
             );
         }
@@ -552,8 +551,9 @@ namespace Typing_Test
 
         private void cbLanguage_SelectedIndexChanged(object sender, EventArgs e)
         {
-            TestInfo.Language = cbLanguage.SelectedItem.ToString();
-            ChangeCurrentLanguage(TestInfo.Language);
+            ForceRestart = true;
+            Settings.Language = cbLanguage.SelectedItem.ToString();
+            ChangeLanguage(Settings.Language);
         }
 
         private void tabs_SelectedIndexChanged(object sender, EventArgs e)

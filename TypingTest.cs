@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Windows.Forms;
-using static Typing_Test.AppSettings;
 
 namespace Typing_Test
 {
@@ -14,7 +13,7 @@ namespace Typing_Test
             InitializeComponent();
         }
 
-        public AppSettings Settings;
+        public AppSettings Settings = new AppSettings();
 
         public TestInfo TestInfo;
 
@@ -40,6 +39,11 @@ namespace Typing_Test
         Dictionary<Keys, Label> KeyboardDictionary = new Dictionary<Keys, Label>();
 
         ToolTip toolTip = new ToolTip();
+
+        /// <summary>
+        /// Used when changing important settings like language and mode
+        /// </summary>
+        bool ForceRestart { get; set; }
 
         private string CurrentWord
         {
@@ -73,6 +77,10 @@ namespace Typing_Test
         {
             InitializeKeyboardDictionary();
 
+            CustomizeToolTip();
+
+            CheckCapsLock();
+
             if (!File.Exists(Global.LocalAppDataDbPath))
                 File.Copy(Global.Clean_DB_Path, Global.LocalAppDataDbPath);
 
@@ -81,25 +89,19 @@ namespace Typing_Test
             if (!File.Exists(Global.JsonSettingsPath))
             {
                 Settings = AppSettings.DefaultValues();
-                using (File.Create(Global.JsonSettingsPath)) { }
-                ;
+                using (File.Create(Global.JsonSettingsPath)){}
                 AppSettings.SaveToFile(Settings);
             }
 
             Settings = AppSettings.LoadFromFile();
 
-            TestInfo = new TestInfo(Settings.SelectedLanguage, Settings.Mode);
+            TestInfo = new TestInfo(Settings.Language, Settings.Mode);
 
             UpdateAppSettings(Settings);
 
-            if (Settings.Mode.IsTimeMode())
-                PerformBtnTimeClick(Settings.Mode);
-            else
-                PerformBtnWordsClick(Settings.Mode);
+            SelectMode(Settings.Mode);
 
-            CustomizeToolTip();
-
-            CheckCapsLock();
+            ForceRestart = false;
 
             tabs.SelectTab(tabTyping);
             tbType.Focus();

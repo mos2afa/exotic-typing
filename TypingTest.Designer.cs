@@ -390,10 +390,10 @@ namespace Typing_Test
             this.btnRepeat.Name = "btnRepeat";
             this.btnRepeat.UseVisualStyleBackColor = false;
             this.btnRepeat.Click += new System.EventHandler(this.btnRepeat_Click);
+            this.btnRepeat.GotFocus += new System.EventHandler(this.btnRepeat_MouseEnter);
+            this.btnRepeat.LostFocus += new System.EventHandler(this.Controls_MouseLeave);
             this.btnRepeat.MouseEnter += new System.EventHandler(this.btnRepeat_MouseEnter);
             this.btnRepeat.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
-            this.btnRepeat.GotFocus += new EventHandler(this.btnRepeat_MouseEnter);
-            this.btnRepeat.LostFocus += new EventHandler(this.Controls_MouseLeave);
             // 
             // pbBest
             // 
@@ -917,6 +917,7 @@ namespace Typing_Test
             this.cbLanguage.FormattingEnabled = true;
             this.cbLanguage.Name = "cbLanguage";
             this.cbLanguage.Sorted = true;
+            this.cbLanguage.SelectedIndexChanged += new System.EventHandler(this.cbLanguage_SelectedIndexChanged);
             // 
             // clrbtnKeyhighlight
             // 

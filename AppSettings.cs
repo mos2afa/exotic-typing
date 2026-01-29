@@ -28,7 +28,7 @@ namespace Typing_Test
         public FormWindowState WindowState      {get;set; } // Normal, Maximized, Minimized
         public FormBorderStyle FormBorderStyle  {get;set; }
 
-        public string SelectedLanguage {get;set; }
+        public string Language {get;set; }
 
         public bool TypeBarVisible { get; set; }
         public bool LiveWPM { get; set; }
@@ -70,7 +70,7 @@ namespace Typing_Test
                 CountersColor = color(Color.DodgerBlue),
                 KeyHighlightColor = color(Color.DodgerBlue),
 
-                SelectedLanguage = "English",
+                Language = "English",
 
                 WindowState = FormWindowState.Normal,
                 FormBorderStyle = FormBorderStyle.Fixed3D,
