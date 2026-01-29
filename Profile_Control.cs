@@ -136,14 +136,14 @@ namespace Typing_Test
             lbProfileTotalWords.Text = TestRepository.TotalWordsTyped().ToString();
             lbProfileTotalCharacters.Text = TestRepository.TotalCharactersTyped().ToString();
 
-            lbProfileAverageWPM.Text = TestRepository.GetAverageWPM(Lang).ToString("F0");
-            lbProfileAverageWPMLast10Tests.Text = TestRepository.GetAverageWPM(Lang, 10).ToString("F0");
+            lbProfileAverageWPM.Text = TestRepository.GetAverage(Lang,"WPM").ToString("F0");
+            lbProfileAverageWPMLast10Tests.Text = TestRepository.GetAverage(Lang,"WPM", 10).ToString("F0");
 
-            lbProfileAverageAccuracy.Text = TestRepository.GetAverageAccuracy(Lang).ToString("F0") + "%";
-            lbProfileAverageAccuracyLast10Tests.Text = TestRepository.GetAverageAccuracy(Lang, 10).ToString("F0") + "%";
+            lbProfileAverageAccuracy.Text = TestRepository.GetAverage(Lang,"Accuracy").ToString("F0") + "%";
+            lbProfileAverageAccuracyLast10Tests.Text = TestRepository.GetAverage(Lang,"Accuracy",10).ToString("F0") + "%";
 
-            lbProfileAverageRaw.Text = TestRepository.GetAverageRawWPM(Lang).ToString("F0");
-            lbProfileAverageRawLast10Tests.Text = TestRepository.GetAverageRawWPM(Lang, 10).ToString("F0");
+            lbProfileAverageRaw.Text = TestRepository.GetAverage(Lang,"RawWPM").ToString("F0");
+            lbProfileAverageRawLast10Tests.Text = TestRepository.GetAverage(Lang,"RawWPM",10).ToString("F0");
 
 
 

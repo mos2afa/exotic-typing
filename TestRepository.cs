@@ -87,101 +87,38 @@ namespace Typing_Test
             }
         }
 
-        /// <summary>
-        /// Limit = Number of last tests to include,<br/>
-        /// -1 for overall.
-        /// </summary>
-        public static double GetAverageWPM(string LanguageName, int Limit = -1)
-        {
-            double AvgWPM = 0.0;
-
-            string command =
-                @"SELECT IFNULL( AVG(WPM),0 )
-                FROM(
-                        SELECT WPM FROM TypingTests WHERE
-                        Language = @LanguageName
-                        ORDER BY Id DESC
-                        LIMIT @Limit
-                    )";
-
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
-
-            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
-            cmd.Parameters.AddWithValue("@Limit", Limit);
-
-            conn.Open();
-
-            AvgWPM = Convert.ToDouble(cmd.ExecuteScalar());
-
-            conn.Close();
-
-            return AvgWPM;
-        }
 
         /// <summary>
-        /// Limit = Number of last tests to include,<br/>
-        /// -1 for overall.
+        /// Column: WPM or Accuracy or RawWPM.<br/>
+        /// Limit: number of last tests (-1 for all).
         /// </summary>
-        public static double GetAverageAccuracy(string LanguageName, int Limit = -1)
+        /// <exception cref="ArgumentException"></exception>
+        public static double GetAverage(string Language, string Column, int limit = -1)
         {
-            double AvgAccuracy = 0.0;
+            if (Column != "WPM" && Column != "Accuracy" && Column != "RawWPM")
+                throw new ArgumentException("Invalid column name");
 
-            string command =
-                @"SELECT IFNULL( AVG(Accuracy),0 )
-                FROM(
-                        SELECT Accuracy FROM TypingTests WHERE
-                        Language = @LanguageName
-                        ORDER BY Id DESC
-                        LIMIT @Limit
-                    )";
+            string command = $@"
+                SELECT IFNULL(AVG({Column}), 0)
+                FROM (
+                    SELECT {Column}
+                    FROM TypingTests
+                    WHERE Language = @Language
+                    ORDER BY Id DESC
+                    LIMIT @Limit
+                )";
 
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
+            using (var conn = new SQLiteConnection(Global.ConnectionString))
+            using (var cmd = new SQLiteCommand(command, conn))
+            {
+                cmd.Parameters.AddWithValue("@Language", Language);
+                cmd.Parameters.AddWithValue("@Limit", limit);
 
-            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
-            cmd.Parameters.AddWithValue("@Limit", Limit);
-
-            conn.Open();
-
-            AvgAccuracy = Convert.ToDouble(cmd.ExecuteScalar());
-
-            conn.Close();
-
-            return AvgAccuracy;
+                conn.Open();
+                return Convert.ToDouble(cmd.ExecuteScalar() ?? 0);
+            }
         }
 
-        /// <summary>
-        /// Limit = Number of last tests to include,<br/>
-        /// -1 for overall.
-        /// </summary>
-        public static double GetAverageRawWPM(string LanguageName, int Limit = -1)
-        {
-            double AvgRawWPM = 0.0;
-
-            string command =
-                @"SELECT IFNULL( AVG(RawWPM),0 )
-                FROM(
-                        SELECT RawWPM FROM TypingTests WHERE
-                        Language = @LanguageName
-                        ORDER BY Id DESC
-                        LIMIT @Limit
-                    )";
-
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
-
-            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
-            cmd.Parameters.AddWithValue("@Limit", Limit);
-
-            conn.Open();
-
-            AvgRawWPM = Convert.ToDouble(cmd.ExecuteScalar());
-
-            conn.Close();
-
-            return AvgRawWPM;
-        }
 
         public static int TestsCompletedCount(string Language, enMode? Mode)
         {
