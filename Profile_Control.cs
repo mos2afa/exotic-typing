@@ -118,6 +118,8 @@ namespace Typing_Test
 
             ResetTest(true);
 
+            string Lang = Settings.Language;
+
             List<double> sourceListWPM = TestRepository.ListWPM();
 
             sourceListWPM = sourceListWPM.Where(WPM => WPM > 10).ToList();
@@ -130,59 +132,59 @@ namespace Typing_Test
             lbProfileCurrentStreak.Text = $"Current streak: {TestRepository.CurrentStreak()} days";
             lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
             lbProfileTestsStarted.Text = TestRepository.TestsStartedCount().ToString();
-            lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount("English").ToString();
+            lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount(null,null).ToString();
             lbProfileTotalWords.Text = TestRepository.TotalWordsTyped().ToString();
             lbProfileTotalCharacters.Text = TestRepository.TotalCharactersTyped().ToString();
 
-            lbProfileAverageWPM.Text = TestRepository.GetAverageWPM("English").ToString("F0");
-            lbProfileAverageWPMLast10Tests.Text = TestRepository.GetAverageWPM("English", 10).ToString("F0");
+            lbProfileAverageWPM.Text = TestRepository.GetAverageWPM(Lang).ToString("F0");
+            lbProfileAverageWPMLast10Tests.Text = TestRepository.GetAverageWPM(Lang, 10).ToString("F0");
 
-            lbProfileAverageAccuracy.Text = TestRepository.GetAverageAccuracy("English").ToString("F0") + "%";
-            lbProfileAverageAccuracyLast10Tests.Text = TestRepository.GetAverageAccuracy("English", 10).ToString("F0") + "%";
+            lbProfileAverageAccuracy.Text = TestRepository.GetAverageAccuracy(Lang).ToString("F0") + "%";
+            lbProfileAverageAccuracyLast10Tests.Text = TestRepository.GetAverageAccuracy(Lang, 10).ToString("F0") + "%";
 
-            lbProfileAverageRaw.Text = TestRepository.GetAverageRawWPM("English").ToString("F0");
-            lbProfileAverageRawLast10Tests.Text = TestRepository.GetAverageRawWPM("English", 10).ToString("F0");
+            lbProfileAverageRaw.Text = TestRepository.GetAverageRawWPM(Lang).ToString("F0");
+            lbProfileAverageRawLast10Tests.Text = TestRepository.GetAverageRawWPM(Lang, 10).ToString("F0");
 
 
 
-            (double Words10WPM, double Words10Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Words10);
+            (double Words10WPM, double Words10Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Words10);
 
             lbProfileWords10WPM.Text = Words10WPM.ToString("F0");
             lbProfileWords10Acc.Text = Words10Accuracy.ToString("F0") + "%";
 
-            (double Words25WPM, double Words25Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Words25);
+            (double Words25WPM, double Words25Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Words25);
 
             lbProfileWords25WPM.Text = Words25WPM.ToString("F0");
             lbProfileWords25Acc.Text = Words25Accuracy.ToString("F0") + "%";
 
-            (double Words50WPM, double Words50Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Words50);
+            (double Words50WPM, double Words50Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Words50);
 
             lbProfileWords50WPM.Text = Words50WPM.ToString("F0");
             lbProfileWords50Acc.Text = Words50Accuracy.ToString("F0") + "%";
 
-            (double Words100WPM, double Words100Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Words100);
+            (double Words100WPM, double Words100Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Words100);
 
             lbProfileWords100WPM.Text = Words100WPM.ToString("F0");
             lbProfileWords100Acc.Text = Words100Accuracy.ToString("F0") + "%";
 
 
 
-            (double Time15WPM, double Time15Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Time15);
+            (double Time15WPM, double Time15Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Time15);
 
             lbProfileTime15WPM.Text = Time15WPM.ToString("F0");
             lbProfileTime15Acc.Text = Time15Accuracy.ToString("F0") + "%";
 
-            (double Time30WPM, double Time30Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Time30);
+            (double Time30WPM, double Time30Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Time30);
 
             lbProfileTime30WPM.Text = Time30WPM.ToString("F0");
             lbProfileTime30Acc.Text = Time30Accuracy.ToString("F0") + "%";
 
-            (double Time60WPM, double Time60Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Time60);
+            (double Time60WPM, double Time60Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Time60);
 
             lbProfileTime60WPM.Text = Time60WPM.ToString("F0");
             lbProfileTime60Acc.Text = Time60Accuracy.ToString("F0") + "%";
 
-            (double Time120WPM, double Time120Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy("English", enMode.Time120);
+            (double Time120WPM, double Time120Accuracy) = TestRepository.GetMaxWPMAndHisAccuracy(Lang, enMode.Time120);
 
             lbProfileTime120WPM.Text = Time120WPM.ToString("F0");
             lbProfileTime120Acc.Text = Time120Accuracy.ToString("F0") + "%";

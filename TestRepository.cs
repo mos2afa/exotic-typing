@@ -183,27 +183,35 @@ namespace Typing_Test
             return AvgRawWPM;
         }
 
-        public static int TestsCompletedCount(string LanguageName)
+        public static int TestsCompletedCount(string Language, enMode? Mode)
         {
-            int Count = 0;
+            string query =
+                @"SELECT COUNT(Id) FROM TypingTests WHERE 1=1";
 
-            string command =
-                @"SELECT COUNT(Id) from TypingTests WHERE
-                    Language = @LanguageName";
+            using (var conn = new SQLiteConnection(Global.ConnectionString))
+            using (var cmd = new SQLiteCommand())
+            {
+                cmd.Connection = conn;
 
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
+                if (!string.IsNullOrEmpty(Language))
+                {
+                    query += " AND Language = @Language";
+                    cmd.Parameters.AddWithValue("@Language", Language);
+                }
 
-            cmd.Parameters.AddWithValue("@LanguageName", LanguageName);
+                if (Mode.HasValue)
+                {
+                    query += " AND Mode = @Mode";
+                    cmd.Parameters.AddWithValue("@Mode", Mode.ToString());
+                }
 
-            conn.Open();
+                cmd.CommandText = query;
 
-            Count = int.Parse(cmd.ExecuteScalar().ToString());
-
-            conn.Close();
-
-            return Count;
+                conn.Open();
+                return Convert.ToInt32(cmd.ExecuteScalar() ?? 0);
+            }
         }
+
 
         public static void IncrementTestsStarted()
         {
