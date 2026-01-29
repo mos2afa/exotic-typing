@@ -218,7 +218,8 @@ namespace Typing_Test
 
             TestInfo.TestDate = DateTime.Now;
 
-            TestRepository.AddTest(TestInfo);
+            if(TestInfo.WPM > 0 && TestInfo.Accuracy > 0)
+                TestRepository.AddTest(TestInfo);
 
             tbType.Focus();
         }
