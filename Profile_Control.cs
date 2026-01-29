@@ -189,6 +189,10 @@ namespace Typing_Test
             lbProfileTime120WPM.Text = Time120WPM.ToString("F0");
             lbProfileTime120Acc.Text = Time120Accuracy.ToString("F0") + "%";
 
+            gbProfileTime.Text = $"Best ( time | {Settings.Language} )";
+            gbProfileWords.Text = $"Best ( words | {Settings.Language} )";
+            gbStatistics.Text = $"Statistics ( {Settings.Language} )";
+
             UpdateControlTreeFontColor(flpnlProfile, color(Settings.MainColor));
             llbShowAllHistory.LinkColor = color(Settings.MainColor);
         }

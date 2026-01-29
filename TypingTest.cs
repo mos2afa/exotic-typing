@@ -89,7 +89,7 @@ namespace Typing_Test
             if (!File.Exists(Global.JsonSettingsPath))
             {
                 Settings = AppSettings.DefaultValues();
-                using (File.Create(Global.JsonSettingsPath)){}
+                using (File.Create(Global.JsonSettingsPath)) { }
                 AppSettings.SaveToFile(Settings);
             }
 
