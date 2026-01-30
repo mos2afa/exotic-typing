@@ -22,10 +22,7 @@ namespace Typing_Test
         private void PerformHotKey(Keys keyData)
         {
             if (IsInTypingArea() && keyData == (Keys.Control | Keys.R)) // keyData can contain modifier state and key
-            {
-                ResetTest(true);
-                tabs.SelectTab(tabTyping);
-            }
+                btnRepeat_Click(null, null);
 
             else if (keyData == (Keys.Control | Keys.W))
                 this.Close();
