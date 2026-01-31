@@ -43,5 +43,7 @@ namespace Typing_Test
 
             TestDate = DateTime.Now;
         }
+
+        public TestInfo() { }
     }
 }

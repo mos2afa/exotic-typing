@@ -313,7 +313,7 @@ namespace Typing_Test
         private void rtbFinalWPM_MouseEnter(object sender, EventArgs e)
         {
             ShowToolTip(
-                TestInfo.WPM.ToString("F2") + " WPM",
+                Test.WPM.ToString("F2") + " WPM",
                 rtbFinalWPM,
                 0,
                 -30
@@ -335,7 +335,7 @@ namespace Typing_Test
         private void rtbDuration_MouseEnter(object sender, EventArgs e)
         {
             ShowToolTip(
-                TestInfo.DurationSeconds.ToString("F2") + "s",
+                Test.DurationSeconds.ToString("F2") + "s",
                 rtbDuration,
                 0,
                 -30
@@ -345,7 +345,7 @@ namespace Typing_Test
         private void rtbAccuracy_MouseEnter(object sender, EventArgs e)
         {
             ShowToolTip(
-                TestInfo.Accuracy.ToString("F2") + "%",
+                Test.Accuracy.ToString("F2") + "%",
                 rtbAccuracy,
                 0,
                 -30
@@ -375,7 +375,7 @@ namespace Typing_Test
         private void rtbRawWPM_MouseEnter(object sender, EventArgs e)
         {
             ShowToolTip(
-                TestInfo.RawWPM.ToString("F2") + " raw WPM",
+                Test.RawWPM.ToString("F2") + " raw WPM",
                 rtbRawWPM,
                 0,
                 -30

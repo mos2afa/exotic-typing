@@ -59,7 +59,7 @@ namespace Typing_Test
                 return;
 
             if (tabs.SelectedTab == tabTyping)
-                TestInfo = new TestInfo(Settings.Language, Settings.Mode);
+                Test = new TestInfo(Settings.Language, Settings.Mode);
 
             RestartWords(RepeatWords);
             ResetCounters();
@@ -114,15 +114,15 @@ namespace Typing_Test
 
                 if(TypedCorrectly)
                 {
-                    TestInfo.CorrectWords++;
-                    TestInfo.CorrectStrokes += CurrentWord.Length + 1;
+                    Test.CorrectWords++;
+                    Test.CorrectStrokes += CurrentWord.Length + 1;
 
                     SetPrevWordColor(color(Settings.CorrectWordColor));
                 }
                 else
                 {
-                    TestInfo.WrongWords++;
-                    TestInfo.WrongStrokes += CurrentWord.Length;
+                    Test.WrongWords++;
+                    Test.WrongStrokes += CurrentWord.Length;
 
                     SetPrevWordColor(color(Settings.WrongWordColor));
                 }
@@ -172,15 +172,15 @@ namespace Typing_Test
         {
             double ElapsedMilliseconds = 0.00;
 
-            if(TestInfo.Mode.IsTimeMode())
+            if(Test.Mode.IsTimeMode())
                 ElapsedMilliseconds = SecondsCounter.TotalSeconds*1000;
             else
                 ElapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 
             if(!raw)
-                return Logic.CalcWPM(TestInfo.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
+                return Logic.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
             else
-                return Logic.CalcWPM(TestInfo.CorrectStrokes + TestInfo.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
+                return Logic.CalcWPM(Test.CorrectStrokes + Test.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
         }
 
         private double CalcAccuracyForCurrentTest()
@@ -188,38 +188,38 @@ namespace Typing_Test
             if (Index_CurrentWord == 0)
                 return 0.0;
             else
-                return Logic.CalcAccuracy(TestInfo.CorrectStrokes, TestInfo.WrongStrokes);
+                return Logic.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
         }
 
         private void ShowResults()
         {
             tabs.SelectTab(tabResult);
 
-            TestInfo.Language = cbLanguage.SelectedItem.ToString();
-            TestInfo.WPM = Math.Round(CalcWPMForCurrentTest(),2);
-            TestInfo.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
-            TestInfo.DurationSeconds = Math.Round(TestInfo.Mode.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
-            TestInfo.RawWPM = Math.Round(CalcWPMForCurrentTest(true), 2);
+            Test.Language = cbLanguage.SelectedItem.ToString();
+            Test.WPM = Math.Round(CalcWPMForCurrentTest(),2);
+            Test.Accuracy = Math.Round(CalcAccuracyForCurrentTest(),2);
+            Test.DurationSeconds = Math.Round(Test.Mode.IsTimeMode()? SecondsCounter.TotalSeconds :stopwatch.Elapsed.TotalSeconds,2);
+            Test.RawWPM = Math.Round(CalcWPMForCurrentTest(true), 2);
 
-            rtbTestType.Text = $"{TestInfo.Mode}\n{TestInfo.Language}";
-            rtbAccuracy.Text = TestInfo.Accuracy.ToString("F0") + "%";
-            rtbFinalWPM.Text = Convert.ToInt16(TestInfo.WPM).ToString();
-            rtbDuration.Text = TestInfo.DurationSeconds.ToString("F0") +"s";
-            rtbWordsCounter.Text = $"{TestInfo .CorrectWords}/{TestInfo.WrongWords}";
-            rtbCharacters.Text = $"{TestInfo.CorrectStrokes}/{TestInfo.WrongStrokes}";
-            rtbRawWPM.Text = Convert.ToInt16(TestInfo.RawWPM).ToString();
+            rtbTestType.Text = $"{Test.Mode}\n{Test.Language}";
+            rtbAccuracy.Text = Test.Accuracy.ToString("F0") + "%";
+            rtbFinalWPM.Text = Convert.ToInt16(Test.WPM).ToString();
+            rtbDuration.Text = Test.DurationSeconds.ToString("F0") +"s";
+            rtbWordsCounter.Text = $"{Test .CorrectWords}/{Test.WrongWords}";
+            rtbCharacters.Text = $"{Test.CorrectStrokes}/{Test.WrongStrokes}";
+            rtbRawWPM.Text = Convert.ToInt16(Test.RawWPM).ToString();
 
-            Diff_WPM = TestInfo.WPM - TestRepository.GetMaxWPM(TestInfo.Language,TestInfo.Mode);
+            Diff_WPM = Test.WPM - TestRepository.GetMaxWPM(Test.Language,Test.Mode);
 
             if (Diff_WPM >0)
                 pbBest.Show();
             else
                 pbBest.Hide();
 
-            TestInfo.TestDate = DateTime.Now;
+            Test.TestDate = DateTime.Now;
 
-            if(TestInfo.WPM > 0 && TestInfo.Accuracy > 0)
-                TestRepository.AddTest(TestInfo);
+            if(Test.WPM > 0 && Test.Accuracy > 0)
+                TestRepository.AddTest(Test);
 
             tbType.Focus();
         }
@@ -232,9 +232,9 @@ namespace Typing_Test
         private void ChangeNumberOfSeconds(enMode Mode)
         {
             Settings.Mode = Mode;
-            TestInfo.Mode = Mode;
+            Test.Mode = Mode;
 
-            TestInfo = new TestInfo(Settings.Language, Settings.Mode);
+            Test = new TestInfo(Settings.Language, Settings.Mode);
 
             ResetTest(false);
 
@@ -255,12 +255,12 @@ namespace Typing_Test
         private void ChangeNumberOfWords(enMode Mode)
         {
             Settings.Mode = Mode;
-            TestInfo.Mode = Mode;
+            Test.Mode = Mode;
 
             NumberOfWords = (short)Mode;
             CurrentWords = new string[NumberOfWords];
 
-            TestInfo = new TestInfo(Settings.Language, Settings.Mode);
+            Test = new TestInfo(Settings.Language, Settings.Mode);
 
             ResetTest(false);
 
@@ -287,7 +287,7 @@ namespace Typing_Test
             }
 
             // to show the Timer/WordsCounter for the first second/char.
-            if (TestInfo.Mode.IsTimeMode())
+            if (Test.Mode.IsTimeMode())
             {
                 tbTimer.Text = SecondsCounter.ToString(@"mm\:ss");
             }
@@ -323,7 +323,7 @@ namespace Typing_Test
 
         private void UpdateTestTimer()
         {
-            if (TestInfo.Mode.IsTimeMode())
+            if (Test.Mode.IsTimeMode())
             {
                 SecondsCounter = SecondsCounter.Add(TimeSpan.FromSeconds(1));
 

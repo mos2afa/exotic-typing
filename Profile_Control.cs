@@ -114,22 +114,23 @@ namespace Typing_Test
 
         private void ShowProfile()
         {
-            tabs.SelectedTab = tabProfile;
+            tabs.SelectTab(tabProfile);
 
             ResetTest(true);
 
             string Lang = Settings.Language;
 
-            List<double> sourceListWPM = TestRepository.ListWPM();
 
-            sourceListWPM = sourceListWPM.Where(WPM => WPM > 10).ToList();
+            int Streak = TestRepository.CurrentStreak();
+            lbProfileCurrentStreak.Text = $"Current streak: {Streak} day" + $"{(Streak==1?"":"s")}";
 
-            // Show only last 100 record.
-            ShowWPMChart(sourceListWPM.Skip(Math.Max(0, sourceListWPM.Count - 100)).ToList());
+            lbProfilePlayingSince.Text = $"Playing since: ";
+            TestInfo FirstTest = TestRepository.GetTests(null,false,1).FirstOrDefault();
+            if (FirstTest != null)
+                lbProfilePlayingSince.Text += FirstTest.TestDate.ToString("d");
+            else
+                lbProfilePlayingSince.Text += "not yet";
 
-            ShowWPMGroupChart(sourceListWPM);
-
-            lbProfileCurrentStreak.Text = $"Current streak: {TestRepository.CurrentStreak()} days";
             lbProfileTimeTyping.Text = TestRepository.TotalTimeTyping().ToString(@"hh\:mm\:ss");
             lbProfileTestsStarted.Text = TestRepository.TestsStartedCount().ToString();
             lbProfileTestsCompleted.Text = TestRepository.TestsCompletedCount(null,null).ToString();
@@ -192,6 +193,14 @@ namespace Typing_Test
             gbProfileTime.Text = $"Best ( time | {Settings.Language} )";
             gbProfileWords.Text = $"Best ( words | {Settings.Language} )";
             gbStatistics.Text = $"Statistics ( {Settings.Language} )";
+
+
+            List<double> sourceListWPM = TestRepository.ListWPM();
+
+            // Show only last 100 record.
+            ShowWPMChart(sourceListWPM.Skip(Math.Max(0, sourceListWPM.Count - 100)).ToList());
+
+            ShowWPMGroupChart(sourceListWPM);
 
             UpdateControlTreeFontColor(flpnlProfile, color(Settings.MainColor));
             llbShowAllHistory.LinkColor = color(Settings.MainColor);

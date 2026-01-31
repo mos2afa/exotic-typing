@@ -190,6 +190,7 @@ namespace Typing_Test
             this.label27 = new System.Windows.Forms.Label();
             this.chartWPMGroup = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.lbProfilePlayingSince = new System.Windows.Forms.Label();
             this.panel7 = new System.Windows.Forms.Panel();
             this.panel6 = new System.Windows.Forms.Panel();
             this.panel5 = new System.Windows.Forms.Panel();
@@ -1424,6 +1425,7 @@ namespace Typing_Test
             // 
             // groupBox2
             // 
+            this.groupBox2.Controls.Add(this.lbProfilePlayingSince);
             this.groupBox2.Controls.Add(this.panel7);
             this.groupBox2.Controls.Add(this.panel6);
             this.groupBox2.Controls.Add(this.panel5);
@@ -1444,6 +1446,11 @@ namespace Typing_Test
             this.groupBox2.ForeColor = System.Drawing.Color.DodgerBlue;
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.TabStop = false;
+            // 
+            // lbProfilePlayingSince
+            // 
+            resources.ApplyResources(this.lbProfilePlayingSince, "lbProfilePlayingSince");
+            this.lbProfilePlayingSince.Name = "lbProfilePlayingSince";
             // 
             // panel7
             // 
@@ -2173,6 +2180,7 @@ namespace Typing_Test
         private Label label42;
         private Label label43;
         private Label label44;
+        private Label lbProfilePlayingSince;
     }
 }
 

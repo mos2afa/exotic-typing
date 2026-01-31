@@ -111,7 +111,7 @@ namespace Typing_Test
         private void ChangeLanguage(string NewLanguage)
         {
             Settings.Language = NewLanguage;
-            TestInfo.Language = NewLanguage;
+            Test.Language = NewLanguage;
 
             string AllWords = Languages.GetLanguageWords(NewLanguage);
             AllLanguageWords = AllWords.Split(' ');

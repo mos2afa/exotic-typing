@@ -15,7 +15,7 @@ namespace Typing_Test
 
         public AppSettings Settings = new AppSettings();
 
-        public TestInfo TestInfo;
+        public TestInfo Test;
 
         static short NumberOfSeconds = 15;
 
@@ -95,7 +95,7 @@ namespace Typing_Test
 
             Settings = AppSettings.LoadFromFile();
 
-            TestInfo = new TestInfo(Settings.Language, Settings.Mode);
+            Test = new TestInfo(Settings.Language, Settings.Mode);
 
             UpdateAppSettings(Settings);
 

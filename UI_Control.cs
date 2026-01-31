@@ -81,7 +81,7 @@ namespace Typing_Test
 
         private void UpdateSelectionColorButtons()
         {
-            if (TestInfo.Mode.IsTimeMode())
+            if (Test.Mode.IsTimeMode())
             {
                 sbtnMode.SelectedColor = color(Settings.MainColor);
                 sbtnTimeModes.SelectedColor = color(Settings.MainColor);
@@ -96,7 +96,7 @@ namespace Typing_Test
         private void PerformBtnTimeClick(enMode Mode = enMode.Time15)
         {
             Settings.Mode = Mode;
-            TestInfo.Mode = Mode;
+            Test.Mode = Mode;
 
             sbtnMode.Select("time");
             sbtnTimeModes.Select(((short)Mode).ToString());
@@ -115,7 +115,7 @@ namespace Typing_Test
         private void PerformBtnWordsClick(enMode Mode = enMode.Words10)
         {
             Settings.Mode = Mode;
-            TestInfo.Mode = Mode;
+            Test.Mode = Mode;
 
             sbtnMode.Select("words");
             sbtnWordsModes.Select(((short)Mode).ToString());

@@ -331,11 +331,11 @@ namespace Typing_Test
 
         public static DateTime LastTestDate()
         {
-            string command =
+            string query =
                 @"select TestDate from TypingTests ORDER BY TestDate DESC Limit 1";
 
             var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
+            var cmd = new SQLiteCommand(query, conn);
 
             conn.Open();
 
@@ -344,6 +344,63 @@ namespace Typing_Test
             conn.Close();
 
             return date;
+        }
+
+        public static List<TestInfo> GetTests(string Language, bool DESC, int Limit = -1)
+        {
+            List<TestInfo> Tests = new List<TestInfo>();
+
+            string query =
+                @"select * from TypingTests 
+                    WHERE 1=1 ";
+
+            using (var conn = new SQLiteConnection(Global.ConnectionString))
+            using (var cmd = new SQLiteCommand())
+            {
+                cmd.Connection = conn;
+
+                if (!string.IsNullOrEmpty(Language))
+                {
+                    query += " AND Language = @Language";
+                    cmd.Parameters.AddWithValue("@Language", Language);
+                }
+
+                query += $"ORDER BY Id {(DESC ? "DESC" : "ASC")} ";
+
+                if (Limit != -1)
+                {
+                    query += $" Limit @Limit";
+                    cmd.Parameters.AddWithValue("@Limit", Limit);
+                }
+
+
+                cmd.CommandText = query;
+
+                conn.Open();
+
+                SQLiteDataReader reader = cmd.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    TestInfo test = new TestInfo
+                    {
+                        Language = reader["Language"].ToString(),
+                        Mode = AppSettingsHelper.Mode(reader["Mode"].ToString()),
+                        WPM = Convert.ToDouble(reader["WPM"]),
+                        RawWPM = Convert.ToDouble(reader["RawWPM"]),
+                        Accuracy = Convert.ToDouble(reader["Accuracy"]),
+                        DurationSeconds = Convert.ToDouble(reader["DurationSeconds"]),
+                        CorrectWords = Convert.ToInt32(reader["CorrectWords"]),
+                        WrongWords = Convert.ToInt32(reader["WrongWords"]),
+                        CorrectStrokes = Convert.ToInt32(reader["CorrectStrokes"]),
+                        WrongStrokes = Convert.ToInt32(reader["WrongStrokes"]),
+                        TestDate = Convert.ToDateTime(reader["TestDate"])
+                    };
+                    Tests.Add(test);
+                }
+
+                return Tests;
+            }
         }
 
         public static DataTable GetTypingTests()
