@@ -89,6 +89,7 @@ namespace Typing_Test
 
 
         /// <summary>
+        /// Language: null for all.<br/>
         /// Column: WPM or Accuracy or RawWPM.<br/>
         /// Limit: number of last tests (-1 for all).
         /// </summary>
@@ -119,7 +120,9 @@ namespace Typing_Test
             }
         }
 
-
+        /// <summary>
+        /// null for all languages / modes.
+        /// </summary>
         public static int TestsCompletedCount(string Language, enMode? Mode)
         {
             string query =
@@ -327,23 +330,6 @@ namespace Typing_Test
             conn.Close();
 
             return Total;
-        }
-
-        public static DateTime LastTestDate()
-        {
-            string query =
-                @"select TestDate from TypingTests ORDER BY TestDate DESC Limit 1";
-
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(query, conn);
-
-            conn.Open();
-
-            DateTime date = Convert.ToDateTime(cmd.ExecuteScalar());
-
-            conn.Close();
-
-            return date;
         }
 
         public static List<TestInfo> GetTests(string Language, bool DESC, int Limit = -1)

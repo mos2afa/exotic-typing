@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -384,11 +385,11 @@ namespace Typing_Test
 
         private void lbProfileTestsCompleted_MouseEnter(object sender, EventArgs e)
         {
-            DateTime lastTestDate = TestRepository.LastTestDate();
+            TestInfo LastTest = TestRepository.GetTests(null,true,1).FirstOrDefault();
 
-            if(lastTestDate != DateTime.MinValue)
+            if(LastTest != null)
                 ShowToolTip(
-                $"Last test at:\n{lastTestDate.ToString("g")}",
+                $"Last test at:\n{LastTest.TestDate.ToString("g")}",
                 lbProfileTestsCompleted,
                 -35,
                 -70
