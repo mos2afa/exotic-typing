@@ -9,7 +9,7 @@ namespace Typing_Test
 {
     public partial class TypingTest
     {
-        private bool IsCurrentWordTypedCorrectly()
+        private bool IsWordTypedCorrectly()
             => tbType.Text.Equals(CurrentWord);
 
         private bool IsInTypingArea()
@@ -37,19 +37,11 @@ namespace Typing_Test
                 rtbWords.Text = Logic.ConvertStringArrayToString(CurrentWords);
             }
 
-            SetFirstWordColor();
+            SetWordColor(color(Settings.CurrentWordColor));
 
             rtbWords.Select(0, 1);
             rtbWords.ScrollToCaret();
         }
-
-        public void SetFirstWordColor()
-        {
-            Index_FirstCharOfCurrentWord = 0;
-            rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWords[0].Length);
-            rtbWords.SelectionColor = color(Settings.CurrentWordColor);
-        }
-
 
         private void ResetTest(bool RepeatWords = false)
         {
@@ -90,7 +82,15 @@ namespace Typing_Test
                 rtbWords.SelectionBackColor = color(Settings.WrongWordColor);
         }
 
-        private void tbTypeTextChanged()
+        void SetWordColor(Color color)
+        {
+            rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWord.Length);
+            rtbWords.SelectionColor = color;
+        }
+
+
+
+        private void ProcessTyping()
         {
             if(Settings.KeyboardState == enKeyboardState.Next)
                 HighLightNextCharacter();
@@ -110,21 +110,19 @@ namespace Typing_Test
             {
                 tbType.Text = tbType.Text.Trim();
 
-                bool TypedCorrectly = IsCurrentWordTypedCorrectly(); 
-
-                if(TypedCorrectly)
+                if(IsWordTypedCorrectly())
                 {
                     Test.CorrectWords++;
                     Test.CorrectStrokes += CurrentWord.Length + 1;
 
-                    SetPrevWordColor(color(Settings.CorrectWordColor));
+                    SetWordColor(color(Settings.CorrectWordColor));
                 }
                 else
                 {
                     Test.WrongWords++;
                     Test.WrongStrokes += CurrentWord.Length;
 
-                    SetPrevWordColor(color(Settings.WrongWordColor));
+                    SetWordColor(color(Settings.WrongWordColor));
                 }
 
                 rtbWords.SelectionBackColor = rtbWords.BackColor;
@@ -134,7 +132,7 @@ namespace Typing_Test
                 Index_CurrentWord++;
                 tbWordsCounter.Text =  $"{Index_CurrentWord}/{NumberOfWords}";
 
-                SetCurrentWordColor();
+                SetWordColor(color(Settings.CurrentWordColor));
 
                 rtbWords.ScrollToCaret();
 
@@ -147,26 +145,10 @@ namespace Typing_Test
             }
         }
 
-        private void SetPrevWordColor(Color color)
-        {
-            rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWord.Length);
-
-            rtbWords.SelectionColor = color;
-        }
-
         private void UpdateIndexOfFirstCharOfCurrentWord()
         {
             Index_FirstCharOfCurrentWord += CurrentWord.Length + 1;
-        }
-
-        private void SetCurrentWordColor()
-        {
-            if (!AreAllWordsTyped())
-            {
-                rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWord.Length);
-                rtbWords.SelectionColor = color(Settings.CurrentWordColor);
-            }
-        }        
+        }      
 
         private double CalcWPMForCurrentTest(bool raw = false)
         {
@@ -306,6 +288,7 @@ namespace Typing_Test
             SecondsCounter = TimeSpan.Zero;
 
             Index_CurrentWord = 0;
+            Index_FirstCharOfCurrentWord = 0;
 
             tbTimer.Text = "";
             tbLiveWPM.Text = "";

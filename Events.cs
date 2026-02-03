@@ -96,7 +96,7 @@ namespace Typing_Test
         #region TypeBar
         private void TypeBar_TextChanged(object sender, EventArgs e)
         {
-            tbTypeTextChanged();
+            ProcessTyping();
         }
 
         private void TypeBar_KeyDown(object sender, KeyEventArgs e)
