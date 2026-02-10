@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Typing_Test
 {
-    public static class Logic
+    public static class TypingTestEngine
     {
         // Pure functions.
 
@@ -81,17 +81,11 @@ namespace Typing_Test
         public static bool CheckEachChar(string StringTyped,string Word)
         {
             if (StringTyped.Length > Word.Length)
-            {
                 return false;
-            }
 
             for (int i = 0; i < StringTyped.Length; i++)
-            {
                 if (StringTyped[i] != Word[i])
-                {
                     return false;
-                }
-            }
 
             return true;
         }

@@ -1,13 +1,10 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 using Typing_Test.Properties;
-using static Typing_Test.AppSettings;
+using static Typing_Test.AppSettingsHelper;
+
 
 namespace Typing_Test
 {
@@ -82,7 +79,7 @@ namespace Typing_Test
 
         private void Form1_FormClosing(object sender, FormClosingEventArgs e)
         {
-            AppSettings.SaveToFile(Settings);
+            AppSettingsHelper.SaveToFile(Settings);
         }
 
         private void Form1_Shown(object sender, EventArgs e)
@@ -190,7 +187,7 @@ namespace Typing_Test
             if (MessageBox.Show("Are you sure you want to reset settings to default?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
                 Settings = AppSettings.DefaultValues();
-                AppSettings.SaveToFile(Settings);
+                AppSettingsHelper.SaveToFile(Settings);
                 ForceRestart = true;
                 UpdateAppSettings(Settings);
                 ResetTest(false);
@@ -494,7 +491,7 @@ namespace Typing_Test
 
         private void lbChangeFormBackColor_Click(object sender, EventArgs e)
         {
-            Settings.FormBackColor = color(clrbtnBack.SelectedColor);
+            Settings.BackColor = color(clrbtnBack.SelectedColor);
             this.BackColor = clrbtnBack.SelectedColor;
 
             UpdateAppColors(Settings);

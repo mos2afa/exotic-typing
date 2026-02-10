@@ -1,13 +1,7 @@
-﻿using CustomControls;
-using DocumentFormat.OpenXml.Office2016.Drawing.ChartDrawing;
-using DocumentFormat.OpenXml.Presentation;
-using System;
-using System.Diagnostics;
+﻿using System;
 using System.Drawing;
-using System.IO;
-using System.Net.Configuration;
 using System.Windows.Forms;
-using static Typing_Test.AppSettings;
+using static Typing_Test.AppSettingsHelper;
 using Control = System.Windows.Forms.Control;
 
 namespace Typing_Test
@@ -54,7 +48,7 @@ namespace Typing_Test
         private void UpdateAppColors(AppSettings settings)
         {
             Color MainColor = color(settings.MainColor);
-            Color BackColor = color(settings.FormBackColor);
+            Color BackColor = color(settings.BackColor);
             Color FontColor = color(settings.FontColor);
             Color CurrentWordColor = color(settings.CurrentWordColor);
             Color TypeBarColor = color(settings.TypeBarColor);
@@ -113,7 +107,7 @@ namespace Typing_Test
             Settings.Language = NewLanguage;
             Test.Language = NewLanguage;
 
-            string AllWords = Languages.GetLanguageWords(NewLanguage);
+            string AllWords = LanguageRepository.GetLanguageWords(NewLanguage);
             AllLanguageWords = AllWords.Split(' ');
             ResetTest();
         }
@@ -130,7 +124,7 @@ namespace Typing_Test
 
         private void UpdateColorButtons()
         {
-            clrbtnBack.SelectedColor = color(Settings.FormBackColor);
+            clrbtnBack.SelectedColor = color(Settings.BackColor);
             clrbtnFont.SelectedColor = color(Settings.FontColor);
             clrbtnTypeBarFont.SelectedColor = color(Settings.TypeBarColor);
             clrbtnCurrentWord.SelectedColor = color(Settings.CurrentWordColor);
@@ -147,9 +141,9 @@ namespace Typing_Test
 
             try
             {
-                Settings = AppSettings.Deserialize(jsonString);
+                Settings = AppSettingsHelper.Deserialize(jsonString);
 
-                AppSettings.SaveToFile(Settings);
+                AppSettingsHelper.SaveToFile(Settings);
 
                 UpdateAppSettings(Settings);
 
@@ -163,7 +157,7 @@ namespace Typing_Test
 
         private void ExportSettingsFromClipBoard()
         {
-            string jsonString = AppSettings.Serialize(Settings);
+            string jsonString = AppSettingsHelper.Serialize(Settings);
 
             Clipboard.SetText(jsonString);
         }

@@ -2,8 +2,7 @@
 using System.Diagnostics;
 using System.Drawing;
 using System.Windows.Forms;
-using Button = System.Windows.Forms.Button;
-using static Typing_Test.AppSettings;
+using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
 {
@@ -31,10 +30,10 @@ namespace Typing_Test
             if(!Repeat)
             {
                 if (AllLanguageWords == null)
-                    AllLanguageWords = Languages.GetLanguageWords(Settings.Language).Split(' ');
+                    AllLanguageWords = LanguageRepository.GetLanguageWords(Settings.Language).Split(' ');
 
-                CurrentWords = Logic.FillRandomWords(AllLanguageWords, NumberOfWords);
-                rtbWords.Text = Logic.ConvertStringArrayToString(CurrentWords);
+                CurrentWords = TypingTestEngine.FillRandomWords(AllLanguageWords, NumberOfWords);
+                rtbWords.Text = TypingTestEngine.ConvertStringArrayToString(CurrentWords);
             }
 
             SetWordColor(color(Settings.CurrentWordColor));
@@ -76,7 +75,7 @@ namespace Typing_Test
 
             rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWord.Length);
 
-            if (Logic.CheckEachChar(tbType.Text, CurrentWord))
+            if (TypingTestEngine.CheckEachChar(tbType.Text, CurrentWord))
                 rtbWords.SelectionBackColor = rtbWords.BackColor;
             else
                 rtbWords.SelectionBackColor = color(Settings.WrongWordColor);
@@ -160,9 +159,9 @@ namespace Typing_Test
                 ElapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 
             if(!raw)
-                return Logic.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
+                return TypingTestEngine.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
             else
-                return Logic.CalcWPM(Test.CorrectStrokes + Test.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
+                return TypingTestEngine.CalcWPM(Test.CorrectStrokes + Test.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
         }
 
         private double CalcAccuracyForCurrentTest()
@@ -170,7 +169,7 @@ namespace Typing_Test
             if (Index_CurrentWord == 0)
                 return 0.0;
             else
-                return Logic.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
+                return TypingTestEngine.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
         }
 
         private void ShowResults()

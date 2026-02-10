@@ -54,7 +54,7 @@ namespace Typing_Test
             }
         }
         private int CorrectStrokesInCurrentWord
-        => Logic.NumberOfCorrectStrokes(tbType.Text, CurrentWord);
+        => TypingTestEngine.NumberOfCorrectStrokes(tbType.Text, CurrentWord);
 
         Keys NextKey
         {
@@ -84,16 +84,16 @@ namespace Typing_Test
             if (!File.Exists(Global.LocalAppDataDbPath))
                 File.Copy(Global.Clean_DB_Path, Global.LocalAppDataDbPath);
 
-            Languages.GetAllLanguageNames().ForEach(L => cbLanguage.Items.Add(L));
+            LanguageRepository.GetAllLanguageNames().ForEach(L => cbLanguage.Items.Add(L));
 
             if (!File.Exists(Global.JsonSettingsPath))
             {
                 Settings = AppSettings.DefaultValues();
                 using (File.Create(Global.JsonSettingsPath)) { }
-                AppSettings.SaveToFile(Settings);
+                AppSettingsHelper.SaveToFile(Settings);
             }
 
-            Settings = AppSettings.LoadFromFile();
+            Settings = AppSettingsHelper.LoadFromFile();
 
             Test = new TestInfo(Settings.Language, Settings.Mode);
 

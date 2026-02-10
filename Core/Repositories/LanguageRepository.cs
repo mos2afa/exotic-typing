@@ -3,7 +3,7 @@ using System.Windows.Forms;
 
 namespace Typing_Test
 {
-    public static class Languages
+    public static class LanguageRepository
     {
         public static void CreateLanguagesTableIfNotExists()
         {

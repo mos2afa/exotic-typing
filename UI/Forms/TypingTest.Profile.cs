@@ -4,7 +4,7 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
-using static Typing_Test.AppSettings;
+using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
 {
