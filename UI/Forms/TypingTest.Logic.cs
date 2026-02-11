@@ -172,6 +172,51 @@ namespace Typing_Test
                 return TypingTestEngine.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
         }
 
+        RoundedTextBox ToastNotification = new RoundedTextBox
+        {
+            Radius = 20,
+            ForeColor = Color.White,
+            Font = new Font("",20),
+            Padding = new Padding(15,0,0,0),
+            Anchor = AnchorStyles.Right|AnchorStyles.Top,
+            TabStop = false,
+        };
+
+        void ShowNotification(string Text,Color BackColor)
+        {
+            // Calculate the size of the text to adjust the size of the ToastNotification control accordingly.
+            using (var g = ToastNotification.CreateGraphics())
+            {
+                SizeF textSize = g.MeasureString(Text, ToastNotification.Font);
+                int padding = 20;
+                ToastNotification.Width = (int)textSize.Width + padding;
+                ToastNotification.Height = (int)textSize.Height + padding + 50;
+            }
+
+            int x = this.ClientSize.Width - ToastNotification.Width - 10;
+            int y = 10;
+            ToastNotification.Location = new Point(x, y);
+            ToastNotification.BackColor = BackColor;
+            ToastNotification.BorderColor = BackColor;
+            ToastNotification.FocusColor = BackColor;
+            ToastNotification.Text = Text;
+
+            if (!this.Controls.Contains(ToastNotification))
+                this.Controls.Add(ToastNotification);
+
+            ToastNotification.BringToFront();
+            ToastNotification.Show();
+
+            Timer timer = new Timer { Interval = 3000 }; // 3 seconds
+            timer.Tick += (s, e) =>
+            {
+                ToastNotification.Hide();
+                timer.Stop();
+                timer.Dispose();
+            };
+            timer.Start();
+        }
+
         private void ShowResults()
         {
             tabs.SelectTab(tabResult);
@@ -199,8 +244,15 @@ namespace Typing_Test
 
             Test.TestDate = DateTime.Now;
 
-            if(Test.WPM > 0 && Test.Accuracy > 0)
+            bool TestValid = Test.WPM > 0 && Test.Accuracy > 0;
+
+            if (TestValid)
+            {
+                if (!TestRepository.ClaimedTodayStreak())
+                    ShowNotification($"Claimed Today Streak!", Color.Green);
+
                 TestRepository.AddTest(Test);
+            }
 
             tbType.Focus();
         }
