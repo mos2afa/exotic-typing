@@ -12,8 +12,7 @@ namespace Typing_Test
 
         public static readonly string Clean_DB_Path = Path.Combine(
             AppDomain.CurrentDomain.BaseDirectory,
-            "Core",
-            "Data",
+            "data",
             "Clean_Typing_Test.db");
 
         public static readonly string LocalAppDataDbPath = Path.Combine(
