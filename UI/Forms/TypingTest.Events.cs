@@ -312,9 +312,7 @@ namespace Typing_Test
         {
             ShowToolTip(
                 Test.WPM.ToString("F2") + " WPM",
-                rtbFinalWPM,
-                0,
-                -30
+                rtbFinalWPM,0,-30
             );
         }
 
@@ -324,9 +322,7 @@ namespace Typing_Test
             toolTip.BackColor = this.BackColor;
             toolTip.Show(
                 "+" + Diff_WPM.ToString("F2"),
-                pbBest,
-                +40,
-                0
+                pbBest,+40,0
             );
         }
 
@@ -334,9 +330,7 @@ namespace Typing_Test
         {
             ShowToolTip(
                 Test.DurationSeconds.ToString("F2") + "s",
-                rtbDuration,
-                0,
-                -30
+                rtbDuration,0,-30
             );
         }
 
@@ -344,9 +338,7 @@ namespace Typing_Test
         {
             ShowToolTip(
                 Test.Accuracy.ToString("F2") + "%",
-                rtbAccuracy,
-                0,
-                -30
+                rtbAccuracy,0,-30
             );
         }
 
@@ -354,9 +346,7 @@ namespace Typing_Test
         {
             ShowToolTip(
                 "correct\nincorrect",
-                rtbCharacters,
-                0,
-                -70
+                rtbCharacters,0,-70
             );
         }
 
@@ -364,9 +354,7 @@ namespace Typing_Test
         {
             ShowToolTip(
                 "correct\nincorrect",
-                rtbWordsCounter,
-                0,
-                -70
+                rtbWordsCounter,0,-70
             );
         }
 
@@ -374,9 +362,7 @@ namespace Typing_Test
         {
             ShowToolTip(
                 Test.RawWPM.ToString("F2") + " raw WPM",
-                rtbRawWPM,
-                0,
-                -30
+                rtbRawWPM,0,-30
             );
         }
 
@@ -386,11 +372,21 @@ namespace Typing_Test
 
             if(LastTest != null)
                 ShowToolTip(
-                $"Last test at:\n{LastTest.TestDate.ToString("g")}",
-                lbProfileTestsCompleted,
-                -35,
-                -70
+                    $"Last test at:\n{LastTest.TestDate.ToString("g")}",
+                    lbProfileTestsCompleted,-35,-70
                 );
+        }
+        private void lbProfileTestsStarted_MouseEnter(object sender, EventArgs e)
+        {
+            double Completed = double.Parse(lbProfileTestsCompleted.Text);
+            double Started = double.Parse(lbProfileTestsStarted.Text);
+
+            if (Started < 1) return;
+
+            double CompletePercentage = Completed / Started * 100;
+            ShowToolTip(CompletePercentage.ToString("F0")+"% Completed",
+                lbProfileTestsStarted, -20, -45
+            );
         }
 
         private void btnRepeat_MouseEnter(object sender, EventArgs e)
@@ -437,8 +433,7 @@ namespace Typing_Test
             ShowToolTip(
                 tip,
                 lbProfileCurrentStreak,
-                lbProfileCurrentStreak.Size.Width,
-                0
+                lbProfileCurrentStreak.Size.Width,0
             );
         }
 

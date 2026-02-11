@@ -205,7 +205,7 @@ namespace Typing_Test
                 using (Font f = new Font("Segoe UI", FontSize, FontStyle.Bold))
                 {
                     Size size = TextRenderer.MeasureText(toolTip.GetToolTip(m.AssociatedControl), f);
-                    m.ToolTipSize = new Size(size.Width + 10, size.Height + 10);
+                    m.ToolTipSize = new Size(size.Width - 6, size.Height + 10);
                 }
             };
         }
