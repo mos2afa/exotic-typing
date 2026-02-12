@@ -253,6 +253,10 @@ namespace Typing_Test
 
                 TestRepository.AddTest(Test);
             }
+            else
+            {
+                ShowNotification("Test Is Invalid!", Color.Red);
+            }
 
             tbType.Focus();
         }
