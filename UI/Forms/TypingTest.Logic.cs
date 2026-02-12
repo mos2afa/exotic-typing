@@ -182,7 +182,7 @@ namespace Typing_Test
             TabStop = false,
         };
 
-        void ShowNotification(string Text,Color BackColor)
+        void ShowNotification(string Text,Color BackColor,int MillisecondsInterval = 3000)
         {
             // Calculate the size of the text to adjust the size of the ToastNotification control accordingly.
             using (var g = ToastNotification.CreateGraphics())
@@ -207,7 +207,7 @@ namespace Typing_Test
             ToastNotification.BringToFront();
             ToastNotification.Show();
 
-            Timer timer = new Timer { Interval = 3000 }; // 3 seconds
+            Timer timer = new Timer { Interval = MillisecondsInterval }; // 3 seconds
             timer.Tick += (s, e) =>
             {
                 ToastNotification.Hide();

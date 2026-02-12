@@ -1,8 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
+using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
 {
@@ -102,6 +104,9 @@ namespace Typing_Test
             SelectMode(Settings.Mode);
 
             ForceRestart = false;
+
+            if (!TestRepository.ClaimedTodayStreak())
+                ShowNotification("You haven't played today.", color(Settings.MainColor));
 
             tabs.SelectTab(tabTyping);
             tbType.Focus();
