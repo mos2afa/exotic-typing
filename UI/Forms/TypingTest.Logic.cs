@@ -176,14 +176,15 @@ namespace Typing_Test
         {
             Radius = 20,
             ForeColor = Color.White,
-            Font = new Font("",20),
             Padding = new Padding(15,0,0,0),
             Anchor = AnchorStyles.Right|AnchorStyles.Top,
             TabStop = false,
         };
 
-        void ShowNotification(string Text,Color BackColor,int MillisecondsInterval = 3000)
+        void ShowNotification(string Text,Color BackColor, int FontSize = 20, int MillisecondsInterval = 3000)
         {
+            ToastNotification.Font = new Font(ToastNotification.Font.FontFamily, FontSize);
+
             // Calculate the size of the text to adjust the size of the ToastNotification control accordingly.
             using (var g = ToastNotification.CreateGraphics())
             {

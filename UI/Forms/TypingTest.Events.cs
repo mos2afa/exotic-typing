@@ -167,19 +167,18 @@ namespace Typing_Test
             {
                 ForceRestart = true;
                 UpdateAppSettings(Settings);
-                MessageBox.Show("Settings Loaded Successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                ShowNotification("JSON settings loaded!", Color.Green);
+
             }
             else
-            {
-                MessageBox.Show("Error while Importing Settings.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
+                ShowNotification("JSON settings is invalid!", Color.Red);
         }
 
         private void lbExportSettings_Click(object sender, EventArgs e)
         {
             ExportSettingsFromClipBoard();
 
-            MessageBox.Show("Settings Copied To Clipboard Successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            ShowNotification("JSON settings copied!", Color.Green);
         }
 
         private void lbResetDefaultSettings_Click(object sender, EventArgs e)
@@ -191,7 +190,7 @@ namespace Typing_Test
                 ForceRestart = true;
                 UpdateAppSettings(Settings);
                 ResetTest(false);
-                MessageBox.Show("Settings have been reset successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                ShowNotification("Defaults restored.", Color.Green);
             }
         }
         #endregion
@@ -203,7 +202,7 @@ namespace Typing_Test
             {
                 TestRepository.ClearTypingTestsResultsTable();
                 dgvResults.DataSource = null;
-                MessageBox.Show("Results Are Clear Now.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                ShowNotification("Results cleared.", color(Settings.MainColor));
             }
         }
 
@@ -211,7 +210,7 @@ namespace Typing_Test
         {
             if (dgvResults.Rows.Count == 0)
             {
-                MessageBox.Show("There are no results to export!");
+                ShowNotification("There are no results to export!", Color.Red);
                 return;
             }
 
@@ -223,7 +222,7 @@ namespace Typing_Test
                 Cursor = Cursors.WaitCursor;
                 TestRepository.ExportTypingTestsToExcel(sfdExportResultsToExcel.FileName);
                 Cursor = Cursors.Default;
-                MessageBox.Show("Results exported to Excel successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                ShowNotification("Results exported to Excel!", Color.Green);
             }
         }
 
