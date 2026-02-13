@@ -924,6 +924,72 @@
   <data name="flpnlSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
+  <data name="label47.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="label47.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="label47.Location" type="System.Drawing.Point, System.Drawing">
+    <value>579, 2082</value>
+  </data>
+  <data name="label47.Size" type="System.Drawing.Size, System.Drawing">
+    <value>207, 39</value>
+  </data>
+  <data name="label47.TabIndex" type="System.Int32, mscorlib">
+    <value>47</value>
+  </data>
+  <data name="label47.Text" xml:space="preserve">
+    <value>Version : 2.0</value>
+  </data>
+  <data name="&gt;&gt;label47.Name" xml:space="preserve">
+    <value>label47</value>
+  </data>
+  <data name="&gt;&gt;label47.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label47.Parent" xml:space="preserve">
+    <value>pnlSettings</value>
+  </data>
+  <data name="&gt;&gt;label47.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="llbCreatedBy.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="llbCreatedBy.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 19.8000011pt</value>
+  </data>
+  <data name="llbCreatedBy.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="llbCreatedBy.LinkArea" type="System.Windows.Forms.LinkArea, System.Windows.Forms">
+    <value>11, 7</value>
+  </data>
+  <data name="llbCreatedBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>535, 2127</value>
+  </data>
+  <data name="llbCreatedBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>317, 45</value>
+  </data>
+  <data name="llbCreatedBy.TabIndex" type="System.Int32, mscorlib">
+    <value>46</value>
+  </data>
+  <data name="llbCreatedBy.Text" xml:space="preserve">
+    <value>Created by mos2afa</value>
+  </data>
+  <data name="&gt;&gt;llbCreatedBy.Name" xml:space="preserve">
+    <value>llbCreatedBy</value>
+  </data>
+  <data name="&gt;&gt;llbCreatedBy.Type" xml:space="preserve">
+    <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;llbCreatedBy.Parent" xml:space="preserve">
+    <value>pnlSettings</value>
+  </data>
+  <data name="&gt;&gt;llbCreatedBy.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
   <data name="gbHotKeys.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Right</value>
   </data>
@@ -1426,7 +1492,7 @@
     <value>Microsoft Sans Serif, 16.2pt</value>
   </data>
   <data name="gbHotKeys.Location" type="System.Drawing.Point, System.Drawing">
-    <value>818, 52</value>
+    <value>818, 113</value>
   </data>
   <data name="gbHotKeys.Size" type="System.Drawing.Size, System.Drawing">
     <value>611, 352</value>
@@ -1447,7 +1513,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;gbHotKeys.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="label3.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1483,7 +1549,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label3.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="lbExportSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1519,7 +1585,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;lbExportSettings.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="label16.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1555,7 +1621,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label16.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>5</value>
   </data>
   <data name="lbResetDefaultSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1591,7 +1657,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;lbResetDefaultSettings.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="label15.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1627,7 +1693,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label15.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>7</value>
   </data>
   <data name="lbImportSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1663,7 +1729,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;lbImportSettings.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>8</value>
   </data>
   <data name="sbtnTypeBarVisible.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 12pt</value>
@@ -1687,7 +1753,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnTypeBarVisible.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>9</value>
   </data>
   <data name="sbtnQuickRestart.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 12pt</value>
@@ -1711,7 +1777,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnQuickRestart.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>10</value>
   </data>
   <data name="label14.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1747,7 +1813,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label14.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>11</value>
   </data>
   <data name="sbtnLiveWPM.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 12pt</value>
@@ -1771,7 +1837,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnLiveWPM.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>12</value>
   </data>
   <data name="label13.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1807,7 +1873,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label13.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>13</value>
   </data>
   <data name="label12.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1843,7 +1909,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label12.ZOrder" xml:space="preserve">
-    <value>12</value>
+    <value>14</value>
   </data>
   <data name="sbtnKeyboard.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 12pt</value>
@@ -1867,7 +1933,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;sbtnKeyboard.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>15</value>
   </data>
   <data name="label2.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -1903,7 +1969,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
-    <value>14</value>
+    <value>16</value>
   </data>
   <data name="cbLanguage.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Popup</value>
@@ -1939,7 +2005,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;cbLanguage.ZOrder" xml:space="preserve">
-    <value>15</value>
+    <value>17</value>
   </data>
   <data name="clrbtnKeyhighlight.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -1978,7 +2044,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnKeyhighlight.ZOrder" xml:space="preserve">
-    <value>16</value>
+    <value>18</value>
   </data>
   <data name="label1.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2014,7 +2080,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
-    <value>17</value>
+    <value>19</value>
   </data>
   <data name="clrbtnBack.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2056,7 +2122,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnBack.ZOrder" xml:space="preserve">
-    <value>18</value>
+    <value>20</value>
   </data>
   <data name="clrbtnCounters.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -2095,7 +2161,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCounters.ZOrder" xml:space="preserve">
-    <value>19</value>
+    <value>21</value>
   </data>
   <data name="clrbtnTypeBarFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2137,7 +2203,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnTypeBarFont.ZOrder" xml:space="preserve">
-    <value>20</value>
+    <value>22</value>
   </data>
   <data name="clrbtnWrongWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2179,7 +2245,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnWrongWord.ZOrder" xml:space="preserve">
-    <value>21</value>
+    <value>23</value>
   </data>
   <data name="clrbtnCorrectWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2221,7 +2287,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCorrectWord.ZOrder" xml:space="preserve">
-    <value>22</value>
+    <value>24</value>
   </data>
   <data name="clrbtnCurrentWord.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2263,7 +2329,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnCurrentWord.ZOrder" xml:space="preserve">
-    <value>23</value>
+    <value>25</value>
   </data>
   <data name="clrbtnFont.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2305,7 +2371,7 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnFont.ZOrder" xml:space="preserve">
-    <value>24</value>
+    <value>26</value>
   </data>
   <data name="clrbtnMain.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -2347,13 +2413,13 @@
     <value>pnlSettings</value>
   </data>
   <data name="&gt;&gt;clrbtnMain.ZOrder" xml:space="preserve">
-    <value>25</value>
+    <value>27</value>
   </data>
   <data name="pnlSettings.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 3</value>
   </data>
   <data name="pnlSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1441, 2059</value>
+    <value>1441, 2181</value>
   </data>
   <data name="pnlSettings.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>

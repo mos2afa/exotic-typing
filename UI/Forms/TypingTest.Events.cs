@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
@@ -577,6 +578,15 @@ namespace Typing_Test
 
                 HideModsButtons();
             }
+        }
+
+        private void llbCreatedBy_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = "https://github.com/mos2afa",
+                UseShellExecute = true
+            });
         }
     }
 }

@@ -99,6 +99,7 @@ namespace Typing_Test
             this.tabSettings = new System.Windows.Forms.TabPage();
             this.flpnlSettings = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlSettings = new System.Windows.Forms.Panel();
+            this.llbCreatedBy = new System.Windows.Forms.LinkLabel();
             this.gbHotKeys = new System.Windows.Forms.GroupBox();
             this.label46 = new System.Windows.Forms.Label();
             this.label45 = new System.Windows.Forms.Label();
@@ -260,6 +261,7 @@ namespace Typing_Test
             this.btnRestart = new System.Windows.Forms.Button();
             this.tbType = new Typing_Test.RoundedTextBox();
             this.ToastNotification = new Typing_Test.UI.Custom_Controls.ToastNotification();
+            this.label47 = new System.Windows.Forms.Label();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -638,6 +640,8 @@ namespace Typing_Test
             // pnlSettings
             // 
             this.pnlSettings.BackColor = System.Drawing.Color.Black;
+            this.pnlSettings.Controls.Add(this.label47);
+            this.pnlSettings.Controls.Add(this.llbCreatedBy);
             this.pnlSettings.Controls.Add(this.gbHotKeys);
             this.pnlSettings.Controls.Add(this.label3);
             this.pnlSettings.Controls.Add(this.lbExportSettings);
@@ -667,6 +671,14 @@ namespace Typing_Test
             this.pnlSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             resources.ApplyResources(this.pnlSettings, "pnlSettings");
             this.pnlSettings.Name = "pnlSettings";
+            // 
+            // llbCreatedBy
+            // 
+            resources.ApplyResources(this.llbCreatedBy, "llbCreatedBy");
+            this.llbCreatedBy.Name = "llbCreatedBy";
+            this.llbCreatedBy.TabStop = true;
+            this.llbCreatedBy.UseCompatibleTextRendering = true;
+            this.llbCreatedBy.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llbCreatedBy_LinkClicked);
             // 
             // gbHotKeys
             // 
@@ -1937,6 +1949,12 @@ namespace Typing_Test
             this.ToastNotification.Radius = 20;
             this.ToastNotification.ReadOnly = false;
             this.ToastNotification.TabStop = false;
+            this.Visible = false;
+            // 
+            // label47
+            // 
+            resources.ApplyResources(this.label47, "label47");
+            this.label47.Name = "label47";
             // 
             // TypingTest
             // 
@@ -2196,6 +2214,8 @@ namespace Typing_Test
         private Label label43;
         private Label label44;
         private Label lbProfilePlayingSince;
+        private LinkLabel llbCreatedBy;
+        private Label label47;
     }
 }
 

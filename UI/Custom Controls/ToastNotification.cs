@@ -17,6 +17,7 @@ namespace Typing_Test.UI.Custom_Controls
             Padding = new Padding(15, 0, 0, 0);
             Anchor = AnchorStyles.Right | AnchorStyles.Top;
             TabStop = false;
+            Visible = false;
 
             Cursor = Cursors.Hand;
             tb.Cursor = Cursors.Hand;
