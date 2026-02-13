@@ -4,6 +4,7 @@ using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
+using Typing_Test.UI.Custom_Controls;
 using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
@@ -41,6 +42,7 @@ namespace Typing_Test
         Dictionary<Keys, Label> KeyboardDictionary = new Dictionary<Keys, Label>();
 
         ToolTip toolTip = new ToolTip();
+        ToastNotification ToastNotification = new ToastNotification();
 
         /// <summary>
         /// Used when changing important settings like language and mode
@@ -106,7 +108,7 @@ namespace Typing_Test
             ForceRestart = false;
 
             if (!TestRepository.ClaimedTodayStreak())
-                ShowNotification("You haven't played today.", color(Settings.MainColor));
+                Notify("Play today to keep your streak going!", color(Settings.MainColor),20,5000);
 
             tabs.SelectTab(tabTyping);
             tbType.Focus();

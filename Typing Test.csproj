@@ -187,6 +187,9 @@
     <Compile Include="UI\Custom Controls\ColorButton.cs">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="UI\Custom Controls\ToastNotification.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="UI\Forms\TypingTest.Events.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -238,11 +241,11 @@
       <SubType>Designer</SubType>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-	<Content Include="Core\Databases\Clean_Typing_Test.db">
-		  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-		  <TargetPath>data\Clean_Typing_Test.db</TargetPath>
-	</Content>
-	  <None Include="packages.config" />
+    <Content Include="Core\Databases\Clean_Typing_Test.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <TargetPath>data\Clean_Typing_Test.db</TargetPath>
+    </Content>
+    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

@@ -2,6 +2,7 @@
 using System.Diagnostics;
 using System.Drawing;
 using System.Windows.Forms;
+using Typing_Test.UI.Custom_Controls;
 using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
@@ -87,13 +88,8 @@ namespace Typing_Test
             rtbWords.SelectionColor = color;
         }
 
-
-
         private void ProcessTyping()
         {
-            if(Settings.KeyboardState == enKeyboardState.Next)
-                HighLightNextCharacter();
-
             if (tbType.Text.Trim() == "")
             {
                 rtbWords.SelectionBackColor = rtbWords.BackColor;
@@ -172,52 +168,6 @@ namespace Typing_Test
                 return TypingTestEngine.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
         }
 
-        RoundedTextBox ToastNotification = new RoundedTextBox
-        {
-            Radius = 20,
-            ForeColor = Color.White,
-            Padding = new Padding(15,0,0,0),
-            Anchor = AnchorStyles.Right|AnchorStyles.Top,
-            TabStop = false,
-        };
-
-        void ShowNotification(string Text,Color BackColor, int FontSize = 20, int MillisecondsInterval = 3000)
-        {
-            ToastNotification.Font = new Font(ToastNotification.Font.FontFamily, FontSize);
-
-            // Calculate the size of the text to adjust the size of the ToastNotification control accordingly.
-            using (var g = ToastNotification.CreateGraphics())
-            {
-                SizeF textSize = g.MeasureString(Text, ToastNotification.Font);
-                int padding = 20;
-                ToastNotification.Width = (int)textSize.Width + padding;
-                ToastNotification.Height = (int)textSize.Height + padding + 50;
-            }
-
-            int x = this.ClientSize.Width - ToastNotification.Width - 10;
-            int y = 10;
-            ToastNotification.Location = new Point(x, y);
-            ToastNotification.BackColor = BackColor;
-            ToastNotification.BorderColor = BackColor;
-            ToastNotification.FocusColor = BackColor;
-            ToastNotification.Text = Text;
-
-            if (!this.Controls.Contains(ToastNotification))
-                this.Controls.Add(ToastNotification);
-
-            ToastNotification.BringToFront();
-            ToastNotification.Show();
-
-            Timer timer = new Timer { Interval = MillisecondsInterval }; // 3 seconds
-            timer.Tick += (s, e) =>
-            {
-                ToastNotification.Hide();
-                timer.Stop();
-                timer.Dispose();
-            };
-            timer.Start();
-        }
-
         private void ShowResults()
         {
             tabs.SelectTab(tabResult);
@@ -250,13 +200,13 @@ namespace Typing_Test
             if (TestValid)
             {
                 if (!TestRepository.ClaimedTodayStreak())
-                    ShowNotification($"Claimed Today Streak!", Color.Green);
+                    Notify($"Claimed Today Streak!", Color.Green);
 
                 TestRepository.AddTest(Test);
             }
             else
             {
-                ShowNotification("Test Is Invalid!", Color.Red);
+                Notify("Test Is Invalid!", Color.Red);
             }
 
             tbType.Focus();

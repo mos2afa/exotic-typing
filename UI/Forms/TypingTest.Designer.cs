@@ -1945,6 +1945,10 @@ namespace Typing_Test
             this.Controls.Add(this.sbtnTimeModes);
             this.Controls.Add(this.sbtnWordsModes);
             this.Controls.Add(this.btnTyping);
+
+            ToastNotification = new UI.Custom_Controls.ToastNotification();
+            this.Controls.Add(ToastNotification);
+
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";

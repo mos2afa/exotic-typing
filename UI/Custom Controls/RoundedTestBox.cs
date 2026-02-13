@@ -7,7 +7,7 @@ namespace Typing_Test
 {
     public class RoundedTextBox : Control
     {
-        private TextBox tb;
+        protected TextBox tb;
 
         public Color FocusColor { get; set; } = Color.DodgerBlue;
         public Color BorderColor { get; set; } = Color.Gray;

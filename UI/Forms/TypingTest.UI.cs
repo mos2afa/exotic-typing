@@ -186,6 +186,11 @@ namespace Typing_Test
             this.ActiveControl = tbType;
         }
 
+        void Notify(string Text, Color BackColor, int FontSize = 20, int MillisecondsInterval = 3000)
+        {
+            ToastNotification.Notify(Text, BackColor, FontSize, MillisecondsInterval);
+        }
+
         private void CustomizeToolTip(float FontSize = 16)
         {
             // Enable custom drawing
