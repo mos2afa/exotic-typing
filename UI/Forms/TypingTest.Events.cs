@@ -4,6 +4,7 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using Typing_Test.Properties;
+using Typing_Test.UI.Custom_Controls;
 using static Typing_Test.AppSettingsHelper;
 
 
@@ -94,7 +95,7 @@ namespace Typing_Test
         #region TypeBar
         private void TypeBar_TextChanged(object sender, EventArgs e)
         {
-            ToastNotification.Hide();
+            ToastNotification.ClearAll();
 
             if (Settings.KeyboardState == enKeyboardState.Next)
                 HighLightNextCharacter();

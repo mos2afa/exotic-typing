@@ -260,7 +260,6 @@ namespace Typing_Test
             this.btnSettings = new System.Windows.Forms.PictureBox();
             this.btnRestart = new System.Windows.Forms.Button();
             this.tbType = new Typing_Test.RoundedTextBox();
-            this.ToastNotification = new Typing_Test.UI.Custom_Controls.ToastNotification();
             this.label47 = new System.Windows.Forms.Label();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
@@ -1938,19 +1937,6 @@ namespace Typing_Test
             this.tbType.TextChanged += new System.EventHandler(this.TypeBar_TextChanged);
             this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TypeBar_KeyDown);
             // 
-            // ToastNotification
-            // 
-            resources.ApplyResources(this.ToastNotification, "ToastNotification");
-            this.ToastNotification.BorderColor = System.Drawing.Color.Gray;
-            this.ToastNotification.BorderSize = 2;
-            this.ToastNotification.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.ToastNotification.FocusColor = System.Drawing.Color.DodgerBlue;
-            this.ToastNotification.Name = "ToastNotification";
-            this.ToastNotification.Radius = 20;
-            this.ToastNotification.ReadOnly = false;
-            this.ToastNotification.TabStop = false;
-            this.Visible = false;
-            // 
             // label47
             // 
             resources.ApplyResources(this.label47, "label47");
@@ -1975,7 +1961,6 @@ namespace Typing_Test
             this.Controls.Add(this.sbtnTimeModes);
             this.Controls.Add(this.sbtnWordsModes);
             this.Controls.Add(this.btnTyping);
-            this.Controls.Add(this.ToastNotification);
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";

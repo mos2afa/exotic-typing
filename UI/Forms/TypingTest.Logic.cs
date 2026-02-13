@@ -188,8 +188,11 @@ namespace Typing_Test
 
             Diff_WPM = Test.WPM - TestRepository.GetMaxWPM(Test.Language,Test.Mode);
 
-            if (Diff_WPM >0)
+            if (Diff_WPM > 0)
+            {
                 pbBest.Show();
+                Notify("New Record Achieved!", color(Settings.CountersColor),20,5000);
+            }
             else
                 pbBest.Hide();
 

@@ -42,7 +42,6 @@ namespace Typing_Test
         Dictionary<Keys, Label> KeyboardDictionary = new Dictionary<Keys, Label>();
 
         ToolTip toolTip = new ToolTip();
-        ToastNotification ToastNotification = new ToastNotification();
 
         /// <summary>
         /// Used when changing important settings like language and mode

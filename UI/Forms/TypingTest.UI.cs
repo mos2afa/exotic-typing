@@ -188,7 +188,7 @@ namespace Typing_Test
 
         void Notify(string Text, Color BackColor, int FontSize = 20, int MillisecondsInterval = 3000)
         {
-            ToastNotification.Notify(Text, BackColor, FontSize, MillisecondsInterval);
+            UI.Custom_Controls.ToastNotification.Show(this,Text, BackColor, FontSize, MillisecondsInterval);
         }
 
         private void CustomizeToolTip(float FontSize = 16)
