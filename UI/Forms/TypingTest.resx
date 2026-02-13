@@ -924,7 +924,7 @@
   <data name="flpnlSettings.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="groupBox1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+  <data name="gbHotKeys.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Right</value>
   </data>
   <data name="label46.AutoSize" type="System.Boolean, mscorlib">
@@ -958,7 +958,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label46.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label46.ZOrder" xml:space="preserve">
     <value>0</value>
@@ -994,7 +994,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label45.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label45.ZOrder" xml:space="preserve">
     <value>1</value>
@@ -1027,7 +1027,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label41.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label41.ZOrder" xml:space="preserve">
     <value>2</value>
@@ -1063,7 +1063,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label42.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label42.ZOrder" xml:space="preserve">
     <value>3</value>
@@ -1099,7 +1099,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label43.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label43.ZOrder" xml:space="preserve">
     <value>4</value>
@@ -1135,7 +1135,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label44.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label44.ZOrder" xml:space="preserve">
     <value>5</value>
@@ -1168,7 +1168,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label37.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label37.ZOrder" xml:space="preserve">
     <value>6</value>
@@ -1204,7 +1204,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label38.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label38.ZOrder" xml:space="preserve">
     <value>7</value>
@@ -1240,7 +1240,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label39.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label39.ZOrder" xml:space="preserve">
     <value>8</value>
@@ -1276,7 +1276,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label40.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label40.ZOrder" xml:space="preserve">
     <value>9</value>
@@ -1309,7 +1309,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label36.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label36.ZOrder" xml:space="preserve">
     <value>10</value>
@@ -1345,7 +1345,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label35.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label35.ZOrder" xml:space="preserve">
     <value>11</value>
@@ -1381,7 +1381,7 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label33.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label33.ZOrder" xml:space="preserve">
     <value>12</value>
@@ -1417,36 +1417,36 @@
     <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;label32.Parent" xml:space="preserve">
-    <value>groupBox1</value>
+    <value>gbHotKeys</value>
   </data>
   <data name="&gt;&gt;label32.ZOrder" xml:space="preserve">
     <value>13</value>
   </data>
-  <data name="groupBox1.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="gbHotKeys.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 16.2pt</value>
   </data>
-  <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
+  <data name="gbHotKeys.Location" type="System.Drawing.Point, System.Drawing">
     <value>818, 52</value>
   </data>
-  <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
+  <data name="gbHotKeys.Size" type="System.Drawing.Size, System.Drawing">
     <value>611, 352</value>
   </data>
-  <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
+  <data name="gbHotKeys.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
   </data>
-  <data name="groupBox1.Text" xml:space="preserve">
+  <data name="gbHotKeys.Text" xml:space="preserve">
     <value>Hot Keys</value>
   </data>
-  <data name="&gt;&gt;groupBox1.Name" xml:space="preserve">
-    <value>groupBox1</value>
+  <data name="&gt;&gt;gbHotKeys.Name" xml:space="preserve">
+    <value>gbHotKeys</value>
   </data>
-  <data name="&gt;&gt;groupBox1.Type" xml:space="preserve">
+  <data name="&gt;&gt;gbHotKeys.Type" xml:space="preserve">
     <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;groupBox1.Parent" xml:space="preserve">
+  <data name="&gt;&gt;gbHotKeys.Parent" xml:space="preserve">
     <value>pnlSettings</value>
   </data>
-  <data name="&gt;&gt;groupBox1.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;gbHotKeys.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <data name="label3.AutoSize" type="System.Boolean, mscorlib">
@@ -6278,6 +6278,33 @@
   </data>
   <data name="&gt;&gt;tbType.ZOrder" xml:space="preserve">
     <value>3</value>
+  </data>
+  <data name="ToastNotification.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="ToastNotification.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="ToastNotification.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>15, 0, 0, 0</value>
+  </data>
+  <data name="ToastNotification.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 40</value>
+  </data>
+  <data name="ToastNotification.TabIndex" type="System.Int32, mscorlib">
+    <value>49</value>
+  </data>
+  <data name="&gt;&gt;ToastNotification.Name" xml:space="preserve">
+    <value>ToastNotification</value>
+  </data>
+  <data name="&gt;&gt;ToastNotification.Type" xml:space="preserve">
+    <value>Typing_Test.UI.Custom_Controls.ToastNotification, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;ToastNotification.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;ToastNotification.ZOrder" xml:space="preserve">
+    <value>14</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>

@@ -93,6 +93,11 @@ namespace Typing_Test
         #region TypeBar
         private void TypeBar_TextChanged(object sender, EventArgs e)
         {
+            ToastNotification.Hide();
+
+            if (Settings.KeyboardState == enKeyboardState.Next)
+                HighLightNextCharacter();
+
             ProcessTyping();
         }
 
@@ -167,18 +172,18 @@ namespace Typing_Test
             {
                 ForceRestart = true;
                 UpdateAppSettings(Settings);
-                ShowNotification("JSON settings loaded!", Color.Green);
+                Notify("JSON settings loaded!", Color.Green);
 
             }
             else
-                ShowNotification("JSON settings is invalid!", Color.Red);
+                Notify("JSON settings is invalid!", Color.Red);
         }
 
         private void lbExportSettings_Click(object sender, EventArgs e)
         {
             ExportSettingsFromClipBoard();
 
-            ShowNotification("JSON settings copied!", Color.Green);
+            Notify("JSON settings copied!", Color.Green);
         }
 
         private void lbResetDefaultSettings_Click(object sender, EventArgs e)
@@ -190,7 +195,7 @@ namespace Typing_Test
                 ForceRestart = true;
                 UpdateAppSettings(Settings);
                 ResetTest(false);
-                ShowNotification("Defaults restored.", Color.Green);
+                Notify("Defaults restored.", Color.Green);
             }
         }
         #endregion
@@ -202,7 +207,7 @@ namespace Typing_Test
             {
                 TestRepository.ClearTypingTestsResultsTable();
                 dgvResults.DataSource = null;
-                ShowNotification("Results cleared.", color(Settings.MainColor));
+                Notify("Results cleared.", color(Settings.MainColor));
             }
         }
 
@@ -210,7 +215,7 @@ namespace Typing_Test
         {
             if (dgvResults.Rows.Count == 0)
             {
-                ShowNotification("There are no results to export!", Color.Red);
+                Notify("There are no results to export!", Color.Red);
                 return;
             }
 
@@ -222,7 +227,7 @@ namespace Typing_Test
                 Cursor = Cursors.WaitCursor;
                 TestRepository.ExportTypingTestsToExcel(sfdExportResultsToExcel.FileName);
                 Cursor = Cursors.Default;
-                ShowNotification("Results exported to Excel!", Color.Green);
+                Notify("Results exported to Excel!", Color.Green);
             }
         }
 
@@ -241,7 +246,7 @@ namespace Typing_Test
         #region LiveWPM
         private void tbLiveWPM_ForeColorChanged(object sender, EventArgs e)
         {
-            ChangeCountersForeColor(tbLiveWPM.ForeColor);
+            ChangeCountersFontColor(tbLiveWPM.ForeColor);
         }
 
         private void tbLiveWPM_BackColorChanged(object sender, EventArgs e)
@@ -478,9 +483,9 @@ namespace Typing_Test
 
         private void lbChangeMainColor_Click(object sender, EventArgs e)
         {
-            Color NewColor = clrbtnMain.SelectedColor;
+            Settings.MainColor = color(clrbtnMain.SelectedColor);
 
-            UpdateMainColor(NewColor);
+            UpdateAppColors(Settings);
         }
 
         private void lbChangeFormBackColor_Click(object sender, EventArgs e)

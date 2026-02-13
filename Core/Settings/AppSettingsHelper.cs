@@ -65,5 +65,16 @@ namespace Typing_Test
 
             return Color.FromArgb(originalColor.A, invertedR, invertedG, invertedB);
         }
+
+        public static bool IsCloserToWhite(Color color)
+        {
+            // Calculate luminance (perceived brightness)
+            double luminance = (0.299 * color.R +
+                                0.587 * color.G +
+                                0.114 * color.B);
+
+            // If brightness is above midpoint (128), it's closer to white
+            return luminance > 128;
+        }
     }
 }

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using CustomControls;
+using System;
 using System.Drawing;
 using System.Windows.Forms;
 using static Typing_Test.AppSettingsHelper;
@@ -56,14 +57,17 @@ namespace Typing_Test
 
             UpdateMainColor(MainColor);
             
-            UpdateControlTreeFontColor(this,FontColor);
-            UpdateControlTreeFontColor(flpnlProfile, CountersColor);
-            UpdateControlTreeFontColor(pnlKeyboard,FontColor);
+            SetControlTreeFontColor(this,FontColor);
+            SetControlTreeFontColor(pnlSettings, MainColor);
+            SetControlTreeFontColor(pnlKeyboard, FontColor);
 
-            ChangeCountersForeColor(CountersColor);
+            ChangeCountersFontColor(CountersColor);
 
             this.BackColor = BackColor;
             ChangeSomeColorsAccordingToFormBackColor();
+
+            SetFontColorForType<SegmentedButton>(this,color(settings.FontColor));
+            SetFontColorForType<Label>(gbHotKeys, MainColor);
 
             tbType.ForeColor = TypeBarColor;
         }
@@ -71,14 +75,26 @@ namespace Typing_Test
         /// <summary>
         /// Update Control ForeColor and his children
         /// </summary>
-        void UpdateControlTreeFontColor(Control Control, Color NewColor)
+        void SetControlTreeFontColor(Control Control, Color NewColor)
         {
             foreach (Control c in Control.Controls)
             {
                 c.ForeColor = NewColor;
 
                 foreach (Control child in c.Controls)
-                    UpdateControlTreeFontColor(child, NewColor);
+                    SetControlTreeFontColor(child, NewColor);
+            }
+        }
+
+        private void SetFontColorForType<T>(Control parent, Color color) where T : Control
+        {
+            foreach (Control ctrl in parent.Controls)
+            {
+                if (ctrl is T)
+                    ctrl.ForeColor = color;
+
+                if (ctrl.HasChildren)
+                    SetFontColorForType<T>(ctrl, color);
             }
         }
 

@@ -99,7 +99,7 @@ namespace Typing_Test
             this.tabSettings = new System.Windows.Forms.TabPage();
             this.flpnlSettings = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlSettings = new System.Windows.Forms.Panel();
-            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.gbHotKeys = new System.Windows.Forms.GroupBox();
             this.label46 = new System.Windows.Forms.Label();
             this.label45 = new System.Windows.Forms.Label();
             this.label41 = new System.Windows.Forms.Label();
@@ -259,6 +259,7 @@ namespace Typing_Test
             this.btnSettings = new System.Windows.Forms.PictureBox();
             this.btnRestart = new System.Windows.Forms.Button();
             this.tbType = new Typing_Test.RoundedTextBox();
+            this.ToastNotification = new Typing_Test.UI.Custom_Controls.ToastNotification();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -266,7 +267,7 @@ namespace Typing_Test
             this.tabSettings.SuspendLayout();
             this.flpnlSettings.SuspendLayout();
             this.pnlSettings.SuspendLayout();
-            this.groupBox1.SuspendLayout();
+            this.gbHotKeys.SuspendLayout();
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
             this.tabs.SuspendLayout();
@@ -637,7 +638,7 @@ namespace Typing_Test
             // pnlSettings
             // 
             this.pnlSettings.BackColor = System.Drawing.Color.Black;
-            this.pnlSettings.Controls.Add(this.groupBox1);
+            this.pnlSettings.Controls.Add(this.gbHotKeys);
             this.pnlSettings.Controls.Add(this.label3);
             this.pnlSettings.Controls.Add(this.lbExportSettings);
             this.pnlSettings.Controls.Add(this.label16);
@@ -667,28 +668,27 @@ namespace Typing_Test
             resources.ApplyResources(this.pnlSettings, "pnlSettings");
             this.pnlSettings.Name = "pnlSettings";
             // 
-            // groupBox1
+            // gbHotKeys
             // 
-            resources.ApplyResources(this.groupBox1, "groupBox1");
-            this.groupBox1.BackColor = System.Drawing.Color.Black;
-            this.groupBox1.Controls.Add(this.label46);
-            this.groupBox1.Controls.Add(this.label45);
-            this.groupBox1.Controls.Add(this.label41);
-            this.groupBox1.Controls.Add(this.label42);
-            this.groupBox1.Controls.Add(this.label43);
-            this.groupBox1.Controls.Add(this.label44);
-            this.groupBox1.Controls.Add(this.label37);
-            this.groupBox1.Controls.Add(this.label38);
-            this.groupBox1.Controls.Add(this.label39);
-            this.groupBox1.Controls.Add(this.label40);
-            this.groupBox1.Controls.Add(this.label36);
-            this.groupBox1.Controls.Add(this.label35);
-            this.groupBox1.Controls.Add(this.label33);
-            this.groupBox1.Controls.Add(this.label32);
-            this.groupBox1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.groupBox1.ForeColor = System.Drawing.Color.White;
-            this.groupBox1.Name = "groupBox1";
-            this.groupBox1.TabStop = false;
+            resources.ApplyResources(this.gbHotKeys, "gbHotKeys");
+            this.gbHotKeys.BackColor = System.Drawing.Color.Black;
+            this.gbHotKeys.Controls.Add(this.label46);
+            this.gbHotKeys.Controls.Add(this.label45);
+            this.gbHotKeys.Controls.Add(this.label41);
+            this.gbHotKeys.Controls.Add(this.label42);
+            this.gbHotKeys.Controls.Add(this.label43);
+            this.gbHotKeys.Controls.Add(this.label44);
+            this.gbHotKeys.Controls.Add(this.label37);
+            this.gbHotKeys.Controls.Add(this.label38);
+            this.gbHotKeys.Controls.Add(this.label39);
+            this.gbHotKeys.Controls.Add(this.label40);
+            this.gbHotKeys.Controls.Add(this.label36);
+            this.gbHotKeys.Controls.Add(this.label35);
+            this.gbHotKeys.Controls.Add(this.label33);
+            this.gbHotKeys.Controls.Add(this.label32);
+            this.gbHotKeys.ForeColor = System.Drawing.Color.White;
+            this.gbHotKeys.Name = "gbHotKeys";
+            this.gbHotKeys.TabStop = false;
             // 
             // label46
             // 
@@ -1926,6 +1926,18 @@ namespace Typing_Test
             this.tbType.TextChanged += new System.EventHandler(this.TypeBar_TextChanged);
             this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TypeBar_KeyDown);
             // 
+            // ToastNotification
+            // 
+            resources.ApplyResources(this.ToastNotification, "ToastNotification");
+            this.ToastNotification.BorderColor = System.Drawing.Color.Gray;
+            this.ToastNotification.BorderSize = 2;
+            this.ToastNotification.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.ToastNotification.FocusColor = System.Drawing.Color.DodgerBlue;
+            this.ToastNotification.Name = "ToastNotification";
+            this.ToastNotification.Radius = 20;
+            this.ToastNotification.ReadOnly = false;
+            this.ToastNotification.TabStop = false;
+            // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
@@ -1945,10 +1957,7 @@ namespace Typing_Test
             this.Controls.Add(this.sbtnTimeModes);
             this.Controls.Add(this.sbtnWordsModes);
             this.Controls.Add(this.btnTyping);
-
-            ToastNotification = new UI.Custom_Controls.ToastNotification();
-            this.Controls.Add(ToastNotification);
-
+            this.Controls.Add(this.ToastNotification);
             this.ForeColor = System.Drawing.Color.White;
             this.KeyPreview = true;
             this.Name = "TypingTest";
@@ -1968,8 +1977,8 @@ namespace Typing_Test
             this.flpnlSettings.ResumeLayout(false);
             this.pnlSettings.ResumeLayout(false);
             this.pnlSettings.PerformLayout();
-            this.groupBox1.ResumeLayout(false);
-            this.groupBox1.PerformLayout();
+            this.gbHotKeys.ResumeLayout(false);
+            this.gbHotKeys.PerformLayout();
             this.tabTyping.ResumeLayout(false);
             this.pnlKeyboard.ResumeLayout(false);
             this.pnlKeyboard.PerformLayout();
@@ -2156,7 +2165,7 @@ namespace Typing_Test
         private Panel panel7;
         private Button btnRestart;
         public RoundedTextBox tbType;
-        private GroupBox groupBox1;
+        private GroupBox gbHotKeys;
         private Label label16;
         private Label label15;
         private SegmentedButton sbtnTypeBarVisible;

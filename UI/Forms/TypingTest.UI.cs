@@ -7,7 +7,7 @@ namespace Typing_Test
 {
     public partial class TypingTest
     {
-        public void ChangeCountersForeColor(Color TargetColor)
+        public void ChangeCountersFontColor(Color TargetColor)
         {
             tbTimer.ForeColor = TargetColor;
             tbLiveWPM.ForeColor = TargetColor;

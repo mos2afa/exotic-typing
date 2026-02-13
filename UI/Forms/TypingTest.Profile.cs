@@ -193,7 +193,7 @@ namespace Typing_Test
 
             ShowWPMGroupChart(sourceListWPM);
 
-            UpdateControlTreeFontColor(flpnlProfile, color(Settings.MainColor));
+            SetControlTreeFontColor(flpnlProfile, color(Settings.MainColor));
             llbShowAllHistory.LinkColor = color(Settings.MainColor);
         }
 
