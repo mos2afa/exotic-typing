@@ -124,10 +124,6 @@ namespace Typing_Test
             if (IsInTypingArea())
                 return;
 
-            if (IsTestCompleted)
-                tabs.SelectTab(tabResult);
-            else
-                tabs.SelectTab(tabTyping);
 
             if (ForceRestart)
             {
@@ -135,7 +131,17 @@ namespace Typing_Test
                 SelectMode(Settings.Mode);
             }
             else
+            {
                 ResetTest(true);
+
+                if (IsTestCompleted)
+                {
+                    tabs.SelectTab(tabResult);
+                    tbType.ReadOnly = true;
+                }
+                else
+                    tabs.SelectTab(tabTyping);
+            }
         }
 
         private void btnSettings_Click(object sender, EventArgs e)
