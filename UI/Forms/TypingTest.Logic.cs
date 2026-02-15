@@ -209,7 +209,7 @@ namespace Typing_Test
             }
             else
             {
-                Notify("Test Is Invalid!", Color.Red);
+                Notify("Invalid test, not saved", Color.Red);
             }
 
             tbType.Focus();

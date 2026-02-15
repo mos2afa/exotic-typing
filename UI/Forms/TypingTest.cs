@@ -108,6 +108,8 @@ namespace Typing_Test
 
             if (!TestRepository.ClaimedTodayStreak())
                 Notify("Play today to keep your streak going!", color(Settings.MainColor), 20, 5000);
+            else
+                Notify("Welcome back!", color(Settings.MainColor), 20, 5000);
 
             tabs.SelectTab(tabTyping);
             tbType.Focus();

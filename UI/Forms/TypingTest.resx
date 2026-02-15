@@ -931,7 +931,7 @@
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
   <data name="label47.Location" type="System.Drawing.Point, System.Drawing">
-    <value>579, 2082</value>
+    <value>572, 2082</value>
   </data>
   <data name="label47.Size" type="System.Drawing.Size, System.Drawing">
     <value>207, 39</value>
@@ -954,40 +954,40 @@
   <data name="&gt;&gt;label47.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="llbCreatedBy.AutoSize" type="System.Boolean, mscorlib">
+  <data name="llbDevelopedBy.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="llbCreatedBy.Font" type="System.Drawing.Font, System.Drawing">
+  <data name="llbDevelopedBy.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 19.8000011pt</value>
   </data>
-  <data name="llbCreatedBy.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+  <data name="llbDevelopedBy.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
-  <data name="llbCreatedBy.LinkArea" type="System.Windows.Forms.LinkArea, System.Windows.Forms">
-    <value>11, 7</value>
+  <data name="llbDevelopedBy.LinkArea" type="System.Windows.Forms.LinkArea, System.Windows.Forms">
+    <value>13, 7</value>
   </data>
-  <data name="llbCreatedBy.Location" type="System.Drawing.Point, System.Drawing">
-    <value>535, 2127</value>
+  <data name="llbDevelopedBy.Location" type="System.Drawing.Point, System.Drawing">
+    <value>508, 2127</value>
   </data>
-  <data name="llbCreatedBy.Size" type="System.Drawing.Size, System.Drawing">
-    <value>317, 45</value>
+  <data name="llbDevelopedBy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>358, 45</value>
   </data>
-  <data name="llbCreatedBy.TabIndex" type="System.Int32, mscorlib">
+  <data name="llbDevelopedBy.TabIndex" type="System.Int32, mscorlib">
     <value>46</value>
   </data>
-  <data name="llbCreatedBy.Text" xml:space="preserve">
-    <value>Created by mos2afa</value>
+  <data name="llbDevelopedBy.Text" xml:space="preserve">
+    <value>Developed by mos2afa</value>
   </data>
-  <data name="&gt;&gt;llbCreatedBy.Name" xml:space="preserve">
-    <value>llbCreatedBy</value>
+  <data name="&gt;&gt;llbDevelopedBy.Name" xml:space="preserve">
+    <value>llbDevelopedBy</value>
   </data>
-  <data name="&gt;&gt;llbCreatedBy.Type" xml:space="preserve">
+  <data name="&gt;&gt;llbDevelopedBy.Type" xml:space="preserve">
     <value>System.Windows.Forms.LinkLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;llbCreatedBy.Parent" xml:space="preserve">
+  <data name="&gt;&gt;llbDevelopedBy.Parent" xml:space="preserve">
     <value>pnlSettings</value>
   </data>
-  <data name="&gt;&gt;llbCreatedBy.ZOrder" xml:space="preserve">
+  <data name="&gt;&gt;llbDevelopedBy.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
   <data name="gbHotKeys.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
@@ -6344,33 +6344,6 @@
   </data>
   <data name="&gt;&gt;tbType.ZOrder" xml:space="preserve">
     <value>3</value>
-  </data>
-  <data name="ToastNotification.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Top, Right</value>
-  </data>
-  <data name="ToastNotification.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
-  </data>
-  <data name="ToastNotification.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>15, 0, 0, 0</value>
-  </data>
-  <data name="ToastNotification.Size" type="System.Drawing.Size, System.Drawing">
-    <value>200, 40</value>
-  </data>
-  <data name="ToastNotification.TabIndex" type="System.Int32, mscorlib">
-    <value>49</value>
-  </data>
-  <data name="&gt;&gt;ToastNotification.Name" xml:space="preserve">
-    <value>ToastNotification</value>
-  </data>
-  <data name="&gt;&gt;ToastNotification.Type" xml:space="preserve">
-    <value>Typing_Test.UI.Custom_Controls.ToastNotification, Typing Test, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;ToastNotification.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;ToastNotification.ZOrder" xml:space="preserve">
-    <value>14</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>

@@ -99,7 +99,8 @@ namespace Typing_Test
             this.tabSettings = new System.Windows.Forms.TabPage();
             this.flpnlSettings = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlSettings = new System.Windows.Forms.Panel();
-            this.llbCreatedBy = new System.Windows.Forms.LinkLabel();
+            this.label47 = new System.Windows.Forms.Label();
+            this.llbDevelopedBy = new System.Windows.Forms.LinkLabel();
             this.gbHotKeys = new System.Windows.Forms.GroupBox();
             this.label46 = new System.Windows.Forms.Label();
             this.label45 = new System.Windows.Forms.Label();
@@ -260,7 +261,6 @@ namespace Typing_Test
             this.btnSettings = new System.Windows.Forms.PictureBox();
             this.btnRestart = new System.Windows.Forms.Button();
             this.tbType = new Typing_Test.RoundedTextBox();
-            this.label47 = new System.Windows.Forms.Label();
             this.tabResult.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBest)).BeginInit();
             this.tabResultsTable.SuspendLayout();
@@ -640,7 +640,7 @@ namespace Typing_Test
             // 
             this.pnlSettings.BackColor = System.Drawing.Color.Black;
             this.pnlSettings.Controls.Add(this.label47);
-            this.pnlSettings.Controls.Add(this.llbCreatedBy);
+            this.pnlSettings.Controls.Add(this.llbDevelopedBy);
             this.pnlSettings.Controls.Add(this.gbHotKeys);
             this.pnlSettings.Controls.Add(this.label3);
             this.pnlSettings.Controls.Add(this.lbExportSettings);
@@ -671,13 +671,18 @@ namespace Typing_Test
             resources.ApplyResources(this.pnlSettings, "pnlSettings");
             this.pnlSettings.Name = "pnlSettings";
             // 
-            // llbCreatedBy
+            // label47
             // 
-            resources.ApplyResources(this.llbCreatedBy, "llbCreatedBy");
-            this.llbCreatedBy.Name = "llbCreatedBy";
-            this.llbCreatedBy.TabStop = true;
-            this.llbCreatedBy.UseCompatibleTextRendering = true;
-            this.llbCreatedBy.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llbCreatedBy_LinkClicked);
+            resources.ApplyResources(this.label47, "label47");
+            this.label47.Name = "label47";
+            // 
+            // llbDevelopedBy
+            // 
+            resources.ApplyResources(this.llbDevelopedBy, "llbDevelopedBy");
+            this.llbDevelopedBy.Name = "llbDevelopedBy";
+            this.llbDevelopedBy.TabStop = true;
+            this.llbDevelopedBy.UseCompatibleTextRendering = true;
+            this.llbDevelopedBy.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.llbDevelopedBy_LinkClicked);
             // 
             // gbHotKeys
             // 
@@ -1937,11 +1942,6 @@ namespace Typing_Test
             this.tbType.TextChanged += new System.EventHandler(this.TypeBar_TextChanged);
             this.tbType.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TypeBar_KeyDown);
             // 
-            // label47
-            // 
-            resources.ApplyResources(this.label47, "label47");
-            this.label47.Name = "label47";
-            // 
             // TypingTest
             // 
             resources.ApplyResources(this, "$this");
@@ -2199,7 +2199,7 @@ namespace Typing_Test
         private Label label43;
         private Label label44;
         private Label lbProfilePlayingSince;
-        private LinkLabel llbCreatedBy;
+        private LinkLabel llbDevelopedBy;
         private Label label47;
     }
 }

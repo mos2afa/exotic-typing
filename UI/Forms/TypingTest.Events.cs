@@ -581,13 +581,9 @@ namespace Typing_Test
             }
         }
 
-        private void llbCreatedBy_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        private void llbDevelopedBy_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            Process.Start(new ProcessStartInfo
-            {
-                FileName = "https://github.com/mos2afa",
-                UseShellExecute = true
-            });
+            Process.Start("https://github.com/mos2afa");
         }
     }
 }
