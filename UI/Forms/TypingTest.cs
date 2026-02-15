@@ -1,10 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
-using Typing_Test.UI.Custom_Controls;
 using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
@@ -16,37 +14,36 @@ namespace Typing_Test
             InitializeComponent();
         }
 
-        public AppSettings Settings = new AppSettings();
+        public AppSettings Settings { get; set; } = new AppSettings();
 
-        public TestInfo Test;
+        public TestInfo Test { get; set; }
 
-        static short NumberOfSeconds = 15;
+        static short NumberOfSeconds { get; set; } = 15;
 
-        static short NumberOfWords = 1000;
+        static short NumberOfWords { get; set; } = 1000;
 
-        string[] AllLanguageWords;
+        string[] AllLanguageWords { get; set; }
 
-        string[] CurrentWords = new string[NumberOfWords];
+        string[] CurrentWords { get; set; } = new string[NumberOfWords];
 
-        bool IsTestCompleted = false;
+        int Index_CurrentWord { get; set; } = 0;
 
-        int Index_CurrentWord = 0;
+        int Index_FirstCharOfCurrentWord { get; set; } = 0;
 
-        int Index_FirstCharOfCurrentWord = 0;
+        TimeSpan SecondsCounter { get; set; } = TimeSpan.Zero;
+        Stopwatch stopwatch { get; set; } = new Stopwatch();
 
-        TimeSpan SecondsCounter = TimeSpan.Zero;
-        Stopwatch stopwatch = new Stopwatch();
+        double Diff_WPM { get; set; } = -1;
 
-        double Diff_WPM = -1;
+        Dictionary<Keys, Label> KeyboardDictionary { get; set; } = new Dictionary<Keys, Label>();
 
-        Dictionary<Keys, Label> KeyboardDictionary = new Dictionary<Keys, Label>();
-
-        ToolTip toolTip = new ToolTip();
+        ToolTip toolTip { get; set; } = new ToolTip();
 
         /// <summary>
         /// Used when changing important settings like language and mode
         /// </summary>
-        bool ForceRestart { get; set; }
+        bool ForceRestart { get; set; } = false;
+        bool IsTestCompleted { get; set; } = false;
 
         private string CurrentWord
         {
@@ -110,9 +107,6 @@ namespace Typing_Test
                 Notify("Play today to keep your streak going!", color(Settings.MainColor), 20, 5000);
             else
                 Notify("Welcome back!", color(Settings.MainColor), 20, 5000);
-
-            tabs.SelectTab(tabTyping);
-            tbType.Focus();
         }
     }
 }

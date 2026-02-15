@@ -31,7 +31,7 @@ namespace Typing_Test
                 ToggleFullScreen();
 
             else if (keyData == Keys.Escape)
-                OpenSettingsIfNotOpened();
+                ToggleSettings();
         }
 
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)

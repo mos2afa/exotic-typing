@@ -990,9 +990,6 @@
   <data name="&gt;&gt;llbDevelopedBy.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <data name="gbHotKeys.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
-    <value>Right</value>
-  </data>
   <data name="label46.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
@@ -1003,16 +1000,16 @@
     <value>NoControl</value>
   </data>
   <data name="label46.Location" type="System.Drawing.Point, System.Drawing">
-    <value>93, 273</value>
+    <value>69, 34</value>
   </data>
   <data name="label46.Size" type="System.Drawing.Size, System.Drawing">
-    <value>274, 46</value>
+    <value>319, 46</value>
   </data>
   <data name="label46.TabIndex" type="System.Int32, mscorlib">
     <value>44</value>
   </data>
   <data name="label46.Text" xml:space="preserve">
-    <value>Go to Settings</value>
+    <value>Toggle Settings :</value>
   </data>
   <data name="label46.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
     <value>TopCenter</value>
@@ -1033,16 +1030,16 @@
     <value>True</value>
   </data>
   <data name="label45.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label45.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label45.Location" type="System.Drawing.Point, System.Drawing">
-    <value>397, 273</value>
+    <value>423, 34</value>
   </data>
   <data name="label45.Size" type="System.Drawing.Size, System.Drawing">
-    <value>88, 46</value>
+    <value>91, 46</value>
   </data>
   <data name="label45.TabIndex" type="System.Int32, mscorlib">
     <value>43</value>
@@ -1066,13 +1063,13 @@
     <value>1</value>
   </data>
   <data name="label41.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label41.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label41.Location" type="System.Drawing.Point, System.Drawing">
-    <value>530, 199</value>
+    <value>556, 257</value>
   </data>
   <data name="label41.Size" type="System.Drawing.Size, System.Drawing">
     <value>52, 46</value>
@@ -1102,16 +1099,16 @@
     <value>True</value>
   </data>
   <data name="label42.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label42.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label42.Location" type="System.Drawing.Point, System.Drawing">
-    <value>400, 199</value>
+    <value>426, 257</value>
   </data>
   <data name="label42.Size" type="System.Drawing.Size, System.Drawing">
-    <value>82, 46</value>
+    <value>86, 46</value>
   </data>
   <data name="label42.TabIndex" type="System.Int32, mscorlib">
     <value>41</value>
@@ -1138,16 +1135,16 @@
     <value>True</value>
   </data>
   <data name="label43.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label43.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label43.Location" type="System.Drawing.Point, System.Drawing">
-    <value>489, 199</value>
+    <value>515, 257</value>
   </data>
   <data name="label43.Size" type="System.Drawing.Size, System.Drawing">
-    <value>43, 46</value>
+    <value>44, 46</value>
   </data>
   <data name="label43.TabIndex" type="System.Int32, mscorlib">
     <value>40</value>
@@ -1180,16 +1177,16 @@
     <value>NoControl</value>
   </data>
   <data name="label44.Location" type="System.Drawing.Point, System.Drawing">
-    <value>274, 199</value>
+    <value>273, 257</value>
   </data>
   <data name="label44.Size" type="System.Drawing.Size, System.Drawing">
-    <value>93, 46</value>
+    <value>115, 46</value>
   </data>
   <data name="label44.TabIndex" type="System.Int32, mscorlib">
     <value>39</value>
   </data>
   <data name="label44.Text" xml:space="preserve">
-    <value>Quit</value>
+    <value>Quit :</value>
   </data>
   <data name="label44.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
     <value>TopCenter</value>
@@ -1207,13 +1204,13 @@
     <value>5</value>
   </data>
   <data name="label37.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label37.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label37.Location" type="System.Drawing.Point, System.Drawing">
-    <value>530, 125</value>
+    <value>556, 183</value>
   </data>
   <data name="label37.Size" type="System.Drawing.Size, System.Drawing">
     <value>52, 46</value>
@@ -1243,16 +1240,16 @@
     <value>True</value>
   </data>
   <data name="label38.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label38.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label38.Location" type="System.Drawing.Point, System.Drawing">
-    <value>400, 125</value>
+    <value>426, 183</value>
   </data>
   <data name="label38.Size" type="System.Drawing.Size, System.Drawing">
-    <value>82, 46</value>
+    <value>86, 46</value>
   </data>
   <data name="label38.TabIndex" type="System.Int32, mscorlib">
     <value>37</value>
@@ -1279,16 +1276,16 @@
     <value>True</value>
   </data>
   <data name="label39.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label39.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label39.Location" type="System.Drawing.Point, System.Drawing">
-    <value>489, 125</value>
+    <value>515, 183</value>
   </data>
   <data name="label39.Size" type="System.Drawing.Size, System.Drawing">
-    <value>43, 46</value>
+    <value>44, 46</value>
   </data>
   <data name="label39.TabIndex" type="System.Int32, mscorlib">
     <value>36</value>
@@ -1321,16 +1318,16 @@
     <value>NoControl</value>
   </data>
   <data name="label40.Location" type="System.Drawing.Point, System.Drawing">
-    <value>131, 125</value>
+    <value>130, 183</value>
   </data>
   <data name="label40.Size" type="System.Drawing.Size, System.Drawing">
-    <value>236, 46</value>
+    <value>258, 46</value>
   </data>
   <data name="label40.TabIndex" type="System.Int32, mscorlib">
     <value>35</value>
   </data>
   <data name="label40.Text" xml:space="preserve">
-    <value>Repeat Test</value>
+    <value>Repeat Test :</value>
   </data>
   <data name="label40.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
     <value>TopCenter</value>
@@ -1348,13 +1345,13 @@
     <value>9</value>
   </data>
   <data name="label36.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label36.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label36.Location" type="System.Drawing.Point, System.Drawing">
-    <value>530, 51</value>
+    <value>556, 109</value>
   </data>
   <data name="label36.Size" type="System.Drawing.Size, System.Drawing">
     <value>52, 46</value>
@@ -1384,16 +1381,16 @@
     <value>True</value>
   </data>
   <data name="label35.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label35.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label35.Location" type="System.Drawing.Point, System.Drawing">
-    <value>400, 51</value>
+    <value>426, 109</value>
   </data>
   <data name="label35.Size" type="System.Drawing.Size, System.Drawing">
-    <value>82, 46</value>
+    <value>86, 46</value>
   </data>
   <data name="label35.TabIndex" type="System.Int32, mscorlib">
     <value>33</value>
@@ -1420,16 +1417,16 @@
     <value>True</value>
   </data>
   <data name="label33.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft Sans Serif, 24pt</value>
+    <value>Microsoft Sans Serif, 24pt, style=Bold</value>
   </data>
   <data name="label33.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <data name="label33.Location" type="System.Drawing.Point, System.Drawing">
-    <value>489, 51</value>
+    <value>515, 109</value>
   </data>
   <data name="label33.Size" type="System.Drawing.Size, System.Drawing">
-    <value>43, 46</value>
+    <value>44, 46</value>
   </data>
   <data name="label33.TabIndex" type="System.Int32, mscorlib">
     <value>32</value>
@@ -1462,16 +1459,16 @@
     <value>NoControl</value>
   </data>
   <data name="label32.Location" type="System.Drawing.Point, System.Drawing">
-    <value>18, 51</value>
+    <value>11, 109</value>
   </data>
   <data name="label32.Size" type="System.Drawing.Size, System.Drawing">
-    <value>355, 46</value>
+    <value>377, 46</value>
   </data>
   <data name="label32.TabIndex" type="System.Int32, mscorlib">
     <value>31</value>
   </data>
   <data name="label32.Text" xml:space="preserve">
-    <value>Toggle Full Screen</value>
+    <value>Toggle Full Screen :</value>
   </data>
   <data name="label32.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
     <value>TopCenter</value>
@@ -1492,10 +1489,10 @@
     <value>Microsoft Sans Serif, 16.2pt</value>
   </data>
   <data name="gbHotKeys.Location" type="System.Drawing.Point, System.Drawing">
-    <value>818, 113</value>
+    <value>818, 3</value>
   </data>
   <data name="gbHotKeys.Size" type="System.Drawing.Size, System.Drawing">
-    <value>611, 352</value>
+    <value>636, 327</value>
   </data>
   <data name="gbHotKeys.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
@@ -2419,7 +2416,7 @@
     <value>3, 3</value>
   </data>
   <data name="pnlSettings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1441, 2181</value>
+    <value>1482, 2181</value>
   </data>
   <data name="pnlSettings.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>

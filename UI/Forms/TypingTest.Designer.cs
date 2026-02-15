@@ -686,7 +686,6 @@ namespace Typing_Test
             // 
             // gbHotKeys
             // 
-            resources.ApplyResources(this.gbHotKeys, "gbHotKeys");
             this.gbHotKeys.BackColor = System.Drawing.Color.Black;
             this.gbHotKeys.Controls.Add(this.label46);
             this.gbHotKeys.Controls.Add(this.label45);
@@ -702,6 +701,8 @@ namespace Typing_Test
             this.gbHotKeys.Controls.Add(this.label35);
             this.gbHotKeys.Controls.Add(this.label33);
             this.gbHotKeys.Controls.Add(this.label32);
+            this.gbHotKeys.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            resources.ApplyResources(this.gbHotKeys, "gbHotKeys");
             this.gbHotKeys.ForeColor = System.Drawing.Color.White;
             this.gbHotKeys.Name = "gbHotKeys";
             this.gbHotKeys.TabStop = false;

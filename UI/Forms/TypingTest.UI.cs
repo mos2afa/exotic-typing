@@ -76,6 +76,14 @@ namespace Typing_Test
             Settings.FormBorderStyle = this.FormBorderStyle;
         }
 
+        void ToggleSettings()
+        {
+            if (IsInTypingArea())
+                btnSettings_Click(null, null);
+            else if (tabs.SelectedTab == tabSettings)
+                btnTyping_Click(null, null);
+        }
+
         private void UpdateSelectionColorButtons()
         {
             if (Test.Mode.IsTimeMode())
