@@ -317,6 +317,7 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.rtbCapsLock, "rtbCapsLock");
             this.rtbCapsLock.BackColor = System.Drawing.Color.DodgerBlue;
+            this.rtbCapsLock.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.rtbCapsLock.Cursor = System.Windows.Forms.Cursors.Default;
             this.rtbCapsLock.ForeColor = System.Drawing.Color.Black;
             this.rtbCapsLock.Name = "rtbCapsLock";

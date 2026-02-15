@@ -73,7 +73,7 @@ namespace Typing_Test
             get; set;
         } = Keys.None;
 
-        private void LoadFirstTime()
+        private void LoadApplication()
         {
             InitializeKeyboardDictionary();
 

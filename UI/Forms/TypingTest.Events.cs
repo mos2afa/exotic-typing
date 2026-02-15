@@ -16,7 +16,7 @@ namespace Typing_Test
         #region Form
         private void Form1_Load(object sender, EventArgs e)
         {
-            LoadFirstTime();
+            LoadApplication();
         }
 
         private void PerformHotKey(Keys keyData)
