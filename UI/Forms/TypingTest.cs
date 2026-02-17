@@ -105,7 +105,7 @@ namespace Typing_Test
             ForceRestart = false;
 
             if (!TestRepository.ClaimedTodayStreak())
-                Notify("Play today to keep your streak going!", color(Settings.MainColor), 20, 5000);
+                Notify(StreakMessage.GetRandomStreakMessage(), color(Settings.MainColor), 20, 5000);
             else
                 Notify(WelcomeMessage.GetRandomWelcomeMessage(), color(Settings.MainColor), 20, 5000);
         }
