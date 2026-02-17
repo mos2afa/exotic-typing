@@ -7,57 +7,6 @@ namespace Typing_Test
 {
     public partial class TypingTest
     {
-        public void ChangeCountersFontColor(Color TargetColor)
-        {
-            tbTimer.ForeColor = TargetColor;
-            tbLiveWPM.ForeColor = TargetColor;
-            tbWordsCounter.ForeColor = TargetColor;
-
-            toolTip.ForeColor = TargetColor;
-
-            tabResult.Controls.OfType<RichTextBox>().ToList().ForEach(rtb => rtb.ForeColor = TargetColor);
-
-            pbBest.BackColor = TargetColor;
-        }
-
-        public void ChangeCountersBackColor(Color TargetColor)
-        {
-            tbTimer.BackColor = TargetColor;
-            tbLiveWPM.BackColor = TargetColor;
-            tbWordsCounter.BackColor = TargetColor;
-
-            toolTip.BackColor = TargetColor;
-
-            tabResult.Controls.OfType<RichTextBox>().ToList().ForEach(rtb => rtb.BackColor = TargetColor);
-        }
-
-        private void ChangeSomeColorsAccordingToFormBackColor()
-        {
-            tbLiveWPM.BackColor = this.BackColor;
-
-            pnlKeyboard.Controls.OfType<Label>().ToList().ForEach(lbl => lbl.BackColor = this.BackColor);
-            tabs.TabPages.OfType<TabPage>().ToList().ForEach(p => p.BackColor = this.BackColor);
-            flpnlProfile.Controls.OfType<Control>().ToList().ForEach(gb => gb.BackColor = this.BackColor);
-            flpnlSettings.Controls.OfType<Control>().ToList().ForEach(p => p.BackColor = this.BackColor);
-
-            flpnlSettings.BackColor = this.BackColor;
-            flpnlProfile.BackColor = this.BackColor;
-            pnlKeyboard.BackColor = this.BackColor;
-            rtbWords.BackColor = this.BackColor;
-            tbType.BackColor = this.BackColor;
-            cbLanguage.BackColor = this.BackColor;
-            btnRestart.BackColor = this.BackColor;
-            btnRepeat.BackColor = this.BackColor;
-
-            sbtnMode.BackColor = this.BackColor;
-            sbtnTimeModes.BackColor = this.BackColor;
-            sbtnWordsModes.BackColor = this.BackColor;
-
-            sbtnMode.NotSelectedColor = this.BackColor;
-            sbtnTimeModes.NotSelectedColor = this.BackColor;
-            sbtnWordsModes.NotSelectedColor = this.BackColor;
-        }
-
         private void ToggleFullScreen()
         {
             if (this.FormBorderStyle == FormBorderStyle.Fixed3D)
@@ -78,8 +27,8 @@ namespace Typing_Test
 
         void ToggleSettings()
         {
-            if (IsInTypingArea())
-                btnSettings_Click(null, null);
+            if (InTestArea())
+                OpenSettings();
             else if (tabs.SelectedTab == tabSettings)
                 btnTyping_Click(null, null);
         }
@@ -110,7 +59,6 @@ namespace Typing_Test
             tbWordsCounter.Hide();
 
             NumberOfWords = 1000;
-            CurrentWords = new string[NumberOfWords];
 
             sbtnTimeModes.BringToFront();
 
@@ -141,11 +89,29 @@ namespace Typing_Test
             else
                 PerformBtnWordsClick(NewMode);
         }
+        void MoveTo(TabPage targetPage)
+        {
+            if (targetPage == tabTyping)
+            {
+                tabs.SelectTab(tabTyping);
+                ResetTest(true);
+                tbType.ReadOnly = false;
+                tbType.Focus();
+            }
+            else
+            {
+                tabs.SelectTab(targetPage);
+                tbType.ReadOnly = true;
+
+                if (!(tabs.SelectedTab == tabResult))
+                    ResetCounters();
+            }
+        }
 
         private void PerformBtnRestartClick()
         {
             IsTestCompleted = false;
-            tabs.SelectTab(tabTyping);
+            MoveTo(tabTyping);
 
             ResetTest();
         }
@@ -255,6 +221,57 @@ namespace Typing_Test
 
             sbtnTimeModes.Hide();
             sbtnWordsModes.Hide();
+        }
+
+        public void ChangeCountersFontColor(Color TargetColor)
+        {
+            tbTimer.ForeColor = TargetColor;
+            tbLiveWPM.ForeColor = TargetColor;
+            tbWordsCounter.ForeColor = TargetColor;
+
+            toolTip.ForeColor = TargetColor;
+
+            tabResult.Controls.OfType<RichTextBox>().ToList().ForEach(rtb => rtb.ForeColor = TargetColor);
+
+            pbBest.BackColor = TargetColor;
+        }
+
+        public void ChangeCountersBackColor(Color TargetColor)
+        {
+            tbTimer.BackColor = TargetColor;
+            tbLiveWPM.BackColor = TargetColor;
+            tbWordsCounter.BackColor = TargetColor;
+
+            toolTip.BackColor = TargetColor;
+
+            tabResult.Controls.OfType<RichTextBox>().ToList().ForEach(rtb => rtb.BackColor = TargetColor);
+        }
+
+        private void ChangeSomeColorsAccordingToFormBackColor()
+        {
+            tbLiveWPM.BackColor = this.BackColor;
+
+            pnlKeyboard.Controls.OfType<Label>().ToList().ForEach(lbl => lbl.BackColor = this.BackColor);
+            tabs.TabPages.OfType<TabPage>().ToList().ForEach(p => p.BackColor = this.BackColor);
+            flpnlProfile.Controls.OfType<Control>().ToList().ForEach(gb => gb.BackColor = this.BackColor);
+            flpnlSettings.Controls.OfType<Control>().ToList().ForEach(p => p.BackColor = this.BackColor);
+
+            flpnlSettings.BackColor = this.BackColor;
+            flpnlProfile.BackColor = this.BackColor;
+            pnlKeyboard.BackColor = this.BackColor;
+            rtbWords.BackColor = this.BackColor;
+            tbType.BackColor = this.BackColor;
+            cbLanguage.BackColor = this.BackColor;
+            btnRestart.BackColor = this.BackColor;
+            btnRepeat.BackColor = this.BackColor;
+
+            sbtnMode.BackColor = this.BackColor;
+            sbtnTimeModes.BackColor = this.BackColor;
+            sbtnWordsModes.BackColor = this.BackColor;
+
+            sbtnMode.NotSelectedColor = this.BackColor;
+            sbtnTimeModes.NotSelectedColor = this.BackColor;
+            sbtnWordsModes.NotSelectedColor = this.BackColor;
         }
     }
 }

@@ -21,7 +21,7 @@ namespace Typing_Test
 
         private void PerformHotKey(Keys keyData)
         {
-            if (IsInTypingArea() && keyData == (Keys.Control | Keys.R)) // keyData can contain modifier state and key
+            if (InTestArea() && keyData == (Keys.Control | Keys.R)) // keyData can contain modifier state and key
                 btnRepeat_Click(null, null);
 
             else if (keyData == (Keys.Control | Keys.W))
@@ -54,7 +54,7 @@ namespace Typing_Test
                 (Settings.QuickRestart == enQuickRestart.Tab && keyData == Keys.Tab) ||
                 (Settings.QuickRestart == enQuickRestart.Enter && keyData == Keys.Enter);
 
-            if (IsInTypingArea() && quickRestart)
+            if (InTestArea() && quickRestart)
                 PerformBtnRestartClick();
 
             if (keyData == (Keys.Control | Keys.Tab))
@@ -119,9 +119,10 @@ namespace Typing_Test
         #endregion
 
         #region MainButtons
+
         private void btnTyping_Click(object sender, EventArgs e)
         {
-            if (IsInTypingArea())
+            if (InTestArea())
                 return;
 
 
@@ -132,21 +133,16 @@ namespace Typing_Test
             }
             else
             {
-                ResetTest(true);
-
                 if (IsTestCompleted)
-                {
-                    tabs.SelectTab(tabResult);
-                    tbType.ReadOnly = true;
-                }
+                    MoveTo(tabResult);
                 else
-                    tabs.SelectTab(tabTyping);
+                    MoveTo(tabTyping);
             }
         }
 
         private void btnSettings_Click(object sender, EventArgs e)
         {
-            OpenSettingsIfNotOpened();
+            OpenSettings();
         }
 
         private void btnProfile_Click(object sender, EventArgs e)
@@ -166,9 +162,7 @@ namespace Typing_Test
         private void btnRepeat_Click(object sender, EventArgs e)
         {
             IsTestCompleted = false;
-            tabs.SelectTab(tabTyping);
-
-            ResetTest(true);
+            MoveTo(tabTyping);
         }
 
         #endregion
@@ -196,7 +190,9 @@ namespace Typing_Test
 
         private void lbResetDefaultSettings_Click(object sender, EventArgs e)
         {
-            if (MessageBox.Show("Are you sure you want to reset settings to default?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+            if (MessageBox.Show("Are you sure you want to reset settings to default?", 
+                "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question)
+                == DialogResult.Yes)
             {
                 Settings = AppSettings.DefaultValues();
                 AppSettingsHelper.SaveToFile(Settings);
@@ -558,33 +554,40 @@ namespace Typing_Test
             ChangeLanguage(Settings.Language);
         }
 
+        void EnterTypingArea()
+        {
+            tbType.Show();
+
+            ShowModsButtons();
+
+            if (Settings.QuickRestart == enQuickRestart.Off)
+                btnRestart.Show();
+            else
+                btnRestart.Hide();
+
+            if (Settings.TypeBarVisible)
+                ShowTypeBar();
+            else
+                HideTypeBar();
+
+
+            tbType.Focus();
+        }
+
+        void ExitTypingArea()
+        {
+            btnRestart.Hide();
+            tbType.Hide();
+
+            HideModsButtons();
+        }
+
         private void tabs_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (IsInTypingArea())
-            {
-                tbType.Show();
-
-                ShowModsButtons();
-
-                if (Settings.QuickRestart == enQuickRestart.Off)
-                    btnRestart.Show();
-                else
-                    btnRestart.Hide();
-
-                if (Settings.TypeBarVisible)
-                    ShowTypeBar();
-                else
-                    HideTypeBar();
-
-                tbType.Focus();
-            }
+            if (InTestArea())
+                EnterTypingArea();
             else
-            {
-                btnRestart.Hide();
-                tbType.Hide();
-
-                HideModsButtons();
-            }
+                ExitTypingArea();
         }
 
         private void llbDevelopedBy_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)

@@ -1,6 +1,7 @@
 ﻿using CustomControls;
 using System;
 using System.Drawing;
+using System.Linq;
 using System.Windows.Forms;
 using static Typing_Test.AppSettingsHelper;
 using Control = System.Windows.Forms.Control;
@@ -124,18 +125,14 @@ namespace Typing_Test
             Test.Language = NewLanguage;
 
             string AllWords = LanguageRepository.GetLanguageWords(NewLanguage);
-            AllLanguageWords = AllWords.Split(' ');
-            ResetTest();
+            AllLanguageWords = AllWords.Split(' ').ToList();
+            RestartWords();
         }
 
-        private void OpenSettingsIfNotOpened()
+        private void OpenSettings()
         {
-            if (tabs.SelectedTab == tabSettings)
-                return;
-
-            tabs.SelectTab(tabSettings);
-
-            ResetTest(true);
+            if (!(tabs.SelectedTab == tabSettings))
+                MoveTo(tabSettings);
         }
 
         private void UpdateColorButtons()

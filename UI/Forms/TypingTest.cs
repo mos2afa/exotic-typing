@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Windows.Forms;
+using Typing_Test.Core.Services;
 using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
@@ -22,9 +23,9 @@ namespace Typing_Test
 
         static short NumberOfWords { get; set; } = 1000;
 
-        string[] AllLanguageWords { get; set; }
+        List<string> AllLanguageWords { get; set; }
 
-        string[] CurrentWords { get; set; } = new string[NumberOfWords];
+        List<string> CurrentWords { get; set; }
 
         int Index_CurrentWord { get; set; } = 0;
 
@@ -106,7 +107,7 @@ namespace Typing_Test
             if (!TestRepository.ClaimedTodayStreak())
                 Notify("Play today to keep your streak going!", color(Settings.MainColor), 20, 5000);
             else
-                Notify("Welcome back!", color(Settings.MainColor), 20, 5000);
+                Notify(WelcomeMessage.GetRandomWelcomeMessage(), color(Settings.MainColor), 20, 5000);
         }
     }
 }

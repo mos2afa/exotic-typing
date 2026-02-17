@@ -2,7 +2,6 @@
 using System.Diagnostics;
 using System.Drawing;
 using System.Windows.Forms;
-using Typing_Test.UI.Custom_Controls;
 using static Typing_Test.AppSettingsHelper;
 
 namespace Typing_Test
@@ -12,7 +11,7 @@ namespace Typing_Test
         private bool IsWordTypedCorrectly()
             => tbType.Text.Equals(CurrentWord);
 
-        private bool IsInTypingArea()
+        private bool InTestArea()
             => tabs.SelectedTab == tabTyping || tabs.SelectedTab == tabResult;
 
         private bool AreAllWordsTyped()
@@ -30,11 +29,9 @@ namespace Typing_Test
 
             if(!Repeat)
             {
-                if (AllLanguageWords == null)
-                    AllLanguageWords = LanguageRepository.GetLanguageWords(Settings.Language).Split(' ');
-
-                CurrentWords = TypingTestEngine.FillRandomWords(AllLanguageWords, NumberOfWords);
-                rtbWords.Text = TypingTestEngine.ConvertStringArrayToString(CurrentWords);
+                CurrentWords = TypingTestEngine.GetRandomWords(AllLanguageWords, NumberOfWords);
+                rtbWords.Text = TypingTestEngine.ConvertStringListToString(CurrentWords);
+                rtbWords.Text += "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n";
             }
 
             SetWordColor(color(Settings.CurrentWordColor));
@@ -47,14 +44,13 @@ namespace Typing_Test
         {
             ResetCounters();
 
-            if (!IsInTypingArea())
+            if (!InTestArea())
                 return;
 
             if (tabs.SelectedTab == tabTyping)
                 Test = new TestInfo(Settings.Language, Settings.Mode);
 
             RestartWords(RepeatWords);
-            ResetCounters();
 
             tbType.ReadOnly = false;
 
@@ -170,7 +166,7 @@ namespace Typing_Test
 
         private void ShowResults()
         {
-            tabs.SelectTab(tabResult);
+            MoveTo(tabResult);
 
             Test.Language = cbLanguage.SelectedItem.ToString();
             Test.WPM = Math.Round(CalcWPMForCurrentTest(),2);
@@ -215,11 +211,6 @@ namespace Typing_Test
             tbType.Focus();
         }
 
-        private void CanType()
-        {
-            tbType.ReadOnly = !rtbWords.Visible;
-        }
-
         private void ChangeNumberOfSeconds(enMode Mode)
         {
             Settings.Mode = Mode;
@@ -236,11 +227,7 @@ namespace Typing_Test
             sbtnTimeModes.Select(Mode.ToString());
             sbtnTimeModes.SelectedColor = color(Settings.MainColor);
 
-            tabs.SelectTab(tabTyping);
-
-            CanType();
-
-            tbType.Focus();
+            MoveTo(tabTyping);
         }
 
         private void ChangeNumberOfWords(enMode Mode)
@@ -249,7 +236,6 @@ namespace Typing_Test
             Test.Mode = Mode;
 
             NumberOfWords = (short)Mode;
-            CurrentWords = new string[NumberOfWords];
 
             Test = new TestInfo(Settings.Language, Settings.Mode);
 
@@ -260,11 +246,7 @@ namespace Typing_Test
             sbtnWordsModes.Select(Mode.ToString());
             sbtnWordsModes.SelectedColor = color(Settings.MainColor);
 
-            tabs.SelectTab(tabTyping);
-
-            CanType();
-
-            tbType.Focus();
+            MoveTo(tabTyping);
         }
 
         private void StartTest()

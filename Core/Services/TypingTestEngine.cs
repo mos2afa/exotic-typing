@@ -1,5 +1,5 @@
-﻿
-using System;
+﻿using System;
+using System.Collections.Generic;
 using System.Text;
 
 namespace Typing_Test
@@ -46,33 +46,32 @@ namespace Typing_Test
             return CorrectStrokes;
         }
 
-        public static string[] FillRandomWords(string[] AllWords,int NumberOfWords)
+        public static List<string> GetRandomWords(List<string> AllWords,int NumberOfWords)
         {
             Random rnd = new Random();
 
-            string[] CurrentWords = new string[NumberOfWords];
+            List<string> CurrentWords = new List<string>();
 
             for (int i = 0; i < NumberOfWords; i++)
             {
-                int RandomNumber = rnd.Next(0, AllWords.Length);
+                int RandomNumber = rnd.Next(0, AllWords.Count);
 
-                CurrentWords[i] = AllWords[RandomNumber];
+                CurrentWords.Add(AllWords[RandomNumber]);
             }
 
             return CurrentWords;
         }
 
-        public static string ConvertStringArrayToString(string[] CurrentWords)
+        public static string ConvertStringListToString(List<string> CurrentWords)
         {
             StringBuilder sb = new StringBuilder();
 
-            for (int i = 0; i < CurrentWords.Length; i++)
+            for (int i = 0; i < CurrentWords.Count; i++)
             {
                 sb.Append(CurrentWords[i]);
                 sb.Append(" ");
             }
 
-            sb.Append("\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n");
             return sb.ToString();
         }
 

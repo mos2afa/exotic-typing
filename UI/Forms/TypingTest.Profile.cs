@@ -114,7 +114,7 @@ namespace Typing_Test
 
         private void ShowProfile()
         {
-            tabs.SelectTab(tabProfile);
+            MoveTo(tabProfile);
 
             ResetTest(true);
 
@@ -232,7 +232,7 @@ namespace Typing_Test
             dgvResults.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
             dgvResults.RowTemplate.Height = 50;
 
-            tabs.SelectTab(tabResultsTable);
+            MoveTo(tabResultsTable);
             dgvResults.ClearSelection();
         }
     }
