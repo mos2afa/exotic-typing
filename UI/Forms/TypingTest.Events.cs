@@ -374,6 +374,18 @@ namespace Typing_Test
             );
         }
 
+        private void lbProfilePlayingSince_MouseEnter(object sender, EventArgs e)
+        {
+            TestInfo FirstTest = TestRepository.GetTests(null, false, 1).FirstOrDefault();
+
+            if (FirstTest is null) return;
+
+            int DaysAgo = (DateTime.Now - FirstTest.TestDate).Days;
+
+            if (DaysAgo > 0)
+                ShowToolTip($"{DaysAgo} days ago", lbProfilePlayingSince,lbProfilePlayingSince.Right, -5);
+        }
+
         private void lbProfileTestsCompleted_MouseEnter(object sender, EventArgs e)
         {
             TestInfo LastTest = TestRepository.GetTests(null,true,1).FirstOrDefault();

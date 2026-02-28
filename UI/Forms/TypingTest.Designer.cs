@@ -1469,6 +1469,8 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.lbProfilePlayingSince, "lbProfilePlayingSince");
             this.lbProfilePlayingSince.Name = "lbProfilePlayingSince";
+            this.lbProfilePlayingSince.MouseEnter += new System.EventHandler(this.lbProfilePlayingSince_MouseEnter);
+            this.lbProfilePlayingSince.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // panel7
             // 
