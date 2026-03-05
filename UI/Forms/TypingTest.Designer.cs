@@ -99,6 +99,9 @@ namespace Typing_Test
             this.tabSettings = new System.Windows.Forms.TabPage();
             this.flpnlSettings = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlSettings = new System.Windows.Forms.Panel();
+            this.lbKeyHighlightDurationValue = new System.Windows.Forms.Label();
+            this.label48 = new System.Windows.Forms.Label();
+            this.tkbKeyHighlightDuration = new System.Windows.Forms.TrackBar();
             this.label47 = new System.Windows.Forms.Label();
             this.llbDevelopedBy = new System.Windows.Forms.LinkLabel();
             this.gbHotKeys = new System.Windows.Forms.GroupBox();
@@ -268,6 +271,7 @@ namespace Typing_Test
             this.tabSettings.SuspendLayout();
             this.flpnlSettings.SuspendLayout();
             this.pnlSettings.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.tkbKeyHighlightDuration)).BeginInit();
             this.gbHotKeys.SuspendLayout();
             this.tabTyping.SuspendLayout();
             this.pnlKeyboard.SuspendLayout();
@@ -640,6 +644,9 @@ namespace Typing_Test
             // pnlSettings
             // 
             this.pnlSettings.BackColor = System.Drawing.Color.Black;
+            this.pnlSettings.Controls.Add(this.lbKeyHighlightDurationValue);
+            this.pnlSettings.Controls.Add(this.label48);
+            this.pnlSettings.Controls.Add(this.tkbKeyHighlightDuration);
             this.pnlSettings.Controls.Add(this.label47);
             this.pnlSettings.Controls.Add(this.llbDevelopedBy);
             this.pnlSettings.Controls.Add(this.gbHotKeys);
@@ -671,6 +678,31 @@ namespace Typing_Test
             this.pnlSettings.ForeColor = System.Drawing.Color.DodgerBlue;
             resources.ApplyResources(this.pnlSettings, "pnlSettings");
             this.pnlSettings.Name = "pnlSettings";
+            // 
+            // lbKeyHighlightDurationValue
+            // 
+            resources.ApplyResources(this.lbKeyHighlightDurationValue, "lbKeyHighlightDurationValue");
+            this.lbKeyHighlightDurationValue.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.lbKeyHighlightDurationValue.Name = "lbKeyHighlightDurationValue";
+            // 
+            // label48
+            // 
+            resources.ApplyResources(this.label48, "label48");
+            this.label48.ForeColor = System.Drawing.Color.DodgerBlue;
+            this.label48.Name = "label48";
+            // 
+            // tkbKeyHighlightDuration
+            // 
+            resources.ApplyResources(this.tkbKeyHighlightDuration, "tkbKeyHighlightDuration");
+            this.tkbKeyHighlightDuration.LargeChange = 200;
+            this.tkbKeyHighlightDuration.Maximum = 1000;
+            this.tkbKeyHighlightDuration.Minimum = 20;
+            this.tkbKeyHighlightDuration.Name = "tkbKeyHighlightDuration";
+            this.tkbKeyHighlightDuration.SmallChange = 5;
+            this.tkbKeyHighlightDuration.TabStop = false;
+            this.tkbKeyHighlightDuration.TickFrequency = 100;
+            this.tkbKeyHighlightDuration.Value = 100;
+            this.tkbKeyHighlightDuration.Scroll += new System.EventHandler(this.tkbKeyboardHighlightMilliseconds_Scroll);
             // 
             // label47
             // 
@@ -1984,6 +2016,7 @@ namespace Typing_Test
             this.flpnlSettings.ResumeLayout(false);
             this.pnlSettings.ResumeLayout(false);
             this.pnlSettings.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.tkbKeyHighlightDuration)).EndInit();
             this.gbHotKeys.ResumeLayout(false);
             this.gbHotKeys.PerformLayout();
             this.tabTyping.ResumeLayout(false);
@@ -2205,6 +2238,9 @@ namespace Typing_Test
         private Label lbProfilePlayingSince;
         private LinkLabel llbDevelopedBy;
         private Label label47;
+        private TrackBar tkbKeyHighlightDuration;
+        private Label label48;
+        private Label lbKeyHighlightDurationValue;
     }
 }
 

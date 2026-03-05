@@ -136,7 +136,7 @@ namespace Typing_Test
             lbl.BackColor = color(Settings.KeyHighlightColor);
             
             Timer t = new Timer();
-            t.Interval = 100;
+            t.Interval = Settings.KeyHighlightDuration;
             t.Tick += (s, args) =>
             {
                 lbl.BackColor = this.BackColor;

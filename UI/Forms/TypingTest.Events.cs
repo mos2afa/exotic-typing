@@ -602,6 +602,12 @@ namespace Typing_Test
                 ExitTypingArea();
         }
 
+        private void tkbKeyboardHighlightMilliseconds_Scroll(object sender, EventArgs e)
+        {
+            Settings.KeyHighlightDuration = tkbKeyHighlightDuration.Value;
+            lbKeyHighlightDurationValue.Text = $"{Settings.KeyHighlightDuration} ms";
+        }
+
         private void llbDevelopedBy_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             Process.Start("https://github.com/mos2afa");

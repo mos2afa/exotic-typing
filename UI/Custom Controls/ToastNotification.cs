@@ -28,6 +28,8 @@ namespace Typing_Test.UI.Custom_Controls
             Visible = false;
             Cursor = Cursors.Hand;
             tb.Cursor = Cursors.Hand;
+            ReadOnly = true;
+            tb.ReadOnly = true;
             tb.Click += (e, m) => HideToast();
         }
 

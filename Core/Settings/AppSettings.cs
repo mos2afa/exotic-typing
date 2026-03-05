@@ -34,6 +34,8 @@ namespace Typing_Test
         public enKeyboardState KeyboardState { get; set; }
         public enQuickRestart QuickRestart { get; set; }
 
+        public int KeyHighlightDuration { get; set; }
+
         public static AppSettings DefaultValues()
         {
             return new AppSettings
@@ -58,7 +60,9 @@ namespace Typing_Test
                 LiveWPM = true,
 
                 KeyboardState = enKeyboardState.Next,
-                QuickRestart = enQuickRestart.Off
+                QuickRestart = enQuickRestart.Off,
+
+                KeyHighlightDuration = 100,
             };
         }
     }

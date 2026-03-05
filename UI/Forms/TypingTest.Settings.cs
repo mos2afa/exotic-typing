@@ -38,6 +38,9 @@ namespace Typing_Test
             sbtnWordsModes.SelectedColor = color(settings.MainColor);
             sbtnTimeModes.SelectedColor = color(settings.MainColor);
 
+            tkbKeyHighlightDuration.Value = settings.KeyHighlightDuration;
+            lbKeyHighlightDurationValue.Text = $"{tkbKeyHighlightDuration.Value} ms";
+
             LoadWindowStateSettings(settings);
 
             LoadFormBorderStyleSettings(settings);
