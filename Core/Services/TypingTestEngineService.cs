@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Typing_Test
 {
-    public static class TypingTestEngine
+    public static class TypingTestEngineService
     {
         // Pure functions.
 

@@ -57,7 +57,7 @@ namespace Typing_Test
 
             // X-Axis
             double minWPM = 20, maxWPM = sourceListWPM.Max() + 20, intervalWPM = 20;
-            var wpmGroups = Charting.GetWPMGroupChart(sourceListWPM, minWPM, maxWPM, intervalWPM);
+            var wpmGroups = ChartingService.GetWPMGroupChart(sourceListWPM, minWPM, maxWPM, intervalWPM);
 
             foreach (var group in wpmGroups)
                 chartWPMGroup.Series[0].Points.AddXY(group.Range, group.Count);

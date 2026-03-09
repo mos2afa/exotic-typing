@@ -3,12 +3,10 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Windows.Forms;
+using Typing_Test.Core.Services;
 
 namespace CustomControls
 {
-    /// <summary>
-    /// Some functions are created using AI.
-    /// </summary>
     public class SegmentedButton : Panel
     {
         [Category("Misc")]
@@ -188,7 +186,7 @@ namespace CustomControls
 
 
                 btn.FlatAppearance.BorderSize = 0;
-                btn.Region = new Region(CreateRoundRectangle(btn.ClientRectangle, CornerRadius));
+                btn.Region = new Region(GraphicsService.GetRoundedRectangle(btn.ClientRectangle, CornerRadius));
 
                 btn.Click += (s, e) => SelectedIndex = index;
 
@@ -232,7 +230,7 @@ namespace CustomControls
                 rect.Width--;
                 rect.Height--;
 
-                using (GraphicsPath path = CreateRoundRectangle(rect, CornerRadius))
+                using (GraphicsPath path = GraphicsService.GetRoundedRectangle(rect, CornerRadius))
                 {
                     using (SolidBrush brush = new SolidBrush(BackColor))
                         e.Graphics.FillPath(brush, path);
@@ -252,38 +250,7 @@ namespace CustomControls
                     TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter
                 );
             }
-
-            private GraphicsPath CreateRoundRectangle(Rectangle rect, int radius)
-            {
-                int d = radius * 2;
-                var path = new GraphicsPath();
-
-                path.AddArc(rect.X, rect.Y, d, d, 180, 90);
-                path.AddArc(rect.Right - d, rect.Y, d, d, 270, 90);
-                path.AddArc(rect.Right - d, rect.Bottom - d, d, d, 0, 90);
-                path.AddArc(rect.X, rect.Bottom - d, d, d, 90, 90);
-                path.CloseFigure();
-
-                return path;
-            }
         }
-
-
-        private GraphicsPath CreateRoundRectangle(Rectangle rect, int radius)
-        {
-            var path = new GraphicsPath();
-            int r = radius * 2;
-
-            path.StartFigure();
-            path.AddArc(rect.X, rect.Y, r, r, 180, 90);
-            path.AddArc(rect.Right - r, rect.Y, r, r, 270, 90);
-            path.AddArc(rect.Right - r, rect.Bottom - r, r, r, 0, 90);
-            path.AddArc(rect.X, rect.Bottom - r, r, r, 90, 90);
-            path.CloseFigure();
-
-            return path;
-        }
-
         #endregion
     }
 }

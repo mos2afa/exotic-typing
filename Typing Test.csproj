@@ -182,8 +182,9 @@
     <Reference Include="WindowsBase" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Core\Services\StreakMessage.cs" />
-    <Compile Include="Core\Services\WelcomeMessage.cs" />
+    <Compile Include="Core\Services\GraphicsService.cs" />
+    <Compile Include="Core\Services\StreakMessageService.cs" />
+    <Compile Include="Core\Services\WelcomeMessageService.cs" />
     <Compile Include="Core\Settings\AppSettings.cs" />
     <Compile Include="Core\Settings\AppSettingsHelper.cs" />
     <Compile Include="UI\Custom Controls\ColorButton.cs">
@@ -196,7 +197,7 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Core\Helpers\ImageHelper.cs" />
-    <Compile Include="Core\Services\TypingTestEngine.cs" />
+    <Compile Include="Core\Services\TypingTestEngineService.cs" />
     <Compile Include="UI\Forms\TypingTest.Profile.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -229,7 +230,7 @@
     <Compile Include="UI\Forms\TypingTest.Logic.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Core\Services\Charting.cs">
+    <Compile Include="Core\Services\ChartingService.cs">
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

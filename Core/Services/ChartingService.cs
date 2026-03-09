@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Typing_Test
 {
-    public class Charting
+    public class ChartingService
     {
         public static List<WPMCountGroup> GetWPMGroupChart(List<double> sourceListWPM, double minWPM, double maxWPM, double interval)
         {

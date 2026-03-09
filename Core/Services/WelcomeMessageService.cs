@@ -2,7 +2,7 @@
 
 namespace Typing_Test.Core.Services
 {
-    public class WelcomeMessage
+    public class WelcomeMessageService
     {
         private static readonly Random _random = new Random();
 

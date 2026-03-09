@@ -2,7 +2,7 @@
 
 namespace Typing_Test.Core.Services
 {
-    public class StreakMessage
+    public class StreakMessageService
     {
         private static readonly Random _random = new Random();
 

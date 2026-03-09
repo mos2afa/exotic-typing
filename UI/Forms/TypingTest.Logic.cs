@@ -29,8 +29,8 @@ namespace Typing_Test
 
             if(!Repeat)
             {
-                CurrentWords = TypingTestEngine.GetRandomWords(AllLanguageWords, NumberOfWords);
-                rtbWords.Text = TypingTestEngine.ConvertStringListToString(CurrentWords);
+                CurrentWords = TypingTestEngineService.GetRandomWords(AllLanguageWords, NumberOfWords);
+                rtbWords.Text = TypingTestEngineService.ConvertStringListToString(CurrentWords);
                 rtbWords.Text += "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n";
             }
 
@@ -72,7 +72,7 @@ namespace Typing_Test
 
             rtbWords.Select(Index_FirstCharOfCurrentWord, CurrentWord.Length);
 
-            if (TypingTestEngine.CheckEachChar(tbType.Text, CurrentWord))
+            if (TypingTestEngineService.CheckEachChar(tbType.Text, CurrentWord))
                 rtbWords.SelectionBackColor = rtbWords.BackColor;
             else
                 rtbWords.SelectionBackColor = color(Settings.WrongWordColor);
@@ -151,9 +151,9 @@ namespace Typing_Test
                 ElapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 
             if(!raw)
-                return TypingTestEngine.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
+                return TypingTestEngineService.CalcWPM(Test.CorrectStrokes + CorrectStrokesInCurrentWord, ElapsedMilliseconds);
             else
-                return TypingTestEngine.CalcWPM(Test.CorrectStrokes + Test.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
+                return TypingTestEngineService.CalcWPM(Test.CorrectStrokes + Test.WrongStrokes + tbType.Text.Length, ElapsedMilliseconds);
         }
 
         private double CalcAccuracyForCurrentTest()
@@ -161,7 +161,7 @@ namespace Typing_Test
             if (Index_CurrentWord == 0)
                 return 0.0;
             else
-                return TypingTestEngine.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
+                return TypingTestEngineService.CalcAccuracy(Test.CorrectStrokes, Test.WrongStrokes);
         }
 
         private void ShowResults()

@@ -2,6 +2,7 @@
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Windows.Forms;
+using Typing_Test.Core.Services;
 
 namespace Typing_Test
 {
@@ -78,8 +79,6 @@ namespace Typing_Test
             tb.Size = new Size(tbWidth, tbHeight); // increase height for padding
         }
 
-
-
         protected override void OnPaint(PaintEventArgs e)
         {
             e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
@@ -87,25 +86,13 @@ namespace Typing_Test
             Rectangle rect = ClientRectangle; rect.Width--; rect.Height--;
             int r = Math.Min(Radius, Height / 2);
 
-            using (GraphicsPath path = GetRoundedRectPath(rect, r))
+            using (GraphicsPath path = GraphicsService.GetRoundedRectangle(rect, r))
             using (Pen pen = new Pen(tb.Focused ? FocusColor : BorderColor, BorderSize))
             using (SolidBrush brush = new SolidBrush(BackColor))
             {
                 e.Graphics.FillPath(brush, path);
                 e.Graphics.DrawPath(pen, path);
             }
-        }
-
-        private GraphicsPath GetRoundedRectPath(Rectangle rect, int radius)
-        {
-            GraphicsPath path = new GraphicsPath();
-            int d = radius * 2;
-            path.AddArc(rect.X, rect.Y, d, d, 180, 90);
-            path.AddArc(rect.Right - d, rect.Y, d, d, 270, 90);
-            path.AddArc(rect.Right - d, rect.Bottom - d, d, d, 0, 90);
-            path.AddArc(rect.X, rect.Bottom - d, d, d, 90, 90);
-            path.CloseFigure();
-            return path;
         }
 
         // Forward events

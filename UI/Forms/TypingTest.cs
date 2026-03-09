@@ -55,7 +55,7 @@ namespace Typing_Test
             }
         }
         private int CorrectStrokesInCurrentWord
-        => TypingTestEngine.NumberOfCorrectStrokes(tbType.Text, CurrentWord);
+        => TypingTestEngineService.NumberOfCorrectStrokes(tbType.Text, CurrentWord);
 
         Keys NextKey
         {
@@ -105,9 +105,9 @@ namespace Typing_Test
             ForceRestart = false;
 
             if (!TestRepository.ClaimedTodayStreak())
-                Notify(StreakMessage.GetRandomStreakMessage(), color(Settings.MainColor), 20, 5000);
+                Notify(StreakMessageService.GetRandomStreakMessage(), color(Settings.MainColor), 20, 5000);
             else
-                Notify(WelcomeMessage.GetRandomWelcomeMessage(), color(Settings.MainColor), 20, 5000);
+                Notify(WelcomeMessageService.GetRandomWelcomeMessage(), color(Settings.MainColor), 20, 5000);
         }
     }
 }
