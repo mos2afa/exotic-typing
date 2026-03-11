@@ -248,7 +248,7 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <TargetPath>data\Clean_Typing_Test.db</TargetPath>
     </Content>
-    <None Include="packages.config" />
+    <None Include="Config\packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -258,10 +258,10 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
-    <None Include="Typing Test_TemporaryKey.pfx" />
+    <None Include="Config\Typing Test_TemporaryKey.pfx" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="App.config" />
+    <None Include="Config\App.config" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Restart.png" />
@@ -284,7 +284,7 @@
     <None Include="Resources\BestResult.png" />
     <None Include="Resources\setting.png" />
     <None Include="Resources\fullscreen.png" />
-    <Content Include="FodyWeavers.xml" />
+    <Content Include="Config\FodyWeavers.xml" />
     <Content Include="Resources\Form Icon.ico" />
   </ItemGroup>
   <ItemGroup>
