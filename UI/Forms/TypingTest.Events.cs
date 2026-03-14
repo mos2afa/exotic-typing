@@ -147,6 +147,12 @@ namespace Typing_Test
 
         private void btnProfile_Click(object sender, EventArgs e)
         {
+            if(TestRepository.TestsCompletedCount(null,null) == 0)
+            {
+                Notify("Play a game to show profile.", color(Settings.MainColor));
+                return;
+            }
+
             ShowProfile();
         }
 
