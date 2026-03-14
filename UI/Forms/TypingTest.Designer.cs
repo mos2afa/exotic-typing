@@ -62,12 +62,12 @@ namespace Typing_Test
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TypingTest));
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea7 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend7 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series7 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea8 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend8 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series8 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.tbTimer = new System.Windows.Forms.TextBox();
             this.tbLiveWPM = new System.Windows.Forms.TextBox();
             this.rtbCapsLock = new System.Windows.Forms.RichTextBox();
@@ -1460,17 +1460,17 @@ namespace Typing_Test
             // 
             // chartWPMGroup
             // 
-            chartArea1.Name = "ChartArea1";
-            this.chartWPMGroup.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            this.chartWPMGroup.Legends.Add(legend1);
+            chartArea7.Name = "ChartArea1";
+            this.chartWPMGroup.ChartAreas.Add(chartArea7);
+            legend7.Name = "Legend1";
+            this.chartWPMGroup.Legends.Add(legend7);
             resources.ApplyResources(this.chartWPMGroup, "chartWPMGroup");
             this.chartWPMGroup.Name = "chartWPMGroup";
-            series1.ChartArea = "ChartArea1";
-            series1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series1.Legend = "Legend1";
-            series1.Name = "Number of tests";
-            this.chartWPMGroup.Series.Add(series1);
+            series7.ChartArea = "ChartArea1";
+            series7.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series7.Legend = "Legend1";
+            series7.Name = "Number of tests";
+            this.chartWPMGroup.Series.Add(series7);
             this.chartWPMGroup.TabStop = false;
             // 
             // groupBox2
@@ -1531,11 +1531,15 @@ namespace Typing_Test
             // 
             resources.ApplyResources(this.lbProfileTotalCharacters, "lbProfileTotalCharacters");
             this.lbProfileTotalCharacters.Name = "lbProfileTotalCharacters";
+            this.lbProfileTotalCharacters.MouseEnter += new System.EventHandler(this.lbProfileTotalCharacters_MouseEnter);
+            this.lbProfileTotalCharacters.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // lbProfileTotalWords
             // 
             resources.ApplyResources(this.lbProfileTotalWords, "lbProfileTotalWords");
             this.lbProfileTotalWords.Name = "lbProfileTotalWords";
+            this.lbProfileTotalWords.MouseEnter += new System.EventHandler(this.lbProfileTotalWords_MouseEnter);
+            this.lbProfileTotalWords.MouseLeave += new System.EventHandler(this.Controls_MouseLeave);
             // 
             // label34
             // 
@@ -1851,19 +1855,19 @@ namespace Typing_Test
             // 
             // chartWPM
             // 
-            chartArea2.Name = "ChartArea1";
-            this.chartWPM.ChartAreas.Add(chartArea2);
-            legend2.Name = "Legend1";
-            this.chartWPM.Legends.Add(legend2);
+            chartArea8.Name = "ChartArea1";
+            this.chartWPM.ChartAreas.Add(chartArea8);
+            legend8.Name = "Legend1";
+            this.chartWPM.Legends.Add(legend8);
             resources.ApplyResources(this.chartWPM, "chartWPM");
             this.chartWPM.Name = "chartWPM";
-            series2.ChartArea = "ChartArea1";
-            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
-            series2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            series2.Legend = "Legend1";
-            series2.Name = "WPM";
-            series2.YValuesPerPoint = 2;
-            this.chartWPM.Series.Add(series2);
+            series8.ChartArea = "ChartArea1";
+            series8.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.FastLine;
+            series8.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            series8.Legend = "Legend1";
+            series8.Name = "WPM";
+            series8.YValuesPerPoint = 2;
+            this.chartWPM.Series.Add(series8);
             this.chartWPM.TabStop = false;
             // 
             // panel3

@@ -3,6 +3,7 @@ using DocumentFormat.OpenXml.Math;
 using System;
 using System.Collections.Generic;
 using System.Data;
+using System.Data.SqlClient;
 using System.Data.SQLite;
 using System.IO;
 using System.Windows.Forms;
@@ -298,39 +299,58 @@ namespace Typing_Test
             return _DaysPlayedIn().Contains(DateTime.Today);
         }
 
+        /// <returns>
+        /// Zero if null, otherwise the value.
+        /// </returns>
+        public static int ExecuteScalarInt(string query)
+        {
+            using (SQLiteConnection con = new SQLiteConnection(Global.ConnectionString))
+            using (SQLiteCommand cmd = new SQLiteCommand(query, con))
+            {
+                con.Open();
+
+                object result = cmd.ExecuteScalar();
+
+                if (result == DBNull.Value)
+                    return 0;
+                else
+                    return Convert.ToInt32(cmd.ExecuteScalar());
+            }
+        }
+
         public static int TotalCharactersTyped()
         {
-            string command =
-                @"select ifnull(sum(CorrectStrokes+WrongStrokes),0) from TypingTests;";
-
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
-
-            conn.Open();
-
-            int Total = Convert.ToInt32(cmd.ExecuteScalar());
-
-            conn.Close();
-
-            return Total;
+            string Query = "SELECT SUM(CorrectStrokes+WrongStrokes) FROM TypingTests;";
+            return ExecuteScalarInt(Query);
         }
+        public static int CorrectCharactersTyped()
+        {
+            string Query = "SELECT SUM(CorrectStrokes) FROM TypingTests;";
+            return ExecuteScalarInt(Query);
+        }
+        public static int WrongCharactersTyped()
+        {
+            string Query = "SELECT SUM(WrongStrokes) FROM TypingTests;";
+            return ExecuteScalarInt(Query);
+        }
+
 
         public static int TotalWordsTyped()
         {
-            string command =
-                @"select ifnull(sum(CorrectWords+WrongWords),0) from TypingTests;";
-
-            var conn = new SQLiteConnection(Global.ConnectionString);
-            var cmd = new SQLiteCommand(command, conn);
-
-            conn.Open();
-
-            int Total = Convert.ToInt32(cmd.ExecuteScalar());
-
-            conn.Close();
-
-            return Total;
+            string Query = "SELECT SUM(CorrectWords+WrongWords) FROM TypingTests;";
+            return ExecuteScalarInt(Query);
         }
+        public static int CorrectWordsTyped()
+        {
+            string Query = "SELECT SUM(CorrectWords) FROM TypingTests;";
+            return ExecuteScalarInt(Query);
+        }
+        public static int WrongWordsTyped()
+        {
+            string Query = "SELECT SUM(WrongWords) FROM TypingTests;";
+            return ExecuteScalarInt(Query);
+        }
+
 
         public static List<TestInfo> GetTests(string Language, bool DESC, int Limit = -1)
         {

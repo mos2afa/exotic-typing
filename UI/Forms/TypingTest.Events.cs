@@ -409,6 +409,42 @@ namespace Typing_Test
             );
         }
 
+        private void lbProfileTotalWords_MouseEnter(object sender, EventArgs e)
+        {
+            int CorrectWords = TestRepository.CorrectWordsTyped();
+            int WrongWords = TestRepository.WrongWordsTyped();
+            double CorrectPercentage = (double)CorrectWords / (CorrectWords + WrongWords) * 100;
+            double WrongPercentage = 100 - CorrectPercentage;
+
+            if (double.IsNaN(CorrectPercentage))
+            {
+                CorrectPercentage = WrongPercentage = 0;
+            }
+
+            string Text = $"{CorrectWords} correct ({CorrectPercentage.ToString("f1")}%)\n"
+                 + $"{WrongWords} wrong ({WrongPercentage.ToString("f1")}%)";
+
+            ShowToolTip(Text, lbProfileTotalWords, -10, -80);
+        }
+
+        private void lbProfileTotalCharacters_MouseEnter(object sender, EventArgs e)
+        {
+            int CorrectCharacters = TestRepository.CorrectCharactersTyped();
+            int WrongCharacters = TestRepository.WrongCharactersTyped();
+            double CorrectPercentage = (double)CorrectCharacters / (CorrectCharacters + WrongCharacters) * 100;
+            double WrongPercentage = 100 - CorrectPercentage;
+
+            if (double.IsNaN(CorrectPercentage))
+            {
+                CorrectPercentage = WrongPercentage = 0;
+            }
+
+            string Text = $"{CorrectCharacters} correct ({CorrectPercentage.ToString("f1")}%)\n"
+                 + $"{WrongCharacters} wrong ({WrongPercentage.ToString("f1")}%)";
+
+            ShowToolTip(Text, lbProfileTotalCharacters, -10, -80);
+        }
+
         private void btnRepeat_MouseEnter(object sender, EventArgs e)
         {
             toolTip.ForeColor = color(Settings.MainColor);
